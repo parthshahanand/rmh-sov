@@ -9,7 +9,7 @@ VARIANTS = [
     ("gn", "Google News only for news", {"SOV_NEWS": "gn"}),
     ("core", "Same three searches for every organization", {"SOV_NEWS": "core"}),
     ("earned", "Without organizations' own posts and pages", {"SOV_EARNED": "1"}),
-    ("tims", "Counting the new Tims Camps name", {"SOV_TIMS_YOUTH": "1"}),
+    ("tims", "Counting Holiday Smile Cookie stories", {"SOV_TIMS_SMILE": "1"}),
 ]
 os.makedirs(os.path.join(ROOT, "sens"), exist_ok=True)
 out = {}

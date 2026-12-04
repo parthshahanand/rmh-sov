@@ -8,7 +8,7 @@ type Week = { week: string; counts: Record<BrandId, number> };
 
 const W = 720;
 const H = 240;
-const PAD = { l: 36, r: 112, t: 12, b: 28 };
+const PAD = { l: 36, r: 150, t: 12, b: 28 };
 
 export function WeeklyLines({ weeks, brands, focus = "rmhc" }: { weeks: Week[]; brands: Brand[]; focus?: BrandId }) {
   const [active, setActive] = useState<number | null>(null);

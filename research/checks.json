@@ -30,7 +30,7 @@
   },
   {
    "key": "tims",
-   "label": "Counting the new Tims Camps name",
+   "label": "Counting Holiday Smile Cookie stories",
    "share": 8.0,
    "rank": 5,
    "newsShare": 12.6
@@ -40,34 +40,34 @@
   {
    "key": "base",
    "label": "All counted sources",
-   "share": 12.8,
+   "share": 14.2,
    "rank": 3,
-   "newsShare": 19.4
+   "newsShare": 23.9
   },
   {
    "key": "gn",
    "label": "Google News only for news",
-   "share": 9.1,
+   "share": 9.8,
    "rank": 4,
-   "newsShare": 14.6
+   "newsShare": 17.4
   },
   {
    "key": "core",
    "label": "Same three searches for every organization",
-   "share": 12.5,
+   "share": 13.5,
    "rank": 3,
-   "newsShare": 29.2
+   "newsShare": 36.8
   },
   {
    "key": "earned",
    "label": "Without organizations' own posts and pages",
-   "share": 12.4,
+   "share": 13.9,
    "rank": 3,
-   "newsShare": 18.5
+   "newsShare": 23.2
   },
   {
    "key": "tims",
-   "label": "Counting the new Tims Camps name",
+   "label": "Counting Holiday Smile Cookie stories",
    "share": 12.6,
    "rank": 3,
    "newsShare": 18.9

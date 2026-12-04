@@ -60,7 +60,7 @@
    "sickkids": 177,
    "rmhc": 79,
    "makeawish": 58,
-   "timscamps": 49,
+   "timscamps": 1,
    "khp": 165,
    "cmn": 28,
    "unicef": 78
@@ -70,7 +70,7 @@
     "sickkids": 6,
     "rmhc": 42,
     "makeawish": 29,
-    "timscamps": 30,
+    "timscamps": 0,
     "khp": 9,
     "cmn": 18,
     "unicef": 10
@@ -79,7 +79,7 @@
     "sickkids": 131,
     "rmhc": 23,
     "makeawish": 22,
-    "timscamps": 17,
+    "timscamps": 1,
     "khp": 92,
     "cmn": 3,
     "unicef": 60
@@ -97,7 +97,7 @@
     "sickkids": 35,
     "rmhc": 13,
     "makeawish": 3,
-    "timscamps": 2,
+    "timscamps": 0,
     "khp": 34,
     "cmn": 2,
     "unicef": 8
@@ -135,7 +135,11 @@
   "tag_only|timscamps|2026-Q3": 11,
   "tag_only|unicef|2026-Q3": 5,
   "tag_only|unicef|2026-Q4": 143,
-  "tims_exact_name|timscamps|2026-Q3": 56,
-  "tims_exact_name|timscamps|2026-Q4": 3
+  "tims_exact_name|timscamps|2026-Q3": 56
+ },
+ "tims_smile_cookie_drops": {
+  "bluesky|2026-Q4": 2,
+  "news|2026-Q4": 30,
+  "x|2026-Q4": 19
  }
 }

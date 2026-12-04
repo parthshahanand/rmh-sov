@@ -3,7 +3,8 @@
   "_changelog": [
     "2026-12-02: v1. Brand set from client email of 2026-12-02 (RMHC + 6 competitors). French names marked verify=true still need confirmation from research.",
     "2026-12-02: v1.1. French names verified from official sites: Make-A-Wish is 'Rêves d'enfants Canada' (not Fais-un-Vœu); Tims Camps 'Les Camps de la fondation Tim Hortons' / 'Camps Tim'; CMN 'Réseau Enfants-Santé'. Open question: Tim Hortons Foundation Camps appears renamed 'Tim Hortons Youth Foundation' (Fondation Tim Hortons pour les jeunes) in Nov 2026 releases; not yet added pending client decision.",
-    "2026-12-02: v1.2. SickKids counts the foundation only (client decision). 'Hospital for Sick Children' removed from search terms; every SickKids row is reviewed as foundation or hospital (review/sickkids_foundation.json)."
+    "2026-12-02: v1.2. SickKids counts the foundation only (client decision). 'Hospital for Sick Children' removed from search terms; every SickKids row is reviewed as foundation or hospital (review/sickkids_foundation.json).",
+    "2026-12-04: v1.3. Client confirmed the rename: Tim Hortons Foundation Camps is now shown as 'Tim Hortons Youth Foundation' (French 'Fondation Tim Hortons pour les jeunes'), and both names count. Client decision: Holiday Smile Cookie coverage doesn't count for the foundation, even when it names the foundation as a beneficiary (last year's dashboard over-counted it). Camp Day still counts. Applied at count time in build_dataset.py (is_smile), not as a search operator."
   ],
   "market": "Canada",
   "periods": {
@@ -180,9 +181,11 @@
     },
     {
       "id": "timscamps",
-      "name": "Tim Hortons Foundation Camps",
-      "short": "Tims Camps",
+      "name": "Tim Hortons Youth Foundation",
+      "short": "Tims Youth Foundation",
       "exact_phrases": [
+        "Tim Hortons Youth Foundation",
+        "Tim Horton's Youth Foundation",
         "Tim Hortons Foundation Camps",
         "Tim Horton's Foundation Camps",
         "Tim Horton Foundation Camps",
@@ -192,6 +195,7 @@
         "Camp Day Tim Hortons"
       ],
       "french_phrases": [
+        "Fondation Tim Hortons pour les jeunes",
         "Les Camps de la fondation Tim Hortons",
         "Camps de la Fondation Tim Hortons",
         "Camps Tim",
@@ -210,7 +214,15 @@
         "CampDay"
       ],
       "needs_geo_filter": false,
-      "disambiguation": "Client instruction: search the exact names \"Tim Horton's Foundation Camps\" or \"Tims Camps\". Generic Tim Hortons coffee/promo posts do not count unless they name the camps or Camp Day."
+      "disambiguation": "Client instruction: search the exact names \"Tim Hortons Youth Foundation\", \"Tim Horton's Foundation Camps\", or \"Tims Camps\". Generic Tim Hortons coffee/promo posts do not count unless they name the foundation or its camps. Holiday Smile Cookie coverage does not count, even when it names the foundation as a beneficiary (client decision 2026-12-04). Camp Day coverage counts.",
+      "former_names": [
+        "Tim Hortons Foundation Camps"
+      ],
+      "exclude_topics": [
+        "Holiday Smile Cookie",
+        "Smile Cookie",
+        "Biscuit sourire"
+      ]
     },
     {
       "id": "khp",

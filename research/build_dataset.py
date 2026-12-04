@@ -25,7 +25,7 @@ OUT = os.environ.get("SOV_OUT") or os.path.join(ROOT, "..", "dashboard", "src", 
 REPORT_OUT = os.environ.get("SOV_REPORT") or os.path.join(ROOT, "counts_report.json")
 NEWS_MODE = os.environ.get("SOV_NEWS", "both")  # both | dr | gn | core
 EARNED_ONLY = os.environ.get("SOV_EARNED") == "1"
-TIMS_YOUTH = os.environ.get("SOV_TIMS_YOUTH") == "1"
+TIMS_SMILE = os.environ.get("SOV_TIMS_SMILE") == "1"  # sensitivity only: count Holiday Smile Cookie items
 PRIMARY = {"rmhc": "Ronald McDonald House", "sickkids": "SickKids", "makeawish": "Make-A-Wish Canada", "unicef": "UNICEF Canada",
            "timscamps": "Tim Hortons Foundation Camps", "khp": "Kids Help Phone", "cmn": "Children's Miracle Network"}
 MONTHS_RE = "(January|February|March|April|May|June|July|August|September|October|November|December)( 1)?"
@@ -90,6 +90,28 @@ def first_time(brand, url, title=None, outlet="", check_title=False):
     return True
 
 
+# Client decision (04 Dec 2026): Tim Hortons Youth Foundation doesn't count Holiday Smile Cookie
+# coverage, even when it names the foundation as a beneficiary. Camp Day still counts.
+SMILE_RE = re.compile(r"smile.?cookie|biscuits?.sourire|grin about giving", re.I)
+COOKIE_RE = re.compile(r"cookie", re.I)  # any cookie mention during the November and December campaign window
+SMILE_TITLES = set()
+for f in glob.glob(os.path.join(ROOT, "deep-research", "mentions_*.jsonl")):
+    for line in open(f, encoding="utf-8"):
+        if line.strip():
+            r = json.loads(line)
+            if r.get("brand_id") == "timscamps" and (r.get("event_tag") or "").startswith("holiday-smile-cookie"):
+                SMILE_TITLES.add(norm_title(r.get("title")))
+SMILE_TITLES.discard("")
+tims_smile_drops = Counter()
+
+
+def is_smile(*texts, tag="", title=None, date=""):
+    holiday = date[5:7] in ("11", "12")
+    return (tag.startswith("holiday-smile-cookie") or any(SMILE_RE.search(t or "") for t in texts)
+            or (holiday and any(COOKIE_RE.search(t or "") for t in texts))
+            or (title is not None and norm_title(title) in SMILE_TITLES))
+
+
 rows = []  # unified counted rows: brand, channel, date, title, outlet, url, engagement, type, owned
 
 # News and web
@@ -117,6 +139,9 @@ for f in sorted(glob.glob(os.path.join(ROOT, "deep-research", "mentions_*.jsonl"
             pid = period_of(date)
         if not pid or r.get("brand_id") not in BRANDS:
             continue
+        if r["brand_id"] == "timscamps" and not TIMS_SMILE and is_smile(r.get("title"), r.get("quote"), r.get("url"), tag=r.get("event_tag") or "", date=date):
+            tims_smile_drops[("news", pid)] += 1
+            continue
         if not first_time(r["brand_id"], r["url"], r.get("title"), r.get("outlet")):
             continue
         rows.append(
@@ -136,8 +161,9 @@ for f in sorted(glob.glob(os.path.join(ROOT, "deep-research", "mentions_*.jsonl"
         )
 
 # Social
-# Client instruction: Tims Camps must be named exactly; "Camp Day" alone doesn't count.
-TIMS_NAMED = re.compile(r"Tim ?Horton'?s? Foundation Camps?|Tim'?s Camps?|@TimsCamps|#TimsCamps|Camps (de la )?(F|f)ondation Tim Hortons|Camps Tim", re.I)
+# Client instruction: the foundation must be named exactly; "Camp Day" alone doesn't count.
+# New name added 04 Dec 2026: Tim Hortons Youth Foundation / Fondation Tim Hortons pour les jeunes.
+TIMS_NAMED = re.compile(r"Tim ?Horton'?s? Foundation Camps?|Tim ?Horton'?s? Youth Foundation|Fondation Tim Hortons pour les jeunes|Tim'?s Camps?|@TimsCamps|#TimsCamps|Camps (de la )?(F|f)ondation Tim Hortons|Camps Tim", re.I)
 
 AUTHOR_CAP = 5  # max counted posts per account, per brand, platform and period
 author_hits = Counter()
@@ -173,6 +199,9 @@ if os.path.exists(social_csv):
         rid = f'{r["platform"]}:{r.get("item_id")}:{r["brand_id"]}'
         if rid in REVIEW and not REVIEW[rid].get("keep", True):
             social_drops[("review", r["brand_id"], pid)] += 1
+            continue
+        if r["brand_id"] == "timscamps" and not TIMS_SMILE and is_smile(r.get("text"), r.get("url"), title=r.get("text") if r["platform"] == "news" else None, date=date):
+            tims_smile_drops[(r["platform"], pid)] += 1
             continue
         if r["brand_id"] == "timscamps" and r["platform"] != "news" and not TIMS_NAMED.search(r.get("text") or ""):
             social_drops[("tims_exact_name", r["brand_id"], pid)] += 1
@@ -246,7 +275,8 @@ if os.path.exists(fp):
 
 if EARNED_ONLY:
     rows = [r for r in rows if not r.get("owned")]
-if TIMS_YOUTH:
+if TIMS_SMILE:
+    # Smile Cookie pages that name only "Tim Hortons Youth Foundation" (events_timscmn.md), uncollected by the v1.2 terms.
     for u in ["cknewstoday.ca/chatham/news/2026/11/29/holiday-smile-cookies-are-back-in-ck", "sarnianewstoday.ca/chatham/news/2026/11/29/holiday-smile-cookies-are-back-in-ck",
               "northernpen.ca/tim-hortons-holiday-smile-cookie-campaign", "orilliamatters.com/local-news/holiday-smile-cookie", "ckhaf.ca/holiday-smile-cookie-week",
               "thefoodbank.ca/library/sweeten-the-season", "thefoodbank.ca/library/holiday-smile-cookie-campaign-kicks-off", "sootoday.com/local-news/tim-hortons-announces-charity-partner",
@@ -325,6 +355,7 @@ dataset = dict(
 os.makedirs(os.path.dirname(OUT), exist_ok=True)
 json.dump(dataset, open(OUT, "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
 counts_report["social_drops"] = {"|".join(k): v for k, v in sorted(social_drops.items())}
+counts_report["tims_smile_cookie_drops"] = {"|".join(k): v for k, v in sorted(tims_smile_drops.items())}
 json.dump(counts_report, open(REPORT_OUT, "w", encoding="utf-8"), indent=1, default=dict)
 print(json.dumps(counts_report, indent=1, default=dict))
 print("wrote", OUT, os.path.getsize(OUT), "bytes", file=sys.stderr)

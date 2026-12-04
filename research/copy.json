@@ -17,7 +17,7 @@
      "brand": "timscamps",
      "date": "2026-07-15",
      "title": "Camp Day raises $12.7 million",
-     "summary": "Tim Hortons gave all hot and iced coffee proceeds to the camps on 15 July. The announcement, the day, and the results ran in 52 news stories.",
+     "summary": "Tim Hortons gave all hot and iced coffee proceeds to the foundation's camps on 15 July. The announcement, the day, and the results ran in 52 news stories.",
      "urls": [
       "https://news.timhortons.ca/en/articles/tim-hortons--camp-day--raised--12-7-million-for-tim-hortons-foun",
       "https://barrie360.com/tim-hortons-camp-day"
@@ -105,7 +105,7 @@
     "headline": "RMHC ranked fifth of seven in Q3",
     "body": [
      "RMHC had 96 of the 1,201 counted mentions, an 8.0% share. Under the other counting rules we tested, its share ranged from 6.4% to 8.2% and its rank from fourth to sixth.",
-     "Kids Help Phone led with 31.1%. Its appeal about overnight demand put it in 51 news stories in August, and posts listing its helpline added more. Tims Camps came second with 20.2%, mostly from mentions in the two weeks around Camp Day on 15 July.",
+     "Kids Help Phone led with 31.1%. Its appeal about overnight demand put it in 51 news stories in August, and posts listing its helpline added more. Tim Hortons Youth Foundation came second with 20.2%, mostly from mentions in the two weeks around Camp Day on 15 July.",
      "RMHC's biggest stories were the Ottawa house expansion in July and BC's $20 million for Willow House in September."
     ]
    }
@@ -190,16 +190,6 @@
      ]
     },
     {
-     "brand": "timscamps",
-     "date": "2026-11-25",
-     "title": "Holiday Smile Cookie",
-     "summary": "Local stories named each town's charity and the camps as cookie beneficiaries. The release also introduced the name Tim Hortons Youth Foundation.",
-     "urls": [
-      "https://drishtimagazine.com/bc-lions-and-whitecaps-favourites-celebrate-holiday-smile-cookie-campaign",
-      "https://www.northumberlandnews.com/news/area-cookie-campaign-supports-4-million-animal-care-centre/article_acfe9bb2-e0ce-56bf-bcd7-4c9ce8922a7f.html"
-     ]
-    },
-    {
      "brand": "rmhc",
      "date": "2026-11-26",
      "title": "Houses light up for the holidays",
@@ -231,9 +221,9 @@
    "summary": {
     "headline": "RMHC moved up to third of seven in Q4",
     "body": [
-     "RMHC had 112 of the 877 counted mentions, a 12.8% share, up from 8.0% in Q3. It ranked third or fourth under every counting rule we tested, with a share from 9.1% to 12.8%. SickKids Foundation led with 26.7%. Its biggest story was the $2.5 billion Heal the Future campaign.",
+     "RMHC had 112 of the 786 counted mentions, a 14.2% share, up from 8.0% in Q3. It ranked third or fourth under every counting rule we tested, with a share from 9.8% to 14.2%. SickKids Foundation led with 29.8%. Its biggest story was the $2.5 billion Heal the Future campaign.",
      "Corporate gifts drew most of RMHC's coverage: RBC's $2 million in October, then LNG Canada, McCafé Coffee that Cares, and Amazon in late November.",
-     "Posts about the Vancouver Canucks visit to the BC house drew more than half of RMHC's likes, comments, and shares. That gave RMHC 12.8% of engagement, second only to Kids Help Phone."
+     "Posts about the Vancouver Canucks visit to the BC house drew more than half of RMHC's likes, comments, and shares. That gave RMHC 13.0% of engagement, second only to Kids Help Phone."
     ]
    }
   }
@@ -325,8 +315,9 @@
   "RMHC, Make-A-Wish, and Children's Miracle Network have chapters around the world. We read each of their social posts and kept only those clearly about the Canadian organization, so Canadian posts with no Canadian detail are left out. Their social counts are conservative.",
   "SickKids counts the foundation only: fundraising, donations, campaigns, donors, and partners. We read every SickKids mention and left out hospital news such as research, patient care, staff, and rankings.",
   "Q4 2026 covers 62 days, from 01 October to 01 December, and Q3 covers 92. Compare the two quarters by share.",
-  "Tim Hortons Foundation Camps started using the name Tim Hortons Youth Foundation in November 2026. Pages that use only the new name aren't counted yet, so the Q4 Tims Camps count may be low.",
-  "Tims Camps posts count only when they name the camps, as the search brief asks. Posts about Camp Day that don't name the camps aren't counted.",
+  "Tim Hortons Foundation Camps started using the name Tim Hortons Youth Foundation in November 2026. Both names count, along with Tims Camps and the French names. The Q3 and Q4 searches used the old names. Every page we found with only the new name was about Holiday Smile Cookie, so none of them would count.",
+  "At the client's request, Holiday Smile Cookie coverage doesn't count for the Tim Hortons Youth Foundation, even when it names the foundation as a beneficiary. This took 91 mentions out of its Q4 count. Camp Day still counts, because all Camp Day proceeds go to the foundation.",
+  "Tim Hortons Youth Foundation posts count only when they name the foundation or its camps, as the search brief asks. Posts about Camp Day that don't name either aren't counted.",
   "Kids Help Phone counts include articles and posts that list its helpline as a resource.",
   "TikTok, Instagram, YouTube, Threads, LinkedIn, and Facebook search tools return a ranked sample of posts, so those platforms don't count toward share of voice.",
   "Private accounts, Facebook groups, broadcast television and radio, and print-only stories aren't included."

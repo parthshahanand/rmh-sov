@@ -8,7 +8,7 @@ A Next.js dashboard that shows share of voice for Ronald McDonald House Canada (
 
 - Live: https://rmh-sov.vercel.app (domain set by the user on 03 December 2026; rmhc-share-of-voice-chi.vercel.app is the project's default alias) (public, unlisted, `robots.txt` disallows all, pages set `noindex`).
 - Vercel project: `rmhc-share-of-voice` in the `parth-shahanands-projects` team, linked in `dashboard/.vercel/`. Moved there on 03 December 2026; the old address (rmhc-share-of-voice.vercel.app) belongs to a team this login cannot reach and still shows the 02 December version. Deploy with `vercel deploy --prod --yes` from `dashboard/`.
-- No git repository yet. Nothing is committed.
+- GitHub: https://github.com/parthshahanand/rmh-sov (branch `main`).
 
 ## Where things are
 
@@ -45,7 +45,7 @@ Run `sensitivity.py` before `build_dataset.py`, because the build reads `checks.
 
 Don't reopen these without asking.
 
-- **Brand set:** RMHC plus SickKids Foundation, Make-A-Wish Canada, UNICEF Canada, Tim Hortons Foundation Camps, Kids Help Phone, and Children's Miracle Network (Canada). Food Banks Canada and Canadian Red Cross appear only in the two earlier quarters.
+- **Brand set:** RMHC plus SickKids Foundation, Make-A-Wish Canada, UNICEF Canada, Tim Hortons Youth Foundation (formerly Tim Hortons Foundation Camps), Kids Help Phone, and Children's Miracle Network (Canada). Food Banks Canada and Canadian Red Cross appear only in the two earlier quarters.
 - **SickKids counts the foundation only.** Hospital news (research, rankings, staff, buildings) is excluded. Every SickKids row is classified in `research/review/sickkids_foundation.json`. New rows with no decision are dropped by the build, so a new quarter needs a new review pass.
 - **Earlier quarters (Q4 2025, Q1 2026) stay as the figures the client saw.** They are recreated inside the app, with month filters and every original chart. Their warning notices were removed on request. Note texts were corrected so they match the old charts' own numbers.
 - **Q2 2026 is not measured.** It shows as a gap.
@@ -53,6 +53,7 @@ Don't reopen these without asking.
 - **Monid budget:** $5 cap for testing. Spend so far is $0.96 of it.
 - **Public unlisted link**, not password protected.
 - **Light theme only**, to match the references.
+- **Tim Hortons Youth Foundation** (client, 04 December 2026): show the new name, count both names, and leave out Holiday Smile Cookie coverage even when it names the foundation. Camp Day still counts. Chart label is "Tims Youth Foundation"; earlier quarters keep "Tims Camps".
 
 ## Counting rules
 
@@ -62,18 +63,18 @@ These rules live in code, not in a separate spec:
 - News rows count only with `date_confidence: verified`, Canadian context, and, for UNICEF Canada, the phrase in the article text (`brand_phrase != site_chrome_only`).
 - Dedupe by brand and normalized URL. Google News rows use redirect links, so they are also checked against headlines already counted. Syndicated copies on different sites still count separately.
 - Social: drop posts that only tag accounts, and cap each account at 5 posts per brand, platform, and quarter.
-- Tims Camps social posts must name the camps (`TIMS_NAMED`). "Camp Day" alone doesn't count, per the client's exact-name instruction.
+- Tims social posts must name the foundation or camps (`TIMS_NAMED`, old and new names). "Camp Day" alone doesn't count, per the client's exact-name instruction.
+- Tims rows about Holiday Smile Cookie are dropped (`is_smile`): Smile Cookie event tags, "Smile Cookie" or "Biscuit sourire" in the text, any "cookie" mention dated November or December, and Google News headlines matching a tagged row. Drops are in `counts_report.json` under `tims_smile_cookie_drops`.
 - RMHC, Make-A-Wish, and CMN social posts were read one by one and kept only when clearly Canadian (`review/decisions.json`).
 - Month-only dates count in totals but not in the weekly chart.
 
 ## Open items
 
 1. **Remaining "estimate" labels.** The user removed the warnings from the earlier quarters. Still present: the "Earlier estimate of 9 organizations" line under the title, the "Earlier estimates" sidebar group, the overview's closing note, and "Modelled by AI research tools" on single-month views. The user hasn't said whether these go too.
-2. **Tims Camps rename.** November 2026 releases use "Tim Hortons Youth Foundation". It isn't in `queries.json`. Adding the 10 known pages moves RMHC's Q4 share by 0.2 points (see the "Counting the new Tims Camps name" row in `checks.json`).
+2. **Tims search terms for the rerun.** `queries.json` v1.3 adds the new names, but Q3 and Q4 were collected with the old names. Include them in the full Q4 rerun. Smile Cookie week ran 30 November to 06 December, so expect many new rows that `is_smile` should drop; spot-check them. A Dose.ca hockey page (Google News row, 01 December) still counts for Tims and may be a false positive.
 3. **Sampled platforms.** The user asked why only X, Reddit, and Bluesky count. The other six platforms are in `research/social/mentions.csv`. Showing them as a separate "sample" section was offered and not answered.
 4. **Q4 2026 is partial** (01 October to 01 December). Rerun collection after 31 December for the full quarter.
 5. **react-bits** wasn't installed. The repo failed to clone twice, and it's a component library rather than a skill.
-6. **No version control.** Offer to `git init` and commit before larger changes.
 
 ## Next quarter runbook
 
