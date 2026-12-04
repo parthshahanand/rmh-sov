@@ -1,0 +1,241 @@
+@layer ui-sdk;
+@import "tailwindcss";
+
+:root {
+  color-scheme: light;
+  --canvas: oklch(96.7% 0.003 none);
+  --surface: oklch(100.0% 0.000 none);
+  --surface-2: oklch(98.2% 0.002 none);
+  --line: oklch(92.8% 0.006 264.5);
+  --line-strong: oklch(87.2% 0.009 258.3);
+  --ink: oklch(21.0% 0.008 274.5);
+  --ink-2: oklch(43.0% 0.016 262.3);
+  --ink-3: oklch(54.4% 0.015 262.3);
+  --grid: oklch(94.8% 0.005 258.3);
+  --focus: oklch(54.4% 0.015 262.3);
+  --ink-rgb: 23 24 28;
+  --well-focus: oklch(94% 0.004 none);
+  --on-fill-dark: oklch(21.0% 0.008 274.5);
+  --on-fill-light: oklch(100% 0 none);
+  --tone-pos: oklch(64.7% 0.209 143.8);
+  --tone-neu: oklch(80.0% 0.013 259.8);
+  --tone-neg: oklch(59.6% 0.197 25.2);
+  --seq-1: oklch(96.7% 0.014 254.6);
+  --seq-2: oklch(90.7% 0.043 251.5);
+  --seq-3: oklch(81.9% 0.081 251.1);
+  --seq-4: oklch(72.7% 0.122 251.5);
+  --seq-5: oklch(63.6% 0.168 253.6);
+  --seq-6: oklch(55.0% 0.162 255.8);
+  --seq-7: oklch(46.8% 0.150 257.5);
+  --seq-8: oklch(37.0% 0.121 258.1);
+
+  --s-sickkids: oklch(59.2% 0.171 254.8);
+  --s-rmhc: oklch(69.8% 0.177 44.3);
+  --s-makeawish: oklch(69.7% 0.135 172.1);
+  --s-timscamps: oklch(77.9% 0.164 75.9);
+  --s-khp: oklch(73.2% 0.144 355.6);
+  --s-cmn: oklch(55.0% 0.180 143.7);
+  --s-unicef: oklch(53.7% 0.216 285.8);
+  --s-other: oklch(80.0% 0.013 259.8);
+  --s-foodbanks: oklch(60.7% 0.017 257.2);
+  --s-redcross: oklch(78.4% 0.014 258.4);
+
+  --legacy-tint: oklch(96.6% 0.03 72);
+  --legacy-ink: oklch(47.0% 0.143 37.3);
+  --good: oklch(46.1% 0.151 143.8);
+  --bad: oklch(50.0% 0.182 29.5);
+
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+    --radius: 12px;
+  --radius-sm: 8px;
+}
+
+@theme inline {
+  --color-canvas: var(--canvas);
+  --color-surface: var(--surface);
+  --color-surface-2: var(--surface-2);
+  --color-line: var(--line);
+  --color-line-strong: var(--line-strong);
+  --color-ink: var(--ink);
+  --color-ink-2: var(--ink-2);
+  --color-ink-3: var(--ink-3);
+  --font-sans: "Inter Variable", "Inter", ui-sans-serif, system-ui, sans-serif;
+}
+
+html,
+body {
+  overflow-x: clip;
+}
+
+html {
+  font-feature-settings: "cv11", "ss01", "ss03";
+  -webkit-text-size-adjust: 100%;
+  scrollbar-color: var(--line-strong) transparent;
+  scrollbar-gutter: stable;
+}
+
+body {
+  background: var(--canvas);
+  color: var(--ink);
+  font-family: var(--font-sans);
+  caret-color: var(--s-rmhc);
+}
+
+::selection {
+  background: color-mix(in oklch, var(--s-rmhc) 22%, transparent);
+  color: var(--ink);
+}
+
+a {
+  text-underline-offset: 0.2em;
+  text-decoration-thickness: from-font;
+}
+
+/* A panel whose content scrolls inside a fixed height. */
+.scroll-panel {
+  scrollbar-width: thin;
+  scrollbar-gutter: stable;
+  border-radius: 6px;
+}
+
+.tnum {
+  font-variant-numeric: tabular-nums;
+}
+
+:focus-visible {
+  outline: 2px solid var(--focus);
+  outline-offset: 2px;
+}
+
+.skip-link {
+  position: absolute;
+  inset-inline-start: 12px;
+  inset-block-start: -48px;
+  z-index: 50;
+  padding: 8px 12px;
+  border-radius: 8px;
+  background: var(--ink);
+  color: var(--surface);
+  font-size: 13px;
+  font-weight: 500;
+}
+.skip-link:focus-visible {
+  inset-block-start: 12px;
+}
+
+/* Raised surface: transparent border keeps an edge in forced-colors mode, where shadows vanish. */
+.card {
+  background: var(--surface);
+  border: 1px solid transparent;
+  border-radius: var(--radius);
+  box-shadow:
+    0 0 0 1px rgb(var(--ink-rgb) / 0.07),
+    0 1px 2px 0 rgb(var(--ink-rgb) / 0.1),
+    0 3px 4px -2px rgb(var(--ink-rgb) / 0.06);
+}
+
+.well {
+  background: var(--canvas);
+  border: 1px solid transparent;
+  border-radius: 8px;
+  color: var(--ink);
+  transition: background-color 150ms var(--ease-out);
+}
+.well:focus-visible {
+  background: var(--well-focus);
+}
+
+.press {
+  transition-property: background-color, color, scale;
+  transition-duration: 150ms;
+  transition-timing-function: var(--ease-out);
+}
+.press:active {
+  scale: 0.97;
+}
+
+.prose-sov p {
+  max-width: 68ch;
+  color: var(--ink-2);
+  line-height: 1.6;
+  text-wrap: pretty;
+}
+.prose-sov p + p {
+  margin-block-start: 0.75rem;
+}
+
+h1,
+h2 {
+  text-wrap: balance;
+}
+
+[data-slot="segmented-control"] {
+  position: relative;
+  display: inline-flex;
+  isolation: isolate;
+  gap: 2px;
+  padding: 4px;
+  border-radius: 11px;
+  background: var(--canvas);
+}
+[data-slot="segmented-control-item"] {
+  position: relative;
+  padding: 8px 12px;
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--ink-3);
+  border-radius: 7px;
+  cursor: pointer;
+  transition: color 150ms var(--ease-out);
+  white-space: nowrap;
+}
+[data-slot="segmented-control-item"][data-checked] {
+  color: var(--ink);
+}
+@media (hover: hover) and (pointer: fine) {
+  [data-slot="segmented-control-item"]:hover {
+    color: var(--ink);
+  }
+}
+[data-slot="segmented-control-indicator"] {
+  position: absolute;
+  z-index: -1;
+  top: var(--segmented-control-indicator-top);
+  left: 0;
+  translate: var(--segmented-control-indicator-left) 0;
+  width: var(--segmented-control-indicator-width);
+  height: var(--segmented-control-indicator-height);
+  border-radius: 7px;
+  background: var(--surface);
+  box-shadow:
+    0 0 0 1px rgb(var(--ink-rgb) / 0.08),
+    0 1px 2px 0 rgb(var(--ink-rgb) / 0.12);
+}
+[data-slot="segmented-control-indicator"]:not([data-visible]) {
+  visibility: hidden;
+}
+@media (prefers-reduced-motion: no-preference) {
+  [data-slot="segmented-control-indicator"] {
+    transition-property: translate, width;
+    transition-duration: 220ms;
+    transition-timing-function: var(--ease-out);
+  }
+  [data-slot="segmented-control-indicator"][data-activation-direction="none"] {
+    transition: none;
+  }
+}
+
+@media (pointer: coarse) {
+  [data-slot="segmented-control-item"] {
+    min-block-size: 40px;
+    font-size: 15px;
+  }
+  input,
+  select {
+    font-size: 16px !important;
+    min-block-size: 44px;
+  }
+  .touch-target {
+    min-block-size: 44px;
+  }
+}

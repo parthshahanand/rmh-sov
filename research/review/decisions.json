@@ -1,0 +1,3874 @@
+{
+"x:2076738707596427268:cmn": {
+"keep": false,
+"why": "generic US and Canada"
+},
+"x:2084703553369575832:cmn": {
+"keep": true,
+"why": "Toronto Marriott fundraiser for SickKids, CMN Canada"
+},
+"x:2083667543349182763:cmn": {
+"keep": false,
+"why": "unrelated Halifax news"
+},
+"x:2083299688468353350:cmn": {
+"keep": false,
+"why": "generic US and Canada"
+},
+"x:2087299164803674182:cmn": {
+"keep": false,
+"why": "US Extra Life stream"
+},
+"x:2085414186926936214:cmn": {
+"keep": false,
+"why": "generic US and Canada Marriott"
+},
+"x:2088053502316544153:cmn": {
+"keep": false,
+"why": "no Canadian context"
+},
+"x:2088006889334292892:cmn": {
+"keep": true,
+"why": "CHEO Ottawa Miracle Treat Day"
+},
+"x:2088006833738801341:cmn": {
+"keep": true,
+"why": "DQ Canada Miracle Treat Day Ontario"
+},
+"x:2088003774854070412:cmn": {
+"keep": true,
+"why": "Stollery Miracle Treat Day"
+},
+"x:2087939978785370200:cmn": {
+"keep": true,
+"why": "CTV Ottawa DQ Miracle Treat Day"
+},
+"x:2087934436146860514:cmn": {
+"keep": true,
+"why": "Ottawa DQ Miracle Treat Day"
+},
+"x:2087901948171419911:cmn": {
+"keep": true,
+"why": "Canadian Miracle Treat Day"
+},
+"x:2087886901638300158:sickkids": {
+"keep": true,
+"why": "@sickkids and CMN, Ontario DQ"
+},
+"x:2087886901638300158:cmn": {
+"keep": true,
+"why": "@sickkids and CMN, Ontario DQ"
+},
+"x:2087874356797956359:cmn": {
+"keep": true,
+"why": "Miracle Treat Day (Canada)"
+},
+"x:2087637876557176923:cmn": {
+"keep": true,
+"why": "Edmonton Miracle Treat Day"
+},
+"x:2091919047969390933:cmn": {
+"keep": false,
+"why": "generic US and Canada"
+},
+"x:2091674518754312466:cmn": {
+"keep": false,
+"why": "generic US and Canada REMAX"
+},
+"x:2101986844103590209:cmn": {
+"keep": false,
+"why": "generic US and Canada"
+},
+"x:2102901913377239505:cmn": {
+"keep": false,
+"why": "generic US and Canada"
+},
+"x:2106236487549542800:cmn": {
+"keep": false,
+"why": "generic US and Canada"
+},
+"x:2106049857693548690:cmn": {
+"keep": false,
+"why": "generic US and Canada"
+},
+"x:2113383153134100642:cmn": {
+"keep": false,
+"why": "generic US and Canada"
+},
+"x:2117981877139124538:cmn": {
+"keep": false,
+"why": "GameStop CMN event, location unclear"
+},
+"x:2119609751029842060:cmn": {
+"keep": true,
+"why": "Extra Life for CHEO"
+},
+"x:2125303439433539695:cmn": {
+"keep": true,
+"why": "WHL Western Canada CMN campaign"
+},
+"x:2127891061205004773:cmn": {
+"keep": true,
+"why": "WHL Western Canada CMN campaign"
+},
+"x:2123802071057207381:sickkids": {
+"keep": true,
+"why": "Google Canada grant to SickKids Foundation"
+},
+"x:2074615391523836067:makeawish": {
+"keep": false,
+"why": "just phrase make a wish"
+},
+"x:2074509792069185780:makeawish": {
+"keep": false,
+"why": "joke, no real org reference"
+},
+"x:2074163055169089765:makeawish": {
+"keep": true,
+"why": "Make-A-Wish Canada own account"
+},
+"x:2074154275677016569:makeawish": {
+"keep": true,
+"why": "TFcon Toronto auction for Make-A-Wish Canada"
+},
+"x:2073821273675751549:makeawish": {
+"keep": false,
+"why": "unclear, not about Canadian org"
+},
+"x:2072824775634817396:makeawish": {
+"keep": false,
+"why": "phrase only"
+},
+"x:2072164586795491831:makeawish": {
+"keep": false,
+"why": "phrase only"
+},
+"x:2074637003610640587:makeawish": {
+"keep": true,
+"why": "Waterloo DJ raises for Make-A-Wish Canada"
+},
+"x:2073112263016198584:makeawish": {
+"keep": true,
+"why": "Make-A-Wish Canada account, Whitecaps"
+},
+"x:2072353976519934356:makeawish": {
+"keep": false,
+"why": "phrase only"
+},
+"x:2077096417957429481:makeawish": {
+"keep": true,
+"why": "TFcon Toronto raises for Make-A-Wish Canada"
+},
+"x:2075997232671691039:makeawish": {
+"keep": false,
+"why": "unrelated"
+},
+"x:2075000353792176556:makeawish": {
+"keep": false,
+"why": "phrase only"
+},
+"x:2074841617710612610:makeawish": {
+"keep": true,
+"why": "MAW Canada EB Games Canada"
+},
+"x:2077377885623427219:makeawish": {
+"keep": true,
+"why": "MAW Canada account"
+},
+"x:2079552794143437106:makeawish": {
+"keep": true,
+"why": "MAW Canada sweepstakes"
+},
+"x:2077808015579742498:makeawish": {
+"keep": true,
+"why": "supporting Make-A-Wish Canada donation"
+},
+"x:2081843021763477660:makeawish": {
+"keep": false,
+"why": "Michael Jackson, US foundation"
+},
+"x:2081463478334730544:makeawish": {
+"keep": false,
+"why": "unrelated"
+},
+"x:2081114036494626933:makeawish": {
+"keep": false,
+"why": "joke, phrase only"
+},
+"x:2080720152040284198:makeawish": {
+"keep": false,
+"why": "insult, phrase only"
+},
+"x:2080639888962003393:makeawish": {
+"keep": true,
+"why": "MAW Canada, Monster Jam Hamilton"
+},
+"x:2079831271996555595:makeawish": {
+"keep": false,
+"why": "joke, phrase only"
+},
+"x:2081911815613600222:makeawish": {
+"keep": true,
+"why": "supporting Make-A-Wish Canada donation"
+},
+"x:2081741970712441181:makeawish": {
+"keep": false,
+"why": "phrase only"
+},
+"x:2081726757028106303:makeawish": {
+"keep": true,
+"why": "MAW Canada ECHOage"
+},
+"x:2081379528060838290:makeawish": {
+"keep": true,
+"why": "Kelowna Jersey Mike's for MAW Canada"
+},
+"x:2079967456873869354:makeawish": {
+"keep": true,
+"why": "Canadian construction golf, Make-A-Wish Canada"
+},
+"x:2079721470394085840:makeawish": {
+"keep": true,
+"why": "fundraiser for Make-A-Wish Foundation of Canada"
+},
+"x:2084724192080281974:makeawish": {
+"keep": false,
+"why": "phrase only"
+},
+"x:2084671320499835108:makeawish": {
+"keep": true,
+"why": "Kernels across Canada for MAW Canada"
+},
+"x:2084304669115892107:makeawish": {
+"keep": false,
+"why": "US Make-A-Wish anecdote"
+},
+"x:2083302011592687997:makeawish": {
+"keep": true,
+"why": "Calgary Stampede MAW Canada wish"
+},
+"x:2083301682172317991:makeawish": {
+"keep": true,
+"why": "Calgary Ghostbusters wish MAW Canada"
+},
+"x:2083296711892455861:makeawish": {
+"keep": true,
+"why": "Calgary Ghostbusters wish"
+},
+"x:2083260264913227853:makeawish": {
+"keep": true,
+"why": "Calgary Ghostbusters wish"
+},
+"x:2082951524574224763:makeawish": {
+"keep": true,
+"why": "Calgary Ghostbusters wish thanks"
+},
+"x:2082564108864672170:makeawish": {
+"keep": false,
+"why": "unrelated"
+},
+"x:2082271142081872218:makeawish": {
+"keep": false,
+"why": "phrase only"
+},
+"x:2083287596768075787:makeawish": {
+"keep": false,
+"why": "phrase only"
+},
+"x:2082516782997189027:makeawish": {
+"keep": true,
+"why": "Kelowna Jersey Mike's for MAW Canada"
+},
+"x:2086885285334581415:makeawish": {
+"keep": false,
+"why": "phrase only"
+},
+"x:2085511415809368122:makeawish": {
+"keep": true,
+"why": "Toronto Jersey Mike's for MAW Canada"
+},
+"x:2085350885194862751:makeawish": {
+"keep": true,
+"why": "MAW Canada account"
+},
+"x:2085267991365599582:makeawish": {
+"keep": false,
+"why": "phrase only"
+},
+"x:2085848397609673167:makeawish": {
+"keep": true,
+"why": "Brampton car wash for MAW Canada"
+},
+"x:2085173658847150510:makeawish": {
+"keep": false,
+"why": "phrase only"
+},
+"x:2089342847904563216:makeawish": {
+"keep": false,
+"why": "unrelated"
+},
+"x:2088867630266388621:makeawish": {
+"keep": false,
+"why": "Magic Johnson birthday wish"
+},
+"x:2088040297728971080:makeawish": {
+"keep": true,
+"why": "Brampton car wash for MAW Canada"
+},
+"x:2087481067183788494:makeawish": {
+"keep": false,
+"why": "song lyric"
+},
+"x:2089801631630069994:makeawish": {
+"keep": false,
+"why": "phrase only"
+},
+"x:2089750487235023253:makeawish": {
+"keep": true,
+"why": "RVDA golf for MAW Canada"
+},
+"x:2087524597058969692:makeawish": {
+"keep": true,
+"why": "MAW Canada, Volleyball Canada"
+},
+"x:2090673137339810222:makeawish": {
+"keep": false,
+"why": "phrase only"
+},
+"x:2090562570444755298:makeawish": {
+"keep": true,
+"why": "OHL Rangers fan fest for MAW Canada"
+},
+"x:2090518893441720445:makeawish": {
+"keep": false,
+"why": "phrase only, rainbow"
+},
+"x:2092321303906963517:makeawish": {
+"keep": true,
+"why": "48-Hour Ride for MAW Canada"
+},
+"x:2090996444270330174:makeawish": {
+"keep": false,
+"why": "phrase only"
+},
+"x:2094126342069444833:makeawish": {
+"keep": true,
+"why": "Toronto foam fest for Make A Wish"
+},
+"x:2094093443236495417:makeawish": {
+"keep": true,
+"why": "Calgary mayor, MAW Canada Ghostbusters"
+},
+"x:2093804628232048649:makeawish": {
+"keep": true,
+"why": "Ottawa Sun Scramble 50/50 for MAW"
+},
+"x:2093091155852321112:makeawish": {
+"keep": false,
+"why": "phrase only"
+},
+"x:2092628259368247727:makeawish": {
+"keep": true,
+"why": "Calgary Zoo with Make-A-Wish"
+},
+"x:2092586617210888357:makeawish": {
+"keep": true,
+"why": "Red Sun Farms donates to MAW Canada"
+},
+"x:2096871890874929604:makeawish": {
+"keep": false,
+"why": "personal wish, not org"
+},
+"x:2095919921129545979:makeawish": {
+"keep": true,
+"why": "MAW Canada Blue Jays wish"
+},
+"x:2098319661162979573:makeawish": {
+"keep": false,
+"why": "unrelated"
+},
+"x:2097719583524475181:makeawish": {
+"keep": true,
+"why": "Calgary Jersey Mike's ribbon cutting, MAW Canada"
+},
+"x:2098547671904465365:makeawish": {
+"keep": false,
+"why": "phrase only"
+},
+"x:2100226743751545234:makeawish": {
+"keep": false,
+"why": "phrase only"
+},
+"x:2101900687261024461:makeawish": {
+"keep": false,
+"why": "phrase only"
+},
+"x:2101084712005702134:makeawish": {
+"keep": true,
+"why": "Prince Albert raises for MAW Canada"
+},
+"x:2104926550286364920:makeawish": {
+"keep": false,
+"why": "Brock Lesnar bio, no Canadian chapter"
+},
+"x:2104354342375715021:makeawish": {
+"keep": false,
+"why": "phrase only"
+},
+"x:2104242197704896692:makeawish": {
+"keep": false,
+"why": "phrase only"
+},
+"x:2103099633346220358:makeawish": {
+"keep": true,
+"why": "HMCS Halifax run for wishes, Atlantic"
+},
+"x:2074734625033969858:makeawish": {
+"keep": false,
+"why": "phrase only"
+},
+"x:2107547044768276894:makeawish": {
+"keep": true,
+"why": "MAW Canada campaign Wishes Are Medicine"
+},
+"x:2106513026522480813:makeawish": {
+"keep": false,
+"why": "US teen, US chapter"
+},
+"x:2106161461131170124:makeawish": {
+"keep": true,
+"why": "Rêves d'enfants is Make-A-Wish Canada (lead override)"
+},
+"x:2107469013790163443:makeawish": {
+"keep": true,
+"why": "MAW Canada medical journey films"
+},
+"x:2107097497726533756:makeawish": {
+"keep": true,
+"why": "MAW Canada films"
+},
+"x:2106568419952750946:makeawish": {
+"keep": false,
+"why": "joke, phrase only"
+},
+"x:2106557256271569315:makeawish": {
+"keep": false,
+"why": "joke, phrase only"
+},
+"x:2109063578716147907:makeawish": {
+"keep": false,
+"why": "phrase only"
+},
+"x:2108195930126029229:makeawish": {
+"keep": false,
+"why": "celebrity birthday post"
+},
+"x:2110324744834949502:makeawish": {
+"keep": true,
+"why": "MAW Canada Wishes Are Medicine ad"
+},
+"x:2111582647898296437:makeawish": {
+"keep": true,
+"why": "Honda Canada sponsors Make A Wish"
+},
+"x:2111568927612383580:makeawish": {
+"keep": false,
+"why": "phrase only"
+},
+"x:2111251471232586153:makeawish": {
+"keep": false,
+"why": "phrase only"
+},
+"x:2112564043126857800:makeawish": {
+"keep": false,
+"why": "phrase only"
+},
+"x:2112227372657254808:makeawish": {
+"keep": true,
+"why": "MAW Canada own account"
+},
+"x:2113490743008588202:makeawish": {
+"keep": false,
+"why": "phrase only"
+},
+"x:2115457292305048004:makeawish": {
+"keep": true,
+"why": "Turkish article on MAW Canada"
+},
+"x:2116941165627064321:makeawish": {
+"keep": false,
+"why": "phrase only, no clear org"
+},
+"x:2120585988011384866:makeawish": {
+"keep": false,
+"why": "phrase only"
+},
+"x:2118301975708127743:makeawish": {
+"keep": false,
+"why": "phrase only"
+},
+"x:2120194997404508408:makeawish": {
+"keep": true,
+"why": "ECAM Manitoba fundraiser for MAW Canada"
+},
+"x:2119880344489123933:makeawish": {
+"keep": false,
+"why": "phrase only"
+},
+"x:2119763135317836195:makeawish": {
+"keep": true,
+"why": "MAW Canada exec appointment"
+},
+"x:2121299852315480371:makeawish": {
+"keep": false,
+"why": "Michael Jackson, US foundation"
+},
+"x:2122471520245035484:makeawish": {
+"keep": true,
+"why": "Subaru Canada MAW Canada campaign"
+},
+"x:2121185086427066482:makeawish": {
+"keep": false,
+"why": "phrase only"
+},
+"x:2121022931329220928:makeawish": {
+"keep": true,
+"why": "MAW Canada Trees of Joy"
+},
+"x:2125623363049849097:makeawish": {
+"keep": false,
+"why": "phrase only"
+},
+"x:2125597941972787303:makeawish": {
+"keep": true,
+"why": "RCMP NL Make-A-Wish tree lighting"
+},
+"x:2125306390734680085:makeawish": {
+"keep": true,
+"why": "WestJet Make-A-Wish livery Calgary"
+},
+"x:2125287963340992721:makeawish": {
+"keep": true,
+"why": "Jollibee Canada Scarborough, Make-A-Wish"
+},
+"x:2125233817862467975:makeawish": {
+"keep": false,
+"why": "joke, phrase only"
+},
+"x:2123499162280870267:makeawish": {
+"keep": true,
+"why": "Calgary coffee cart for MAW Canada"
+},
+"x:2124920255889994004:makeawish": {
+"keep": false,
+"why": "joke, phrase only"
+},
+"x:2127904593874997294:makeawish": {
+"keep": false,
+"why": "location unclear, not clearly Canadian"
+},
+"x:2127885664767111574:makeawish": {
+"keep": true,
+"why": "MAW Canada GivingTuesday"
+},
+"x:2127529481019814125:makeawish": {
+"keep": true,
+"why": "donated to Make-A-Wish Canada"
+},
+"x:2127461342890357086:makeawish": {
+"keep": true,
+"why": "Trees of Joy Calgary, MAW Canada"
+},
+"x:2126422175414354388:makeawish": {
+"keep": true,
+"why": "Trees of Joy Calgary"
+},
+"x:2126186460889919627:makeawish": {
+"keep": false,
+"why": "phrase only"
+},
+"x:2126006959816257947:makeawish": {
+"keep": true,
+"why": "BC wish, MAW Canada donation"
+},
+"x:2125999924991181218:makeawish": {
+"keep": true,
+"why": "Moncton Wildcats Make-A-Wish donations"
+},
+"x:2125801615605080264:makeawish": {
+"keep": false,
+"why": "phrase only"
+},
+"x:2074323049772360047:rmhc": {
+"keep": true,
+"why": "Beef Farmers Ontario, RMH Ontario"
+},
+"x:2074198926094160344:rmhc": {
+"keep": true,
+"why": "BFO partners with Ontario RMH"
+},
+"x:2074159231977025642:rmhc": {
+"keep": true,
+"why": "Toronto McCaul RMHC build"
+},
+"x:2074154078242763258:rmhc": {
+"keep": true,
+"why": "RMH Ottawa expansion"
+},
+"x:2074140507706417299:rmhc": {
+"keep": true,
+"why": "RMH South Central Ontario fundraiser"
+},
+"x:2076995473525633143:rmhc": {
+"keep": true,
+"why": "RMH Ottawa expansion"
+},
+"x:2076811564921868582:rmhc": {
+"keep": true,
+"why": "RMH Ottawa expansion"
+},
+"x:2076798199008821261:rmhc": {
+"keep": true,
+"why": "RMH Ottawa opening, Ontario minister"
+},
+"x:2076796477578350649:rmhc": {
+"keep": true,
+"why": "RMH Ottawa expansion CHEO"
+},
+"x:2076714825967673441:rmhc": {
+"keep": true,
+"why": "RMH Ottawa expansion opening"
+},
+"x:2077103664871653418:rmhc": {
+"keep": true,
+"why": "Manoir Ronald McDonald Ottawa"
+},
+"x:2076055166147555591:rmhc": {
+"keep": true,
+"why": "Manoir Ronald McDonald Quebec"
+},
+"x:2077829939693563990:rmhc": {
+"keep": true,
+"why": "Ontario concert for RMH"
+},
+"x:2077347005160976565:rmhc": {
+"keep": true,
+"why": "RMHC Southwestern Ontario visit"
+},
+"x:2079551772977205751:rmhc": {
+"keep": true,
+"why": "Tempur Sealy Canada cheque to RMHC Canada"
+},
+"x:2081797343465111555:rmhc": {
+"keep": true,
+"why": "Alamos Gold northern Ontario RMH"
+},
+"x:2082834471812829405:rmhc": {
+"keep": true,
+"why": "RMHC Southwestern Ontario campaign"
+},
+"x:2087324818018607192:rmhc": {
+"keep": true,
+"why": "RMH BC & Yukon tour"
+},
+"x:2085504965548683471:rmhc": {
+"keep": true,
+"why": "Calgary RMH families visit"
+},
+"x:2085479883719811209:rmhc": {
+"keep": true,
+"why": "Calgary RMH families visit"
+},
+"x:2089337014021722276:rmhc": {
+"keep": true,
+"why": "RMH Southwestern Ontario funds"
+},
+"x:2088485434678751668:rmhc": {
+"keep": false,
+"why": "different local charity"
+},
+"x:2091256826579079502:rmhc": {
+"keep": true,
+"why": "follow of RMH Canada Instagram"
+},
+"x:2093029367341363395:rmhc": {
+"keep": true,
+"why": "RMH South Central Ontario Hamilton"
+},
+"x:2099996797447901658:rmhc": {
+"keep": false,
+"why": "Michigan weather"
+},
+"x:2099654237881872833:rmhc": {
+"keep": true,
+"why": "RMH Ottawa expansion case study"
+},
+"x:2101467131674272175:rmhc": {
+"keep": true,
+"why": "RMH BC & Yukon funding"
+},
+"x:2100691157051163022:rmhc": {
+"keep": true,
+"why": "RMH London Ontario visit"
+},
+"x:2105128347604836585:rmhc": {
+"keep": true,
+"why": "RMH Alberta Hustle for the House"
+},
+"x:2106089585067380876:rmhc": {
+"keep": true,
+"why": "Aecon Vancouver volunteers at RMH"
+},
+"x:2110012709009834465:rmhc": {
+"keep": true,
+"why": "Ottawa Senators Foundation, RMH"
+},
+"x:2108566906542215510:rmhc": {
+"keep": true,
+"why": "Ottawa singer supports RMH"
+},
+"x:2108209184743231565:rmhc": {
+"keep": false,
+"why": "no visible RMH reference"
+},
+"x:2115134928572838383:rmhc": {
+"keep": false,
+"why": "location and org unclear"
+},
+"x:2113758664347549759:rmhc": {
+"keep": true,
+"why": "Ontario Co-op volunteer at RMH"
+},
+"x:2113743572373565635:rmhc": {
+"keep": true,
+"why": "Ontario Co-op volunteer at RMH"
+},
+"x:2113646643325387221:rmhc": {
+"keep": true,
+"why": "Toronto Marlies RMHC visit"
+},
+"x:2113319323162857884:rmhc": {
+"keep": true,
+"why": "RBC commits to RMH Canada"
+},
+"x:2116344165957308483:rmhc": {
+"keep": true,
+"why": "Glencross Invitational RMH Alberta"
+},
+"x:2116330120483115393:rmhc": {
+"keep": true,
+"why": "Glencross Invitational RMH Alberta"
+},
+"x:2120625578890145803:rmhc": {
+"keep": true,
+"why": "Canucks visit RMH BC"
+},
+"x:2122805477952172494:rmhc": {
+"keep": true,
+"why": "Canucks visit RMH BC"
+},
+"x:2120956507168915574:rmhc": {
+"keep": true,
+"why": "Canucks visit RMH BC & Yukon"
+},
+"x:2122406106395730040:rmhc": {
+"keep": true,
+"why": "Oakville breakfast for RMH Canada"
+},
+"x:2125587829321499025:rmhc": {
+"keep": true,
+"why": "George Cohon, RMH Canada founder"
+},
+"x:2125578750918328585:rmhc": {
+"keep": true,
+"why": "Calgary RMH donation 1982"
+},
+"x:2125227845500756342:rmhc": {
+"keep": true,
+"why": "Amazon Canada toy village at RMH"
+},
+"x:2124163538918789534:rmhc": {
+"keep": true,
+"why": "Ottawa therapy dog, CHEO and RMH"
+},
+"x:2124065402367901903:rmhc": {
+"keep": true,
+"why": "Ottawa therapy dog, CHEO and RMH"
+},
+"x:2123982360802656595:rmhc": {
+"keep": true,
+"why": "Ottawa therapy dog, CHEO and RMH"
+},
+"x:2123891753056874857:rmhc": {
+"keep": true,
+"why": "Ottawa therapy dog, CHEO and RMH"
+},
+"x:2123238145278017710:rmhc": {
+"keep": true,
+"why": "follow of RMH Ottawa Instagram"
+},
+"x:2127470110013018468:rmhc": {
+"keep": true,
+"why": "RMH Alberta donation drive"
+},
+"x:2127386564988678234:rmhc": {
+"keep": true,
+"why": "Ottawa therapy dog, CHEO and RMH"
+},
+"x:2074608401070645373:sickkids": {
+"keep": true,
+"why": "visit to @sickkids patients"
+},
+"x:2074604829259997441:sickkids": {
+"keep": true,
+"why": "visit to @sickkids patients"
+},
+"x:2074516866991603782:sickkids": {
+"keep": true,
+"why": "SickKids research news account"
+},
+"x:2074508982413119673:sickkids": {
+"keep": true,
+"why": "tags @sickkids resource"
+},
+"x:2074350082263330825:sickkids": {
+"keep": false,
+"why": "Japanese facility sickkids-care"
+},
+"x:2074131188474663419:sickkids": {
+"keep": true,
+"why": "SickKids infant mental health newsletter"
+},
+"x:2073858540448424086:sickkids": {
+"keep": false,
+"why": "not about SickKids"
+},
+"x:2073107664226132104:sickkids": {
+"keep": false,
+"why": "everyday phrase, #sickbaby"
+},
+"x:2073044352679477666:sickkids": {
+"keep": true,
+"why": "SickKids IEMH newsletter"
+},
+"x:2073039115663065354:sickkids": {
+"keep": true,
+"why": "SickKids research study"
+},
+"x:2073011932089766293:sickkids": {
+"keep": true,
+"why": "SickKids partnership diamonds"
+},
+"x:2072981666771992725:sickkids": {
+"keep": true,
+"why": "Whitby firefighters golf, SickKids tag"
+},
+"x:2072364609458073695:sickkids": {
+"keep": true,
+"why": "SickKids news account"
+},
+"x:2072304536035668401:sickkids": {
+"keep": true,
+"why": "SickKids news account"
+},
+"x:2077123571801866288:sickkids": {
+"keep": true,
+"why": "SickKids doctor on injuries"
+},
+"x:2077097274245554182:sickkids": {
+"keep": false,
+"why": "metaphor, not clearly the hospital"
+},
+"x:2077073430017347712:sickkids": {
+"keep": true,
+"why": "Hospital for Sick Children among Toronto hospitals"
+},
+"x:2076755098600951812:sickkids": {
+"keep": true,
+"why": "tags @sickkidstoronto"
+},
+"x:2076653575384510802:sickkids": {
+"keep": false,
+"why": "cause not identified as SickKids"
+},
+"x:2076480689281564718:sickkids": {
+"keep": false,
+"why": "rental ad, not about SickKids"
+},
+"x:2076016511706099956:sickkids": {
+"keep": true,
+"why": "PCL Toronto raised for SickKids"
+},
+"x:2075945209842614555:sickkids": {
+"keep": false,
+"why": "generic hospital for sick children"
+},
+"x:2075566017493733663:sickkids": {
+"keep": false,
+"why": "rental ad"
+},
+"x:2075565985529041210:sickkids": {
+"keep": false,
+"why": "rental ad"
+},
+"x:2075339479053660516:sickkids": {
+"keep": false,
+"why": "rental ad"
+},
+"x:2075208358122881462:sickkids": {
+"keep": true,
+"why": "SickKids surgery video"
+},
+"x:2075002672642421110:sickkids": {
+"keep": true,
+"why": "SickKids appointments, likely hospital"
+},
+"x:2074898530267799730:sickkids": {
+"keep": true,
+"why": "Canadian ER, stay at SickKids"
+},
+"x:2074891997714817322:sickkids": {
+"keep": true,
+"why": "SickKids thanks AFC Toronto"
+},
+"x:2074654349939105920:sickkids": {
+"keep": false,
+"why": "unclear, likely everyday phrase"
+},
+"x:2079710419384730079:sickkids": {
+"keep": true,
+"why": "news on SickKids doctor charged"
+},
+"x:2079705929478520918:sickkids": {
+"keep": true,
+"why": "news on Hospital for Sick Children nurse"
+},
+"x:2079700636312969544:sickkids": {
+"keep": true,
+"why": "news on SickKids doctor charged"
+},
+"x:2079700587147334013:sickkids": {
+"keep": true,
+"why": "Sick Kids hospital complaint"
+},
+"x:2079693971266158898:sickkids": {
+"keep": true,
+"why": "news on SickKids doctor charged"
+},
+"x:2079693854488600839:sickkids": {
+"keep": true,
+"why": "news on SickKids doctor charged"
+},
+"x:2079689013334794299:sickkids": {
+"keep": true,
+"why": "news on SickKids doctor charged"
+},
+"x:2079688352375169308:sickkids": {
+"keep": true,
+"why": "news on SickKids doctor charged"
+},
+"x:2079688068114600189:sickkids": {
+"keep": true,
+"why": "news on SickKids doctor charged"
+},
+"x:2079687951420653741:sickkids": {
+"keep": false,
+"why": "cause not identified as SickKids"
+},
+"x:2079687008893669800:sickkids": {
+"keep": true,
+"why": "news on SickKids doctor charged"
+},
+"x:2079684686817698056:sickkids": {
+"keep": true,
+"why": "news on SickKids doctor charged"
+},
+"x:2079682688374423734:sickkids": {
+"keep": true,
+"why": "news on SickKids doctor charged"
+},
+"x:2079672659353215015:sickkids": {
+"keep": true,
+"why": "news on SickKids doctor charged"
+},
+"x:2079666413183045990:sickkids": {
+"keep": true,
+"why": "news on SickKids doctor charged"
+},
+"x:2079662208930222404:sickkids": {
+"keep": true,
+"why": "news on SickKids doctor charged"
+},
+"x:2079661527112523959:sickkids": {
+"keep": true,
+"why": "Hospital for Sick Children in Toronto"
+},
+"x:2079660810368937994:sickkids": {
+"keep": true,
+"why": "won't support @sickkids again"
+},
+"x:2079660388858159204:sickkids": {
+"keep": true,
+"why": "news on SickKids doctor charged"
+},
+"x:2079654162934173785:sickkids": {
+"keep": true,
+"why": "news on SickKids doctor charged"
+},
+"x:2079653868573499481:sickkids": {
+"keep": true,
+"why": "news on SickKids doctor charged"
+},
+"x:2079648386366742776:sickkids": {
+"keep": true,
+"why": "news on SickKids doctor charged"
+},
+"x:2079647303971782837:sickkids": {
+"keep": true,
+"why": "news on SickKids doctor charged"
+},
+"x:2079646596376224128:sickkids": {
+"keep": true,
+"why": "news on SickKids doctor charged"
+},
+"x:2078896137893797988:sickkids": {
+"keep": true,
+"why": "donation to @sickkids"
+},
+"x:2078134376408187159:sickkids": {
+"keep": false,
+"why": "hashtag on therapy dog post, unclear"
+},
+"x:2077797167839006761:sickkids": {
+"keep": true,
+"why": "tags @sickkids (spam post)"
+},
+"x:2077798442273837531:sickkids": {
+"keep": true,
+"why": "tags @sickkids (spam post)"
+},
+"x:2077550649894392256:sickkids": {
+"keep": true,
+"why": "Hospital for Sick Children care dispute"
+},
+"x:2077456977572098489:sickkids": {
+"keep": true,
+"why": "SickKids research study"
+},
+"x:2077484999872229727:sickkids": {
+"keep": true,
+"why": "tags @sickkids (spam post)"
+},
+"x:2077481968204173535:sickkids": {
+"keep": false,
+"why": "unrelated football"
+},
+"x:2077483671142154439:sickkids": {
+"keep": true,
+"why": "tags @sickkids (spam post)"
+},
+"x:2077488832757260568:sickkids": {
+"keep": true,
+"why": "tags @sickkids (spam post)"
+},
+"x:2077332305060794652:sickkids": {
+"keep": true,
+"why": "donation to SickKids"
+},
+"x:2081896029893386625:sickkids": {
+"keep": true,
+"why": "Zach Hyman golf raises for SickKids"
+},
+"x:2081832845501206747:sickkids": {
+"keep": true,
+"why": "BBQ supports @sickkids"
+},
+"x:2081767971240735205:sickkids": {
+"keep": true,
+"why": "Whitby firefighters golf, SickKids tag"
+},
+"x:2081767769633124378:sickkids": {
+"keep": true,
+"why": "tags @sickkids"
+},
+"x:2081741469476384851:sickkids": {
+"keep": true,
+"why": "SickKids research"
+},
+"x:2081728971956264985:sickkids": {
+"keep": true,
+"why": "news on SickKids doctor charged"
+},
+"x:2081528506823930187:sickkids": {
+"keep": true,
+"why": "tags @sickkids"
+},
+"x:2081525329357611108:sickkids": {
+"keep": true,
+"why": "BBQ supports @sickkids"
+},
+"x:2081504531351740479:sickkids": {
+"keep": true,
+"why": "SickKids hospital reference"
+},
+"x:2081503709738017137:sickkids": {
+"keep": true,
+"why": "admitted at SickKids hospital"
+},
+"x:2081382012540068300:sickkids": {
+"keep": false,
+"why": "unrelated memorial post"
+},
+"x:2081171004596858897:sickkids": {
+"keep": false,
+"why": "cause not shown as SickKids"
+},
+"x:2080913530623012967:sickkids": {
+"keep": false,
+"why": "hospital for sick children, unclear which"
+},
+"x:2080784769286115692:sickkids": {
+"keep": false,
+"why": "mass tag, unclear"
+},
+"x:2080695027760595233:sickkids": {
+"keep": false,
+"why": "generic hospital for sick children"
+},
+"x:2080503241603776672:sickkids": {
+"keep": false,
+"why": "unclear involvement"
+},
+"x:2080479272330764631:sickkids": {
+"keep": true,
+"why": "news on SickKids doctor charged"
+},
+"x:2080303707124625736:sickkids": {
+"keep": true,
+"why": "news on SickKids doctor charged"
+},
+"x:2080291846194856049:sickkids": {
+"keep": false,
+"why": "truncated tag, unclear"
+},
+"x:2080234631748882809:sickkids": {
+"keep": true,
+"why": "news on SickKids doctor charged"
+},
+"x:2080205372606828855:sickkids": {
+"keep": true,
+"why": "news on SickKids doctor charged"
+},
+"x:2080082624056557683:sickkids": {
+"keep": false,
+"why": "unrelated Scottish prayer"
+},
+"x:2080017942167580907:sickkids": {
+"keep": false,
+"why": "historic home, unrelated"
+},
+"x:2079979236517953794:sickkids": {
+"keep": true,
+"why": "news on SickKids doctor charged"
+},
+"x:2079946096571556158:sickkids": {
+"keep": true,
+"why": "news on SickKids doctor charged"
+},
+"x:2079937827769311495:sickkids": {
+"keep": true,
+"why": "news on SickKids doctor charged"
+},
+"x:2079880478425821604:sickkids": {
+"keep": true,
+"why": "@sickkids charity reply"
+},
+"x:2079765138563854440:sickkids": {
+"keep": true,
+"why": "SickKids doctor news"
+},
+"x:2079749505600147912:sickkids": {
+"keep": true,
+"why": "doctor at SickKids charged"
+},
+"x:2079730432505950338:sickkids": {
+"keep": true,
+"why": "tags @sickkids"
+},
+"x:2079729381874757978:sickkids": {
+"keep": true,
+"why": "asks @sickkids to respond"
+},
+"x:2084638838228459801:sickkids": {
+"keep": true,
+"why": "news on SickKids doctor charged"
+},
+"x:2084071539952029795:sickkids": {
+"keep": false,
+"why": "unrelated"
+},
+"x:2084005246658052139:sickkids": {
+"keep": false,
+"why": "unrelated"
+},
+"x:2083994163977257148:sickkids": {
+"keep": false,
+"why": "generic phrase"
+},
+"x:2083928711913521580:sickkids": {
+"keep": true,
+"why": "news on SickKids doctor charged"
+},
+"x:2083915963146092577:sickkids": {
+"keep": true,
+"why": "SickKids IEMH newsletter"
+},
+"x:2083873306424291339:sickkids": {
+"keep": false,
+"why": "unrelated"
+},
+"x:2083767684223635759:sickkids": {
+"keep": true,
+"why": "Sick Kids Foundation cycling"
+},
+"x:2083281761866260858:sickkids": {
+"keep": true,
+"why": "SickKids fetal cardiology symposium"
+},
+"x:2083231268842377670:sickkids": {
+"keep": true,
+"why": "tags @sickkids"
+},
+"x:2082943327549194344:sickkids": {
+"keep": true,
+"why": "born at SickKids"
+},
+"x:2082888951107293476:sickkids": {
+"keep": true,
+"why": "SickKids IEMH newsletter"
+},
+"x:2082873929660600489:sickkids": {
+"keep": true,
+"why": "SickKids IEMH newsletter"
+},
+"x:2082828531508134332:sickkids": {
+"keep": true,
+"why": "SickKids IEMH newsletter"
+},
+"x:2082447298794008867:sickkids": {
+"keep": true,
+"why": "Zach Hyman charities incl SickKids Toronto"
+},
+"x:2082471731009028319:sickkids": {
+"keep": false,
+"why": "unrelated medical society"
+},
+"x:2082466132305322353:sickkids": {
+"keep": true,
+"why": "news on SickKids doctor charged"
+},
+"x:2087270620107002310:sickkids": {
+"keep": true,
+"why": "news on SickKids doctor charged"
+},
+"x:2087264867145163077:sickkids": {
+"keep": true,
+"why": "SickKids research study"
+},
+"x:2087195714690351447:sickkids": {
+"keep": true,
+"why": "tags @sickkids (spam post)"
+},
+"x:2087195714690351447:makeawish": {
+"keep": false,
+"why": "not about Make-A-Wish, spam"
+},
+"x:2087140523932828065:sickkids": {
+"keep": true,
+"why": "news on SickKids doctor charged"
+},
+"x:2086935774570664436:sickkids": {
+"keep": true,
+"why": "Toronto Marriott float, @sickkids"
+},
+"x:2086628196858909023:sickkids": {
+"keep": true,
+"why": "tags @sickkids"
+},
+"x:2086349214636814344:sickkids": {
+"keep": true,
+"why": "SickKids patient experience"
+},
+"x:2086304784936849561:sickkids": {
+"keep": true,
+"why": "SickKids hospital crime comment, Toronto"
+},
+"x:2086216563921960962:sickkids": {
+"keep": true,
+"why": "SickKids hospital crime comment, Toronto"
+},
+"x:2086181922833838130:sickkids": {
+"keep": true,
+"why": "news on SickKids staff charged"
+},
+"x:2086123618325377329:sickkids": {
+"keep": true,
+"why": "news on SickKids staff charged"
+},
+"x:2086111692581188069:sickkids": {
+"keep": true,
+"why": "Ride for SickKids"
+},
+"x:2085914554824028548:sickkids": {
+"keep": true,
+"why": "SickKids hospital crime comment, Toronto"
+},
+"x:2085913937854554435:sickkids": {
+"keep": true,
+"why": "SickKids hospital crime comment, Toronto"
+},
+"x:2085913054764740673:sickkids": {
+"keep": true,
+"why": "SickKids hospital crime comment, Toronto"
+},
+"x:2085907886354690292:sickkids": {
+"keep": true,
+"why": "SickKids hospital crime comment, Toronto"
+},
+"x:2085907665914319061:sickkids": {
+"keep": true,
+"why": "SickKids Foundation fundraiser"
+},
+"x:2085906953067233315:sickkids": {
+"keep": true,
+"why": "care at SickKids"
+},
+"x:2085906249166516650:sickkids": {
+"keep": true,
+"why": "Dr. Drake at @sickkids"
+},
+"x:2085856284549484908:sickkids": {
+"keep": true,
+"why": "SickKids as Canadian jewel"
+},
+"x:2085800566526021727:sickkids": {
+"keep": true,
+"why": "@sickkids staff criticism"
+},
+"x:2085752222407672005:sickkids": {
+"keep": true,
+"why": "son treated at SickKids"
+},
+"x:2085704765753684124:sickkids": {
+"keep": true,
+"why": "Dr Drake, @sickkids care"
+},
+"x:2085615797662036173:sickkids": {
+"keep": true,
+"why": "funds to SickKids"
+},
+"x:2085565951680856247:sickkids": {
+"keep": true,
+"why": "SickKids criticism"
+},
+"x:2085546687242600473:sickkids": {
+"keep": true,
+"why": "daughter saved by SickKids doctor"
+},
+"x:2085460711883329666:sickkids": {
+"keep": true,
+"why": "news on SickKids staff charged"
+},
+"x:2085399407906746876:sickkids": {
+"keep": true,
+"why": "Ride for SickKids"
+},
+"x:2085290098296574007:sickkids": {
+"keep": true,
+"why": "Marriott root beer float, @sickkids"
+},
+"x:2085241677430862272:sickkids": {
+"keep": false,
+"why": "unrelated case"
+},
+"x:2084985334643757532:sickkids": {
+"keep": true,
+"why": "Toronto Marriott float, @sickkids"
+},
+"x:2084818690269237625:sickkids": {
+"keep": true,
+"why": "Toronto Marriott float, @sickkids"
+},
+"x:2089825595920404756:sickkids": {
+"keep": true,
+"why": "@sickkids donations"
+},
+"x:2089819372978139259:sickkids": {
+"keep": false,
+"why": "St Jude, not SickKids"
+},
+"x:2089817915075833959:sickkids": {
+"keep": true,
+"why": "donor to @sickkids"
+},
+"x:2089809447145095259:sickkids": {
+"keep": true,
+"why": "SickKids research study"
+},
+"x:2089710471649661264:sickkids": {
+"keep": true,
+"why": "@sickkids publicity"
+},
+"x:2089692629575319742:sickkids": {
+"keep": true,
+"why": "@sickkids hiring criticism"
+},
+"x:2089572741854720489:sickkids": {
+"keep": true,
+"why": "@sickkids pin controversy, donations"
+},
+"x:2089512590749700299:sickkids": {
+"keep": true,
+"why": "@sickkids pin controversy, donations"
+},
+"x:2089508067457008032:sickkids": {
+"keep": true,
+"why": "@sickkids pin controversy, donations"
+},
+"x:2089502035389350259:sickkids": {
+"keep": true,
+"why": "@sickkids pin controversy, donations"
+},
+"x:2089494398140649667:sickkids": {
+"keep": true,
+"why": "@sickkids pin controversy, donations"
+},
+"x:2089491488325472301:sickkids": {
+"keep": true,
+"why": "sickkids.ca link"
+},
+"x:2089484474883146120:sickkids": {
+"keep": true,
+"why": "@sickkids pin controversy, donations"
+},
+"x:2089482892166725676:sickkids": {
+"keep": true,
+"why": "@sickkids pin controversy, donations"
+},
+"x:2089476614950199660:sickkids": {
+"keep": true,
+"why": "@sickkids pin controversy, donations"
+},
+"x:2089473785481077158:sickkids": {
+"keep": true,
+"why": "@sickkids pin controversy, donations"
+},
+"x:2089465442154725685:sickkids": {
+"keep": true,
+"why": "@sickkids pin controversy, donations"
+},
+"x:2089451451823075795:sickkids": {
+"keep": true,
+"why": "@sickkids pin controversy, donations"
+},
+"x:2089442019907149832:sickkids": {
+"keep": true,
+"why": "@sickkids pin controversy, donations"
+},
+"x:2089438100686622785:sickkids": {
+"keep": true,
+"why": "@sickkids pin controversy, donations"
+},
+"x:2089437525064536406:sickkids": {
+"keep": true,
+"why": "about SickKids hospital or tags @sickkids"
+},
+"x:2089433534947586325:sickkids": {
+"keep": true,
+"why": "about SickKids hospital or tags @sickkids"
+},
+"x:2089430983908962521:sickkids": {
+"keep": true,
+"why": "about SickKids hospital or tags @sickkids"
+},
+"x:2089429482457432118:sickkids": {
+"keep": true,
+"why": "about SickKids hospital or tags @sickkids"
+},
+"x:2089425711446581659:sickkids": {
+"keep": true,
+"why": "about SickKids hospital or tags @sickkids"
+},
+"x:2089422786380832915:sickkids": {
+"keep": true,
+"why": "about SickKids hospital or tags @sickkids"
+},
+"x:2089422269634506867:sickkids": {
+"keep": true,
+"why": "about SickKids hospital or tags @sickkids"
+},
+"x:2089421347583562171:sickkids": {
+"keep": true,
+"why": "about SickKids hospital or tags @sickkids"
+},
+"x:2089415272729874898:sickkids": {
+"keep": true,
+"why": "about SickKids hospital or tags @sickkids"
+},
+"x:2089411765226373518:sickkids": {
+"keep": true,
+"why": "about SickKids hospital or tags @sickkids"
+},
+"x:2089405129938104579:sickkids": {
+"keep": true,
+"why": "about SickKids hospital or tags @sickkids"
+},
+"x:2089403458390487127:sickkids": {
+"keep": true,
+"why": "about SickKids hospital or tags @sickkids"
+},
+"x:2089402402374033693:sickkids": {
+"keep": true,
+"why": "about SickKids hospital or tags @sickkids"
+},
+"x:2089396077011022146:sickkids": {
+"keep": true,
+"why": "about SickKids hospital or tags @sickkids"
+},
+"x:2089395007279047131:sickkids": {
+"keep": true,
+"why": "about SickKids hospital or tags @sickkids"
+},
+"x:2089390840997167405:sickkids": {
+"keep": true,
+"why": "about SickKids hospital or tags @sickkids"
+},
+"x:2089390317175013438:sickkids": {
+"keep": true,
+"why": "about SickKids hospital or tags @sickkids"
+},
+"x:2089386414970470802:sickkids": {
+"keep": true,
+"why": "about SickKids hospital or tags @sickkids"
+},
+"x:2089374061767836042:sickkids": {
+"keep": true,
+"why": "SickKids IEMH newsletter"
+},
+"x:2089371280893935652:sickkids": {
+"keep": true,
+"why": "about SickKids hospital or tags @sickkids"
+},
+"x:2088912346903166989:sickkids": {
+"keep": false,
+"why": "generic hospital for sick children"
+},
+"x:2088897715736293612:sickkids": {
+"keep": true,
+"why": "SickKids Foundation matched donations"
+},
+"x:2088293003538714870:sickkids": {
+"keep": true,
+"why": "about SickKids hospital or tags @sickkids"
+},
+"x:2088278224484618624:sickkids": {
+"keep": true,
+"why": "about SickKids hospital or tags @sickkids"
+},
+"x:2088082395102577150:sickkids": {
+"keep": true,
+"why": "about SickKids hospital or tags @sickkids"
+},
+"x:2088018811077140905:sickkids": {
+"keep": true,
+"why": "about SickKids hospital or tags @sickkids"
+},
+"x:2088005127563067566:sickkids": {
+"keep": true,
+"why": "child airlifted to SickKids"
+},
+"x:2087973522068869183:sickkids": {
+"keep": true,
+"why": "about SickKids hospital or tags @sickkids"
+},
+"x:2087964443099517169:sickkids": {
+"keep": true,
+"why": "DQ Miracle Treat hashtag #sickkids"
+},
+"x:2087950760562532700:sickkids": {
+"keep": true,
+"why": "about SickKids hospital or tags @sickkids"
+},
+"x:2087923591287275528:sickkids": {
+"keep": true,
+"why": "SickKids fetal cardiology symposium"
+},
+"x:2087902082258915520:cmn": {
+"keep": true,
+"why": "SickKids account, DQ Canada Miracle Treat"
+},
+"x:2087890272722002301:sickkids": {
+"keep": true,
+"why": "about SickKids hospital or tags @sickkids"
+},
+"x:2087874146923405371:sickkids": {
+"keep": true,
+"why": "tags @CHEO @sickkids"
+},
+"x:2087872057052672204:sickkids": {
+"keep": false,
+"why": "unclear, Dads of Milton"
+},
+"x:2087574331023130796:sickkids": {
+"keep": false,
+"why": "unrelated football"
+},
+"x:2087563371017367585:sickkids": {
+"keep": true,
+"why": "funds for @sickkids"
+},
+"x:2087560129747304484:sickkids": {
+"keep": true,
+"why": "about SickKids hospital or tags @sickkids"
+},
+"x:2087555970666807720:sickkids": {
+"keep": true,
+"why": "SickKids research study"
+},
+"x:2092356383588995409:sickkids": {
+"keep": true,
+"why": "about SickKids hospital or tags @sickkids"
+},
+"x:2092343871216754769:sickkids": {
+"keep": true,
+"why": "SickKids researchers honoured"
+},
+"x:2092320418052952439:sickkids": {
+"keep": false,
+"why": "cause not identified as SickKids"
+},
+"x:2092294912788066727:sickkids": {
+"keep": true,
+"why": "SickKids waiting room"
+},
+"x:2092281815629246692:sickkids": {
+"keep": false,
+"why": "generic hospital for sick children"
+},
+"x:2091994760407924830:sickkids": {
+"keep": true,
+"why": "golf in support of @sickkids"
+},
+"x:2091948841591284185:sickkids": {
+"keep": false,
+"why": "unrelated charity event"
+},
+"x:2091933320040898926:sickkids": {
+"keep": false,
+"why": "cause not identified as SickKids"
+},
+"x:2091820359582388308:sickkids": {
+"keep": false,
+"why": "unrelated spam"
+},
+"x:2091790178721440052:sickkids": {
+"keep": true,
+"why": "SickKids data breach"
+},
+"x:2091584386793648323:sickkids": {
+"keep": false,
+"why": "cause not identified as SickKids"
+},
+"x:2091311975439458760:sickkids": {
+"keep": false,
+"why": "generic media monitoring spam"
+},
+"x:2091284314151625155:sickkids": {
+"keep": false,
+"why": "generic media monitoring spam"
+},
+"x:2091265443914793433:sickkids": {
+"keep": false,
+"why": "generic media monitoring spam"
+},
+"x:2091257254188400842:sickkids": {
+"keep": false,
+"why": "cause not identified as SickKids"
+},
+"x:2091180825844777253:sickkids": {
+"keep": false,
+"why": "cyber news roundup, no clear link"
+},
+"x:2091030922372235707:sickkids": {
+"keep": false,
+"why": "cyber news roundup in Japanese"
+},
+"x:2090993479727866234:sickkids": {
+"keep": true,
+"why": "SickKids data breach"
+},
+"x:2090955390838354428:sickkids": {
+"keep": false,
+"why": "cyber news roundup in Japanese"
+},
+"x:2090846593956155897:sickkids": {
+"keep": true,
+"why": "SickKids data breach"
+},
+"x:2090836884779880563:sickkids": {
+"keep": true,
+"why": "SickKids data breach"
+},
+"x:2090825901806071890:sickkids": {
+"keep": true,
+"why": "SickKids data breach"
+},
+"x:2090817393144516776:sickkids": {
+"keep": true,
+"why": "SickKids data breach"
+},
+"x:2090758539752927558:sickkids": {
+"keep": true,
+"why": "SickKids data breach"
+},
+"x:2090641506012905714:sickkids": {
+"keep": true,
+"why": "about SickKids hospital or tags @sickkids"
+},
+"x:2090542915625898277:sickkids": {
+"keep": true,
+"why": "about SickKids hospital or tags @sickkids"
+},
+"x:2090508487432278102:sickkids": {
+"keep": true,
+"why": "SickKids data breach"
+},
+"x:2090486817543925796:sickkids": {
+"keep": true,
+"why": "about SickKids hospital or tags @sickkids"
+},
+"x:2090447758964461641:sickkids": {
+"keep": true,
+"why": "about SickKids hospital or tags @sickkids"
+},
+"x:2090438815311700435:sickkids": {
+"keep": true,
+"why": "SickKids IEMH newsletter"
+},
+"x:2090459002496774383:sickkids": {
+"keep": true,
+"why": "about SickKids hospital or tags @sickkids"
+},
+"x:2090433452717830531:sickkids": {
+"keep": true,
+"why": "about SickKids hospital or tags @sickkids"
+},
+"x:2090408997467636134:sickkids": {
+"keep": true,
+"why": "about SickKids hospital or tags @sickkids"
+},
+"x:2090197347263447454:sickkids": {
+"keep": false,
+"why": "no visible SickKids reference"
+},
+"x:2090348191463977119:sickkids": {
+"keep": true,
+"why": "about SickKids hospital or tags @sickkids"
+},
+"x:2090251366543601839:sickkids": {
+"keep": true,
+"why": "about SickKids hospital or tags @sickkids"
+},
+"x:2090217191652167807:sickkids": {
+"keep": false,
+"why": "unclear request"
+},
+"x:2090219234307473908:sickkids": {
+"keep": true,
+"why": "about SickKids hospital or tags @sickkids"
+},
+"x:2090193068246831377:sickkids": {
+"keep": true,
+"why": "about SickKids hospital or tags @sickkids"
+},
+"x:2090182985081323572:sickkids": {
+"keep": true,
+"why": "about SickKids hospital or tags @sickkids"
+},
+"x:2090178147123679248:sickkids": {
+"keep": true,
+"why": "about SickKids hospital or tags @sickkids"
+},
+"x:2090106901870600490:sickkids": {
+"keep": true,
+"why": "about SickKids hospital or tags @sickkids"
+},
+"x:2090103550126739693:sickkids": {
+"keep": true,
+"why": "about SickKids hospital or tags @sickkids"
+},
+"x:2090095010242875407:sickkids": {
+"keep": false,
+"why": "UK Royal Hospital for Sick Children"
+},
+"x:2090085803774931425:sickkids": {
+"keep": true,
+"why": "about SickKids hospital or tags @sickkids"
+},
+"x:2090085089417773340:sickkids": {
+"keep": true,
+"why": "about SickKids hospital or tags @sickkids"
+},
+"x:2090081690215477583:sickkids": {
+"keep": true,
+"why": "about SickKids hospital or tags @sickkids"
+},
+"x:2090064605594910938:sickkids": {
+"keep": true,
+"why": "about SickKids hospital or tags @sickkids"
+},
+"x:2090049655434322054:sickkids": {
+"keep": true,
+"why": "about SickKids hospital or tags @sickkids"
+},
+"x:2090044505642676344:sickkids": {
+"keep": true,
+"why": "about SickKids hospital or tags @sickkids"
+},
+"x:2090020309902479400:sickkids": {
+"keep": false,
+"why": "UK/NI club, not Toronto"
+},
+"x:2089991683194634359:sickkids": {
+"keep": true,
+"why": "about SickKids hospital or tags @sickkids"
+},
+"x:2089951428190031972:sickkids": {
+"keep": true,
+"why": "about SickKids hospital or tags @sickkids"
+},
+"x:2089934120860143944:sickkids": {
+"keep": true,
+"why": "about SickKids hospital or tags @sickkids"
+},
+"x:2089933947262075183:sickkids": {
+"keep": true,
+"why": "about SickKids hospital or tags @sickkids"
+},
+"x:2089912163812909505:sickkids": {
+"keep": true,
+"why": "about SickKids hospital or tags @sickkids"
+},
+"x:2089909794396106943:sickkids": {
+"keep": true,
+"why": "about SickKids hospital or tags @sickkids"
+},
+"x:2089907526888210584:sickkids": {
+"keep": true,
+"why": "about SickKids hospital or tags @sickkids"
+},
+"x:2089906798119485472:sickkids": {
+"keep": true,
+"why": "about SickKids hospital or tags @sickkids"
+},
+"x:2089898327181590618:sickkids": {
+"keep": true,
+"why": "about SickKids hospital or tags @sickkids"
+},
+"x:2089896883997082066:sickkids": {
+"keep": true,
+"why": "about SickKids hospital or tags @sickkids"
+},
+"x:2089879709521780924:sickkids": {
+"keep": true,
+"why": "about SickKids hospital or tags @sickkids"
+},
+"x:2089878145012772919:sickkids": {
+"keep": true,
+"why": "about SickKids hospital or tags @sickkids"
+},
+"x:2089878022853644709:sickkids": {
+"keep": true,
+"why": "about SickKids hospital or tags @sickkids"
+},
+"x:2089877451950219313:sickkids": {
+"keep": true,
+"why": "about SickKids hospital or tags @sickkids"
+},
+"x:2089871720752791904:sickkids": {
+"keep": true,
+"why": "about SickKids hospital or tags @sickkids"
+},
+"x:2089865472091295894:sickkids": {
+"keep": true,
+"why": "about SickKids hospital or tags @sickkids"
+},
+"x:2094808425964208359:sickkids": {
+"keep": false,
+"why": "Northern Ireland news"
+},
+"x:2094701799966175480:sickkids": {
+"keep": false,
+"why": "NYC hospital"
+},
+"x:2094593344030519758:sickkids": {
+"keep": false,
+"why": "mass tag, unrelated"
+},
+"x:2094526821857386657:sickkids": {
+"keep": true,
+"why": "Peel Crime Stoppers supports SickKids Foundation"
+},
+"x:2094214343764169090:sickkids": {
+"keep": false,
+"why": "unrelated appeal"
+},
+"x:2094062632235868404:sickkids": {
+"keep": true,
+"why": "SickKids IEMH newsletter"
+},
+"x:2093804586620375041:sickkids": {
+"keep": false,
+"why": "London hospital, Great Ormond Street"
+},
+"x:2093765847370092648:sickkids": {
+"keep": false,
+"why": "Northern Ireland news"
+},
+"x:2093723427727159387:sickkids": {
+"keep": false,
+"why": "Northern Ireland news"
+},
+"x:2093723104929251361:sickkids": {
+"keep": false,
+"why": "unrelated joke"
+},
+"x:2093719276146299086:sickkids": {
+"keep": false,
+"why": "Northern Ireland news"
+},
+"x:2093662192579047566:sickkids": {
+"keep": true,
+"why": "Extra Life Toronto Fan Expo for @sickkids"
+},
+"x:2093479380458889306:sickkids": {
+"keep": false,
+"why": "everyday phrase, #sickbaby"
+},
+"x:2093430134451613982:sickkids": {
+"keep": false,
+"why": "cause not identified as SickKids"
+},
+"x:2093111320576991667:sickkids": {
+"keep": false,
+"why": "no visible SickKids reference"
+},
+"x:2092999356425080930:sickkids": {
+"keep": false,
+"why": "unrelated Fan Expo"
+},
+"x:2092975483973464369:sickkids": {
+"keep": true,
+"why": "about SickKids hospital or tags @sickkids"
+},
+"x:2092920886412063021:sickkids": {
+"keep": false,
+"why": "generic hospital for sick children"
+},
+"x:2092731366492303748:sickkids": {
+"keep": true,
+"why": "tags @SickkidsNews"
+},
+"x:2092726872727547924:sickkids": {
+"keep": false,
+"why": "no clear SickKids reference"
+},
+"x:2092681158848868563:sickkids": {
+"keep": false,
+"why": "cause not identified as SickKids"
+},
+"x:2097385117572309462:sickkids": {
+"keep": true,
+"why": "about SickKids hospital or tags @sickkids"
+},
+"x:2097363957413486825:sickkids": {
+"keep": true,
+"why": "tags @CHEO @sickkids"
+},
+"x:2097354329258619388:sickkids": {
+"keep": true,
+"why": "tags @CHEO @sickkids"
+},
+"x:2097080802295071113:sickkids": {
+"keep": true,
+"why": "about SickKids hospital or tags @sickkids"
+},
+"x:2097080111883563343:sickkids": {
+"keep": true,
+"why": "about SickKids hospital or tags @sickkids"
+},
+"x:2096895403425693742:sickkids": {
+"keep": false,
+"why": "Kenya post, unrelated"
+},
+"x:2096763656168145275:sickkids": {
+"keep": false,
+"why": "generic hospital for sick children"
+},
+"x:2096429222591877349:sickkids": {
+"keep": true,
+"why": "about SickKids hospital or tags @sickkids"
+},
+"x:2096389294835269748:sickkids": {
+"keep": true,
+"why": "about SickKids hospital or tags @sickkids"
+},
+"x:2096389156100358567:sickkids": {
+"keep": true,
+"why": "OKC Thunder visit to @sickkids"
+},
+"x:2096176834245521818:sickkids": {
+"keep": false,
+"why": "sick kids in Palestine"
+},
+"x:2096175712206221422:sickkids": {
+"keep": false,
+"why": "Japanese sickkids-care"
+},
+"x:2096132443518439674:sickkids": {
+"keep": true,
+"why": "Freeman SickKids thread, tags @sickkids"
+},
+"x:2096068495041519714:sickkids": {
+"keep": false,
+"why": "CHOP, US hospital"
+},
+"x:2095976498658172966:sickkids": {
+"keep": true,
+"why": "SickKids news account"
+},
+"x:2095969592523014558:sickkids": {
+"keep": false,
+"why": "generic children's hospital"
+},
+"x:2095892060872007936:sickkids": {
+"keep": false,
+"why": "CHOP, US hospital"
+},
+"x:2095575687516082455:sickkids": {
+"keep": true,
+"why": "Kingston cycle raised for @sickkids"
+},
+"x:2095201490121961912:sickkids": {
+"keep": false,
+"why": "unrelated"
+},
+"x:2095104506140770338:sickkids": {
+"keep": false,
+"why": "mass tag, unrelated"
+},
+"x:2099570577447014449:sickkids": {
+"keep": true,
+"why": "about SickKids hospital or tags @sickkids"
+},
+"x:2099513245572731268:sickkids": {
+"keep": true,
+"why": "about SickKids hospital or tags @sickkids"
+},
+"x:2099498365901812032:sickkids": {
+"keep": true,
+"why": "SickKids IEMH newsletter"
+},
+"x:2098941736290508947:sickkids": {
+"keep": true,
+"why": "Sick Kids Foundation mention"
+},
+"x:2098432541246009426:sickkids": {
+"keep": false,
+"why": "flirty reply, not about hospital"
+},
+"x:2098420394982080512:sickkids": {
+"keep": true,
+"why": "D2L cycling for @sickkids"
+},
+"x:2098411268667257086:sickkids": {
+"keep": true,
+"why": "SickKids IEMH newsletter"
+},
+"x:2098238585937838389:sickkids": {
+"keep": true,
+"why": "about SickKids hospital or tags @sickkids"
+},
+"x:2098108564887797820:sickkids": {
+"keep": true,
+"why": "about SickKids hospital or tags @sickkids"
+},
+"x:2097880551021523026:sickkids": {
+"keep": false,
+"why": "generic phrase"
+},
+"x:2097794932559810998:sickkids": {
+"keep": false,
+"why": "unclear, truncated"
+},
+"x:2097776104085799259:sickkids": {
+"keep": false,
+"why": "unrelated"
+},
+"x:2102400746595537003:sickkids": {
+"keep": true,
+"why": "about SickKids hospital or tags @sickkids"
+},
+"x:2102393456479842322:sickkids": {
+"keep": true,
+"why": "SickKids IEMH newsletter"
+},
+"x:2102390724981301368:sickkids": {
+"keep": false,
+"why": "unrelated"
+},
+"x:2102095250571301283:sickkids": {
+"keep": true,
+"why": "SickKids, same author hospital post"
+},
+"x:2102093213624373681:sickkids": {
+"keep": true,
+"why": "about SickKids hospital or tags @sickkids"
+},
+"x:2102070997348123103:sickkids": {
+"keep": true,
+"why": "Aird & Berlis, Canderel Challenge for @sickkids"
+},
+"x:2101874498140295437:sickkids": {
+"keep": true,
+"why": "about SickKids hospital or tags @sickkids"
+},
+"x:2101583573513867655:sickkids": {
+"keep": false,
+"why": "unrelated cyber post"
+},
+"x:2101395956809781443:sickkids": {
+"keep": true,
+"why": "Caledon Fire BBQ for Sick Kids"
+},
+"x:2101316902962516343:sickkids": {
+"keep": true,
+"why": "about SickKids hospital or tags @sickkids"
+},
+"x:2101234915303928263:sickkids": {
+"keep": false,
+"why": "unrelated"
+},
+"x:2101230026599301570:sickkids": {
+"keep": false,
+"why": "historic London hospital"
+},
+"x:2101116566318584028:sickkids": {
+"keep": true,
+"why": "about SickKids hospital or tags @sickkids"
+},
+"x:2101089323030597649:sickkids": {
+"keep": true,
+"why": "SickKids ranked No. 1"
+},
+"x:2100999132848476650:sickkids": {
+"keep": true,
+"why": "SickKids ranking"
+},
+"x:2100980424675635538:sickkids": {
+"keep": true,
+"why": "SickKids ranking"
+},
+"x:2100990633246699557:sickkids": {
+"keep": true,
+"why": "SickKids ranking"
+},
+"x:2101052492964381083:sickkids": {
+"keep": true,
+"why": "sickkids.ca history link"
+},
+"x:2101034993178800341:sickkids": {
+"keep": true,
+"why": "about SickKids hospital or tags @sickkids"
+},
+"x:2100998127268626827:sickkids": {
+"keep": true,
+"why": "about SickKids hospital or tags @sickkids"
+},
+"x:2100966009238684046:sickkids": {
+"keep": true,
+"why": "about SickKids hospital or tags @sickkids"
+},
+"x:2100927685220254036:sickkids": {
+"keep": true,
+"why": "about SickKids hospital or tags @sickkids"
+},
+"x:2100878747368898567:sickkids": {
+"keep": false,
+"why": "Italian hospitals, unrelated"
+},
+"x:2100791064277799112:sickkids": {
+"keep": true,
+"why": "about SickKids hospital or tags @sickkids"
+},
+"x:2100729504536617367:sickkids": {
+"keep": true,
+"why": "about SickKids hospital or tags @sickkids"
+},
+"x:2100690395990569298:sickkids": {
+"keep": true,
+"why": "sickkids.ca staff charges link"
+},
+"x:2100680124555235441:sickkids": {
+"keep": true,
+"why": "about SickKids hospital or tags @sickkids"
+},
+"x:2100667927246909703:sickkids": {
+"keep": true,
+"why": "about SickKids hospital or tags @sickkids"
+},
+"x:2100585647626957060:sickkids": {
+"keep": true,
+"why": "SickKids IEMH newsletter"
+},
+"x:2100279856822985110:sickkids": {
+"keep": false,
+"why": "unrelated football"
+},
+"x:2100210159905657141:sickkids": {
+"keep": true,
+"why": "SickKids research"
+},
+"x:2100203823092449699:sickkids": {
+"keep": false,
+"why": "unrelated"
+},
+"x:2104886226990125463:sickkids": {
+"keep": false,
+"why": "unclear which hospital"
+},
+"x:2104606468322259394:sickkids": {
+"keep": true,
+"why": "SickKids ranking link"
+},
+"x:2104582244396327138:sickkids": {
+"keep": true,
+"why": "SickKids Leong Centre newsletter"
+},
+"x:2104538739129082332:sickkids": {
+"keep": false,
+"why": "unrelated study news"
+},
+"x:2104404582709264593:sickkids": {
+"keep": true,
+"why": "SickKids hospital towers Toronto"
+},
+"x:2104365477627597049:sickkids": {
+"keep": true,
+"why": "Freeman SickKids thread, tags @sickkids"
+},
+"x:2103872954710839539:sickkids": {
+"keep": true,
+"why": "SickKids Foundation donations"
+},
+"x:2103869609187119405:sickkids": {
+"keep": false,
+"why": "unrelated protest"
+},
+"x:2103397583502627157:sickkids": {
+"keep": true,
+"why": "care at SickKids hospital"
+},
+"x:2103195015312748593:sickkids": {
+"keep": false,
+"why": "unrelated"
+},
+"x:2102958158763438155:sickkids": {
+"keep": false,
+"why": "typo correction, unclear"
+},
+"x:2102800409467228551:sickkids": {
+"keep": true,
+"why": "BBQ for SickKids Foundation"
+},
+"x:2102768983791329404:sickkids": {
+"keep": true,
+"why": "Toronto realtor donates to SickKids"
+},
+"x:2102767126041784496:sickkids": {
+"keep": true,
+"why": "about SickKids hospital or tags @sickkids"
+},
+"x:2105377707072663977:sickkids": {
+"keep": true,
+"why": "about SickKids hospital or tags @sickkids"
+},
+"x:2105373336532312328:sickkids": {
+"keep": true,
+"why": "about SickKids hospital or tags @sickkids"
+},
+"x:2105373055237197864:sickkids": {
+"keep": true,
+"why": "about SickKids hospital or tags @sickkids"
+},
+"x:2105372997783781545:sickkids": {
+"keep": true,
+"why": "about SickKids hospital or tags @sickkids"
+},
+"x:2105356972396847148:sickkids": {
+"keep": true,
+"why": "about SickKids hospital or tags @sickkids"
+},
+"x:2105356878033088577:sickkids": {
+"keep": true,
+"why": "about SickKids hospital or tags @sickkids"
+},
+"x:2105356810110582832:sickkids": {
+"keep": true,
+"why": "about SickKids hospital or tags @sickkids"
+},
+"x:2105351883259019682:sickkids": {
+"keep": true,
+"why": "about SickKids hospital or tags @sickkids"
+},
+"x:2105289209112342929:sickkids": {
+"keep": true,
+"why": "about SickKids hospital or tags @sickkids"
+},
+"x:2105288899581055485:sickkids": {
+"keep": true,
+"why": "about SickKids hospital or tags @sickkids"
+},
+"x:2105277732330606816:sickkids": {
+"keep": true,
+"why": "history of SickKids"
+},
+"x:2105086658999644509:sickkids": {
+"keep": false,
+"why": "unrelated"
+},
+"x:2107878624128880872:sickkids": {
+"keep": false,
+"why": "Saudi congress, unrelated"
+},
+"x:2107803142440047091:sickkids": {
+"keep": false,
+"why": "postcard geography only"
+},
+"x:2107593023949512844:sickkids": {
+"keep": false,
+"why": "unrelated"
+},
+"x:2107569691858198782:sickkids": {
+"keep": false,
+"why": "unrelated"
+},
+"x:2107196955546009887:sickkids": {
+"keep": false,
+"why": "generic hospital for sick children"
+},
+"x:2107143543773126991:sickkids": {
+"keep": true,
+"why": "donate to SickKids Canada"
+},
+"x:2107108780173373818:sickkids": {
+"keep": false,
+"why": "unrelated"
+},
+"x:2107071680237482284:sickkids": {
+"keep": false,
+"why": "neonatal literature roundup"
+},
+"x:2106746648571289788:sickkids": {
+"keep": false,
+"why": "New Brunswick charity, sick kids phrase"
+},
+"x:2106688568760381701:sickkids": {
+"keep": false,
+"why": "mass tag, unrelated"
+},
+"x:2106540274876842029:sickkids": {
+"keep": false,
+"why": "unrelated"
+},
+"x:2106508599509856714:sickkids": {
+"keep": true,
+"why": "SickKids Labatt heart conference"
+},
+"x:2106493757072044141:sickkids": {
+"keep": false,
+"why": "unrelated"
+},
+"x:2106339256012583289:sickkids": {
+"keep": false,
+"why": "New Brunswick charity, sick kids phrase"
+},
+"x:2106034175933649058:sickkids": {
+"keep": false,
+"why": "hashtag on milk post, unclear"
+},
+"x:2105814027821867208:sickkids": {
+"keep": true,
+"why": "SickKids doctor honoured"
+},
+"x:2105712488935518292:sickkids": {
+"keep": true,
+"why": "SickKids hospital donations"
+},
+"x:2105490713458966604:sickkids": {
+"keep": true,
+"why": "about SickKids hospital or tags @sickkids"
+},
+"x:2110511449990709553:sickkids": {
+"keep": true,
+"why": "about SickKids hospital or tags @sickkids"
+},
+"x:2110510861424947597:sickkids": {
+"keep": false,
+"why": "no visible SickKids reference"
+},
+"x:2110276273792831770:sickkids": {
+"keep": false,
+"why": "Japanese sickkids-care"
+},
+"x:2110245932831007170:sickkids": {
+"keep": true,
+"why": "SickKids lottery"
+},
+"x:2110091405016043748:sickkids": {
+"keep": true,
+"why": "about SickKids hospital or tags @sickkids"
+},
+"x:2110032117891522619:sickkids": {
+"keep": false,
+"why": "Irish hospital"
+},
+"x:2109875671527006663:sickkids": {
+"keep": false,
+"why": "unrelated"
+},
+"x:2109675617188753613:sickkids": {
+"keep": false,
+"why": "UK ice hockey"
+},
+"x:2109596011291124135:sickkids": {
+"keep": true,
+"why": "Freeman SickKids thread, tags @sickkids"
+},
+"x:2109435881199173756:sickkids": {
+"keep": false,
+"why": "unrelated"
+},
+"x:2109256628025405546:sickkids": {
+"keep": false,
+"why": "history aside, not about org"
+},
+"x:2109113746383593506:sickkids": {
+"keep": true,
+"why": "Bayridge block party for @sickkids"
+},
+"x:2108988492323738017:sickkids": {
+"keep": false,
+"why": "Roots of Empathy, not SickKids"
+},
+"x:2108932031543677398:sickkids": {
+"keep": true,
+"why": "Toronto SickKids hospital"
+},
+"x:2108873697675346077:sickkids": {
+"keep": false,
+"why": "everyday phrase, #sickkids"
+},
+"x:2108464781594419413:sickkids": {
+"keep": false,
+"why": "generic phrase"
+},
+"x:2108357914239135821:sickkids": {
+"keep": true,
+"why": "One Direction visit #Sickkids"
+},
+"x:2108307476265222430:sickkids": {
+"keep": true,
+"why": "going to SickKids hospital"
+},
+"x:2108159918154940439:sickkids": {
+"keep": false,
+"why": "unrelated Belfast"
+},
+"x:2113010576561717658:sickkids": {
+"keep": true,
+"why": "tags @sickkids donation"
+},
+"x:2112676997000208428:sickkids": {
+"keep": false,
+"why": "unrelated MS conference"
+},
+"x:2112616168569606605:sickkids": {
+"keep": true,
+"why": "donation to SickKids AI"
+},
+"x:2112542416372748710:sickkids": {
+"keep": false,
+"why": "unrelated Chinese post"
+},
+"x:2112242253204717781:sickkids": {
+"keep": true,
+"why": "SickKids IEMH newsletter"
+},
+"x:2111913835921657955:sickkids": {
+"keep": false,
+"why": "Irish children's hospital"
+},
+"x:2111838912691794412:sickkids": {
+"keep": true,
+"why": "SickKids #1 pediatric hospital"
+},
+"x:2111338039473586537:sickkids": {
+"keep": false,
+"why": "unrelated spam"
+},
+"x:2111241634243551615:sickkids": {
+"keep": false,
+"why": "unrelated Chinese post"
+},
+"x:2115558180713337197:sickkids": {
+"keep": true,
+"why": "SickKids Life Line campaign"
+},
+"x:2115171321520754887:sickkids": {
+"keep": true,
+"why": "Raptors family donates, Toronto children's health"
+},
+"x:2115108931575919059:sickkids": {
+"keep": true,
+"why": "tags @sickkids partner"
+},
+"x:2115108653934006437:sickkids": {
+"keep": true,
+"why": "tags @sickkids partner"
+},
+"x:2114772678485942534:sickkids": {
+"keep": false,
+"why": "unrelated research RFP"
+},
+"x:2114740803092328693:sickkids": {
+"keep": true,
+"why": "SickKids Life on the Line ad"
+},
+"x:2114719043739697643:sickkids": {
+"keep": true,
+"why": "HCAT donates to SickKids Foundation"
+},
+"x:2114356347160424728:sickkids": {
+"keep": true,
+"why": "SickKids IEMH newsletter"
+},
+"x:2114148188034605443:sickkids": {
+"keep": false,
+"why": "cause not identified as SickKids"
+},
+"x:2114050823864918335:sickkids": {
+"keep": false,
+"why": "unrelated news roundup"
+},
+"x:2113952736915906676:sickkids": {
+"keep": false,
+"why": "unrelated"
+},
+"x:2113734509313331564:sickkids": {
+"keep": true,
+"why": "SickKids researchers honoured"
+},
+"x:2113296110953312579:sickkids": {
+"keep": true,
+"why": "HCAT donation to @sickkids"
+},
+"x:2113269104740098072:sickkids": {
+"keep": true,
+"why": "about SickKids hospital or tags @sickkids"
+},
+"x:2113254227707339172:sickkids": {
+"keep": true,
+"why": "SickKids genetics guidelines"
+},
+"x:2118123068740771846:sickkids": {
+"keep": true,
+"why": "SickKids commercials"
+},
+"x:2118095392499712160:sickkids": {
+"keep": false,
+"why": "Extra Life generic, hospital unnamed"
+},
+"x:2118042679867293877:sickkids": {
+"keep": false,
+"why": "cause not identified as SickKids"
+},
+"x:2118010748982985043:sickkids": {
+"keep": true,
+"why": "about SickKids hospital or tags @sickkids"
+},
+"x:2118004188156510279:sickkids": {
+"keep": true,
+"why": "about SickKids hospital or tags @sickkids"
+},
+"x:2117995326640410658:sickkids": {
+"keep": true,
+"why": "about SickKids hospital or tags @sickkids"
+},
+"x:2117744507827405086:sickkids": {
+"keep": true,
+"why": "CMN thanks @sickkids and The Brick"
+},
+"x:2117734958571684153:sickkids": {
+"keep": false,
+"why": "VIA Rail list, SickKids not visible"
+},
+"x:2117713503025020955:sickkids": {
+"keep": false,
+"why": "VIA Rail list, SickKids not visible"
+},
+"x:2117693262324453577:sickkids": {
+"keep": true,
+"why": "SickKids IEMH newsletter"
+},
+"x:2117643184608350547:sickkids": {
+"keep": true,
+"why": "about SickKids hospital or tags @sickkids"
+},
+"x:2117632850933563397:sickkids": {
+"keep": true,
+"why": "about SickKids hospital or tags @sickkids"
+},
+"x:2117617806040875450:sickkids": {
+"keep": true,
+"why": "SickKids allergy research"
+},
+"x:2117335393553326218:sickkids": {
+"keep": true,
+"why": "SickKids funding campaign"
+},
+"x:2117161728459112846:sickkids": {
+"keep": false,
+"why": "generic hospital for sick children"
+},
+"x:2117059121480663159:sickkids": {
+"keep": true,
+"why": "Common Compass visits @sickkids"
+},
+"x:2116949536216093019:sickkids": {
+"keep": false,
+"why": "Edinburgh hospital"
+},
+"x:2116865362885034450:sickkids": {
+"keep": true,
+"why": "about SickKids hospital or tags @sickkids"
+},
+"x:2116849514661208230:sickkids": {
+"keep": false,
+"why": "Great Ormond Street"
+},
+"x:2116832377586553170:sickkids": {
+"keep": false,
+"why": "generic phrase"
+},
+"x:2116757619205386685:sickkids": {
+"keep": true,
+"why": "Riftbound tickets to @sickkids Foundation"
+},
+"x:2116662039255089172:sickkids": {
+"keep": true,
+"why": "Extra Life stream for SickKids Toronto"
+},
+"x:2116488614020321391:sickkids": {
+"keep": false,
+"why": "UK ice hockey"
+},
+"x:2116477837997638056:sickkids": {
+"keep": false,
+"why": "unrelated journal news"
+},
+"x:2116158911116153183:sickkids": {
+"keep": true,
+"why": "@sickkids research grant"
+},
+"x:2116194081000874393:sickkids": {
+"keep": false,
+"why": "unrelated Chad post"
+},
+"x:2116174231855648776:sickkids": {
+"keep": true,
+"why": "about SickKids hospital or tags @sickkids"
+},
+"x:2116045265769828681:sickkids": {
+"keep": false,
+"why": "Disney history, other hospital"
+},
+"x:2115616771470401848:sickkids": {
+"keep": false,
+"why": "Japanese sickkids-care"
+},
+"x:2120513389646524630:sickkids": {
+"keep": false,
+"why": "UK ice hockey"
+},
+"x:2120309568861593729:sickkids": {
+"keep": false,
+"why": "generic phrase, unclear"
+},
+"x:2120215071993332053:sickkids": {
+"keep": false,
+"why": "unrelated charity"
+},
+"x:2119906998774903047:sickkids": {
+"keep": true,
+"why": "proceeds to @sickkids"
+},
+"x:2119488616464543833:sickkids": {
+"keep": false,
+"why": "St. Jude"
+},
+"x:2119444838735114705:sickkids": {
+"keep": true,
+"why": "about SickKids hospital or tags @sickkids"
+},
+"x:2119153271034335547:sickkids": {
+"keep": false,
+"why": "unclear which city"
+},
+"x:2119129301962444869:sickkids": {
+"keep": false,
+"why": "unrelated news roundup"
+},
+"x:2119116162294517806:sickkids": {
+"keep": false,
+"why": "unrelated"
+},
+"x:2119097813015334979:sickkids": {
+"keep": true,
+"why": "VIA Rail rides for SickKids patients"
+},
+"x:2119056290462785771:sickkids": {
+"keep": true,
+"why": "son at SickKids ER"
+},
+"x:2119052613391925466:sickkids": {
+"keep": true,
+"why": "Extra Life for @sickkids"
+},
+"x:2119050595869106585:sickkids": {
+"keep": true,
+"why": "Extra Life for @sickkids"
+},
+"x:2118903626865459409:sickkids": {
+"keep": true,
+"why": "SickKids doctor CBC link"
+},
+"x:2118835640414744922:sickkids": {
+"keep": true,
+"why": "SickKids doctor CBC link"
+},
+"x:2118730598013632976:sickkids": {
+"keep": false,
+"why": "everyday phrase hashtag"
+},
+"x:2118720079437181269:sickkids": {
+"keep": true,
+"why": "about SickKids hospital or tags @sickkids"
+},
+"x:2118715078715244831:sickkids": {
+"keep": true,
+"why": "about SickKids hospital or tags @sickkids"
+},
+"x:2118700021122232676:sickkids": {
+"keep": true,
+"why": "Walmart SickKids ad"
+},
+"x:2118531363057917987:sickkids": {
+"keep": true,
+"why": "visit to SickKids hospital"
+},
+"x:2118524863266885952:sickkids": {
+"keep": true,
+"why": "Extra Life Toronto @sickkids"
+},
+"x:2118518043706012157:sickkids": {
+"keep": true,
+"why": "Extra Life Toronto @sickkids"
+},
+"x:2118516057308897463:sickkids": {
+"keep": true,
+"why": "Extra Life Toronto @sickkids"
+},
+"x:2118499660083962014:sickkids": {
+"keep": true,
+"why": "Extra Life Toronto @sickkids"
+},
+"x:2118449845837156642:sickkids": {
+"keep": true,
+"why": "about SickKids hospital or tags @sickkids"
+},
+"x:2118357620926918844:sickkids": {
+"keep": true,
+"why": "about SickKids hospital or tags @sickkids"
+},
+"x:2118336691887063515:sickkids": {
+"keep": true,
+"why": "about SickKids hospital or tags @sickkids"
+},
+"x:2118324884950634628:sickkids": {
+"keep": true,
+"why": "about SickKids hospital or tags @sickkids"
+},
+"x:2118302610252063050:sickkids": {
+"keep": true,
+"why": "about SickKids hospital or tags @sickkids"
+},
+"x:2123178415998021814:sickkids": {
+"keep": true,
+"why": "@sickkids HealtheFuture campaign"
+},
+"x:2122744521104449654:sickkids": {
+"keep": false,
+"why": "UK ice hockey"
+},
+"x:2122487413360460169:sickkids": {
+"keep": true,
+"why": "Raptors visit Sickkids patient"
+},
+"x:2122398082738377195:sickkids": {
+"keep": false,
+"why": "unrelated"
+},
+"x:2122293017969049887:sickkids": {
+"keep": false,
+"why": "unrelated"
+},
+"x:2122013812199202951:sickkids": {
+"keep": true,
+"why": "cancer treated at Sickkids"
+},
+"x:2121868471029879045:sickkids": {
+"keep": false,
+"why": "unrelated"
+},
+"x:2121719419223044552:sickkids": {
+"keep": false,
+"why": "unrelated"
+},
+"x:2121605392434114892:sickkids": {
+"keep": false,
+"why": "Banting history"
+},
+"x:2121579438072865244:sickkids": {
+"keep": true,
+"why": "complaint to @sickkids"
+},
+"x:2121468166828146838:sickkids": {
+"keep": false,
+"why": "Banting history"
+},
+"x:2121364737443217780:sickkids": {
+"keep": true,
+"why": "SickKids doctor on screen time"
+},
+"x:2121360330173346119:sickkids": {
+"keep": true,
+"why": "SickKids research exhibition"
+},
+"x:2121296811197428169:sickkids": {
+"keep": false,
+"why": "rental ad"
+},
+"x:2121114575110054083:sickkids": {
+"keep": true,
+"why": "about SickKids hospital or tags @sickkids"
+},
+"x:2121039556254281777:sickkids": {
+"keep": false,
+"why": "unclear which city"
+},
+"x:2120952398440993073:sickkids": {
+"keep": true,
+"why": "SickKids genetic counselling"
+},
+"x:2120898766492381239:sickkids": {
+"keep": false,
+"why": "unrelated NFT event"
+},
+"x:2125727367410655695:sickkids": {
+"keep": true,
+"why": "SickKids researcher honoured"
+},
+"x:2125669619453047091:sickkids": {
+"keep": true,
+"why": "SickKids EDS clinic"
+},
+"x:2125656371957821883:sickkids": {
+"keep": true,
+"why": "Alamos Gold supports @sickkids"
+},
+"x:2125577821959704838:sickkids": {
+"keep": false,
+"why": "unrelated radio show"
+},
+"x:2125254454756737322:sickkids": {
+"keep": true,
+"why": "Retraction Watch, SickKids Koren"
+},
+"x:2125206041273012575:sickkids": {
+"keep": false,
+"why": "Shriners"
+},
+"x:2125070731138441244:sickkids": {
+"keep": false,
+"why": "no clear SickKids reference"
+},
+"x:2124959001888907350:sickkids": {
+"keep": true,
+"why": "@sickkids doctor on Bill C-34"
+},
+"x:2124929837093601630:sickkids": {
+"keep": false,
+"why": "unrelated"
+},
+"x:2124920539315626113:sickkids": {
+"keep": false,
+"why": "no SickKids reference visible"
+},
+"x:2124903711541490162:sickkids": {
+"keep": true,
+"why": "GTHL hockey for @sickkids"
+},
+"x:2124884835223400957:sickkids": {
+"keep": true,
+"why": "Retraction link naming SickKids"
+},
+"x:2124883053600501949:sickkids": {
+"keep": true,
+"why": "@sickkids masking criticism"
+},
+"x:2124880770686755029:sickkids": {
+"keep": true,
+"why": "SickKids IEMH institute"
+},
+"x:2124849533033095618:sickkids": {
+"keep": true,
+"why": "Toronto Marriott fundraiser, likely SickKids"
+},
+"x:2124760303627866544:sickkids": {
+"keep": false,
+"why": "unrelated Arabic post"
+},
+"x:2124728501152403644:sickkids": {
+"keep": false,
+"why": "unrelated shooting"
+},
+"x:2124582651877302373:sickkids": {
+"keep": true,
+"why": "SickKids and Lancet"
+},
+"x:2124518186066251961:sickkids": {
+"keep": true,
+"why": "SickKids IEMH symposium"
+},
+"x:2124423493236503019:sickkids": {
+"keep": true,
+"why": "SickKids researcher employer"
+},
+"x:2124202704998170632:sickkids": {
+"keep": true,
+"why": "Retraction link naming SickKids"
+},
+"x:2124202702708121876:sickkids": {
+"keep": false,
+"why": "German Lancet post, no SickKids"
+},
+"x:2124045871365108192:sickkids": {
+"keep": false,
+"why": "unrelated Arabic post"
+},
+"x:2123972101325623795:sickkids": {
+"keep": true,
+"why": "Retraction link naming SickKids"
+},
+"x:2123822531605934122:sickkids": {
+"keep": false,
+"why": "hospital projects, SickKids not visible"
+},
+"x:2123578137854267815:sickkids": {
+"keep": false,
+"why": "unrelated drug report"
+},
+"x:2123546372213502367:sickkids": {
+"keep": true,
+"why": "Ontario ambulatory tower at SickKids"
+},
+"x:2123507729734275379:sickkids": {
+"keep": false,
+"why": "unrelated lacrosse"
+},
+"x:2123467389165764980:sickkids": {
+"keep": true,
+"why": "Hospital for Sick Children Motherisk"
+},
+"x:2123431022238875879:sickkids": {
+"keep": true,
+"why": "SickKids IEMH symposium"
+},
+"x:2123440908884742380:sickkids": {
+"keep": false,
+"why": "cancer game, not SickKids"
+},
+"x:2127819633923141656:sickkids": {
+"keep": true,
+"why": "SickKids Leong Centre newsletter"
+},
+"x:2127795224390852822:sickkids": {
+"keep": true,
+"why": "Dynadot supports SickKids Foundation"
+},
+"x:2127770247973532108:sickkids": {
+"keep": false,
+"why": "rental ad"
+},
+"x:2127564006344769714:sickkids": {
+"keep": true,
+"why": "@sickkids rep at Billy Bishop"
+},
+"x:2127462434655121766:sickkids": {
+"keep": true,
+"why": "50/50 for @sickkids"
+},
+"x:2127399892813279261:sickkids": {
+"keep": false,
+"why": "cause not identified as SickKids"
+},
+"x:2127254831555338337:sickkids": {
+"keep": false,
+"why": "hashtag in flu post, everyday phrase"
+},
+"x:2127205043535290761:sickkids": {
+"keep": true,
+"why": "SickKids appointment reference"
+},
+"x:2127011903968845932:sickkids": {
+"keep": false,
+"why": "Great Ormond Street"
+},
+"x:2126771625261514907:sickkids": {
+"keep": false,
+"why": "unclear"
+},
+"x:2126732535556116498:sickkids": {
+"keep": true,
+"why": "SickKids Ontario schools report"
+},
+"x:2126538180987965753:sickkids": {
+"keep": false,
+"why": "unrelated hockey"
+},
+"x:2126270573575577812:sickkids": {
+"keep": false,
+"why": "no SickKids reference visible"
+},
+"x:2126197966251696179:sickkids": {
+"keep": false,
+"why": "unrelated football"
+},
+"x:2126049604332314783:sickkids": {
+"keep": false,
+"why": "unrelated football"
+},
+"x:2125982921119179221:sickkids": {
+"keep": false,
+"why": "unrelated football"
+},
+"x:2125967971264721287:sickkids": {
+"keep": true,
+"why": "SickKids IEMH institute"
+},
+"x:2125231795654332599:sickkids": {
+"keep": false,
+"why": "rental ad"
+},
+"x:2123483058590646384:sickkids": {
+"keep": false,
+"why": "no SickKids reference visible"
+},
+"reddit:1y85g2i:cmn": {
+"keep": false,
+"why": "Jacksonville US events"
+},
+"reddit:1y1jb8x:cmn": {
+"keep": true,
+"why": "New Brunswick events roundup incl CMN"
+},
+"reddit:1xq44ts:cmn": {
+"keep": false,
+"why": "US gaming team, location unclear"
+},
+"reddit:1xpgf49:cmn": {
+"keep": true,
+"why": "BC Children's CMN fundraising"
+},
+"reddit:1xmj6tw:cmn": {
+"keep": true,
+"why": "BC Children's Extra Life stream"
+},
+"reddit:1xjqtan:cmn": {
+"keep": true,
+"why": "Victoria BC game fundraiser for CMN"
+},
+"reddit:1xjqq68:cmn": {
+"keep": true,
+"why": "Victoria BC game fundraiser for CMN"
+},
+"reddit:1vuidgx:cmn": {
+"keep": true,
+"why": "Steinbach Miracle Treat Day"
+},
+"reddit:1vlnveh:cmn": {
+"keep": false,
+"why": "unclear location"
+},
+"reddit:1v4dzd4:cmn": {
+"keep": false,
+"why": "US Jeep giveaway"
+},
+"reddit:1us0xa1:makeawish": {
+"keep": true,
+"why": "Make-A-Wish Rêves d'enfants Canada ride"
+},
+"reddit:1y7zvb2:makeawish": {
+"keep": true,
+"why": "Alberta Ghostbusters MAW Canada"
+},
+"reddit:1y75rx5:makeawish": {
+"keep": false,
+"why": "unrelated"
+},
+"reddit:1y6h5x5:makeawish": {
+"keep": true,
+"why": "New Brunswick events roundup incl MAW"
+},
+"reddit:1xtofkr:makeawish": {
+"keep": false,
+"why": "unrelated trading post"
+},
+"reddit:1xs5t90:makeawish": {
+"keep": false,
+"why": "unrelated"
+},
+"reddit:1xs3lo4:makeawish": {
+"keep": false,
+"why": "fiction"
+},
+"reddit:1xqzabn:makeawish": {
+"keep": false,
+"why": "quiz"
+},
+"reddit:1xphhwa:makeawish": {
+"keep": false,
+"why": "fiction"
+},
+"reddit:1xoomyc:makeawish": {
+"keep": false,
+"why": "unrelated"
+},
+"reddit:1xg4zce:makeawish": {
+"keep": false,
+"why": "hospital op-ed, no MAW"
+},
+"reddit:1xg4ybx:makeawish": {
+"keep": false,
+"why": "hospital op-ed, no MAW"
+},
+"reddit:1xd2lxt:makeawish": {
+"keep": false,
+"why": "hospital op-ed, no MAW"
+},
+"reddit:1xcsm1a:makeawish": {
+"keep": false,
+"why": "unrelated"
+},
+"reddit:1xcofdr:makeawish": {
+"keep": false,
+"why": "unrelated"
+},
+"reddit:1xchi0t:makeawish": {
+"keep": false,
+"why": "unrelated"
+},
+"reddit:1x41mzk:makeawish": {
+"keep": false,
+"why": "phrase only"
+},
+"reddit:1x2ymkn:makeawish": {
+"keep": false,
+"why": "phrase only"
+},
+"reddit:1wxzb3k:makeawish": {
+"keep": true,
+"why": "Crumbl Canada with MAW Canada"
+},
+"reddit:1wxtatg:makeawish": {
+"keep": true,
+"why": "Crumbl Canada MAW cookie"
+},
+"reddit:1wqfz8g:makeawish": {
+"keep": false,
+"why": "phrase only"
+},
+"reddit:1wpjci9:makeawish": {
+"keep": false,
+"why": "unrelated"
+},
+"reddit:1wpj9tx:makeawish": {
+"keep": false,
+"why": "unrelated"
+},
+"reddit:1wm8k24:makeawish": {
+"keep": true,
+"why": "Nova Scotia sailors for Make a Wish"
+},
+"reddit:1wj92rw:makeawish": {
+"keep": false,
+"why": "phrase only"
+},
+"reddit:1w9pa23:makeawish": {
+"keep": true,
+"why": "Vancouver Swift seats donated to Make-A-Wish"
+},
+"reddit:1w9leyh:makeawish": {
+"keep": true,
+"why": "Vancouver Swift seats donated to Make-A-Wish"
+},
+"reddit:1w5w60x:makeawish": {
+"keep": false,
+"why": "unrelated"
+},
+"reddit:1vqb7qh:makeawish": {
+"keep": false,
+"why": "unrelated"
+},
+"reddit:1vokzll:makeawish": {
+"keep": false,
+"why": "Denver events"
+},
+"reddit:1vl50bi:makeawish": {
+"keep": true,
+"why": "Calgary Ghostbuster wish"
+},
+"reddit:1vjeu5o:makeawish": {
+"keep": true,
+"why": "Alberta Ghostbusters MAW Canada"
+},
+"reddit:1viyi3i:makeawish": {
+"keep": true,
+"why": "Calgary mayor, MAW Canada"
+},
+"reddit:1vbsrfb:makeawish": {
+"keep": true,
+"why": "Calgary Stampede wish"
+},
+"reddit:1va05m7:makeawish": {
+"keep": false,
+"why": "unrelated"
+},
+"reddit:1v192gs:makeawish": {
+"keep": false,
+"why": "unrelated"
+},
+"reddit:1v146r2:makeawish": {
+"keep": false,
+"why": "phrase only"
+},
+"reddit:1y1373p:makeawish": {
+"keep": false,
+"why": "Maine events"
+},
+"reddit:1y10vsg:makeawish": {
+"keep": false,
+"why": "Maine events"
+},
+"reddit:1xyqfyt:makeawish": {
+"keep": false,
+"why": "Maine events"
+},
+"reddit:1y7xj1k:rmhc": {
+"keep": false,
+"why": "unclear, no RMH visible"
+},
+"reddit:1y1obmi:rmhc": {
+"keep": false,
+"why": "no RMH visible"
+},
+"reddit:1y0qjk3:rmhc": {
+"keep": false,
+"why": "unrelated"
+},
+"reddit:1xyzfe2:rmhc": {
+"keep": true,
+"why": "Canucks visit BC Children's and RMH BC"
+},
+"reddit:1xsvzs1:rmhc": {
+"keep": false,
+"why": "unrelated"
+},
+"reddit:1xieud6:rmhc": {
+"keep": false,
+"why": "unrelated"
+},
+"reddit:1vu641w:rmhc": {
+"keep": true,
+"why": "BC family seeking paediatric lodging, Canada"
+},
+"reddit:1vbab5k:rmhc": {
+"keep": true,
+"why": "Edmonton RMH GoFundMe"
+},
+"reddit:1ya6o0j:sickkids": {
+"keep": false,
+"why": "unrelated rental complaint"
+},
+"reddit:1ya6nev:sickkids": {
+"keep": false,
+"why": "unrelated rental complaint"
+},
+"reddit:1y9q2ni:sickkids": {
+"keep": false,
+"why": "no SickKids reference visible"
+},
+"reddit:1y6grj4:sickkids": {
+"keep": false,
+"why": "no SickKids reference visible"
+},
+"reddit:1y3lbuw:sickkids": {
+"keep": false,
+"why": "unrelated shooting"
+},
+"reddit:1y23r0o:sickkids": {
+"keep": false,
+"why": "no SickKids reference visible"
+},
+"reddit:1xwd6xx:sickkids": {
+"keep": false,
+"why": "unrelated"
+},
+"reddit:1xtva8p:sickkids": {
+"keep": true,
+"why": "SickKids research volunteer"
+},
+"reddit:1xti01v:sickkids": {
+"keep": false,
+"why": "unrelated"
+},
+"reddit:1xqmnse:sickkids": {
+"keep": true,
+"why": "Toronto hospitals incl SickKids"
+},
+"reddit:1xo0p8o:sickkids": {
+"keep": true,
+"why": "SickKids research volunteer"
+},
+"reddit:1xnylwf:sickkids": {
+"keep": false,
+"why": "unrelated"
+},
+"reddit:1xn3u4b:sickkids": {
+"keep": false,
+"why": "unrelated"
+},
+"reddit:1xmicig:sickkids": {
+"keep": false,
+"why": "unrelated"
+},
+"reddit:1xi88z5:sickkids": {
+"keep": false,
+"why": "unrelated"
+},
+"reddit:1xhtm7h:sickkids": {
+"keep": false,
+"why": "unrelated"
+},
+"reddit:1xhol5c:sickkids": {
+"keep": true,
+"why": "SickKids volunteer application"
+},
+"reddit:1xh3ugc:sickkids": {
+"keep": false,
+"why": "unrelated"
+},
+"reddit:1xgta01:sickkids": {
+"keep": false,
+"why": "unrelated"
+},
+"reddit:1xge8t3:sickkids": {
+"keep": false,
+"why": "unrelated"
+},
+"reddit:1xdp3c9:sickkids": {
+"keep": false,
+"why": "unrelated"
+},
+"reddit:1xd5ap8:sickkids": {
+"keep": false,
+"why": "unrelated"
+},
+"reddit:1xa7sg6:sickkids": {
+"keep": false,
+"why": "unrelated"
+},
+"reddit:1xa36b7:sickkids": {
+"keep": true,
+"why": "stolen glasses at Sick Kids hospital"
+},
+"reddit:1x9nlyn:sickkids": {
+"keep": true,
+"why": "stolen glasses at Sick Kids hospital"
+},
+"reddit:1x9ni1j:sickkids": {
+"keep": true,
+"why": "stolen glasses at Sick Kids hospital"
+},
+"reddit:1x9k37z:sickkids": {
+"keep": true,
+"why": "Sick Kids hospital NICU visit"
+},
+"reddit:1x7scr4:sickkids": {
+"keep": false,
+"why": "unrelated"
+},
+"reddit:1x5zr85:sickkids": {
+"keep": true,
+"why": "SickKids volunteer program"
+},
+"reddit:1x5tuje:sickkids": {
+"keep": true,
+"why": "SickKids lab interview"
+},
+"reddit:1x5tpxh:sickkids": {
+"keep": true,
+"why": "SickKids lab interview"
+},
+"reddit:1x4k809:sickkids": {
+"keep": true,
+"why": "treated at Sick Kids as child"
+},
+"reddit:1x4is6h:sickkids": {
+"keep": true,
+"why": "SickKids research volunteer"
+},
+"reddit:1x1zt8b:sickkids": {
+"keep": false,
+"why": "unrelated"
+},
+"reddit:1x1d4l7:sickkids": {
+"keep": true,
+"why": "SickKids job callbacks"
+},
+"reddit:1x081vh:sickkids": {
+"keep": true,
+"why": "Leafs goals for SickKids"
+},
+"reddit:1wxoxgr:sickkids": {
+"keep": false,
+"why": "no SickKids reference visible"
+},
+"reddit:1ww6bky:sickkids": {
+"keep": false,
+"why": "unrelated"
+},
+"reddit:1wvd73x:sickkids": {
+"keep": false,
+"why": "unrelated"
+},
+"bluesky:at://did:plc:wvi6p3lgutgm6xdebke5t63j/app.bsky.feed.post/3mqkdreafxi2f:cmn": {
+"keep": false,
+"why": "generic US and Canada"
+},
+"bluesky:at://did:plc:z3ubxq26wqkeewkky7tnrwte/app.bsky.feed.post/3msytoohrhs24:cmn": {
+"keep": true,
+"why": "Stollery CMN Miracle Treat Day"
+},
+"bluesky:at://did:plc:npsdvuut6u6xkffmq3vx3wg4/app.bsky.feed.post/3msy2jrfq3224:cmn": {
+"keep": false,
+"why": "unclear if Canadian"
+},
+"bluesky:at://did:plc:kk2qfkklvseeycfjht7m26mq/app.bsky.feed.post/3mrzsyo6oek24:cmn": {
+"keep": false,
+"why": "US Oklahoma"
+},
+"bluesky:at://did:plc:z3ubxq26wqkeewkky7tnrwte/app.bsky.feed.post/3murhb2npx22g:cmn": {
+"keep": true,
+"why": "Stollery CMN support"
+},
+"bluesky:at://did:plc:wvi6p3lgutgm6xdebke5t63j/app.bsky.feed.post/3mttsd5bzml2n:cmn": {
+"keep": false,
+"why": "generic US and Canada"
+},
+"bluesky:at://did:plc:c42fywq34qstul53jungzfhh/app.bsky.feed.post/3mxrrrq77wk2w:cmn": {
+"keep": true,
+"why": "Victoria BC game fundraiser for CMN"
+},
+"bluesky:at://did:plc:bdz4lvwoepe45tsoekoskave/app.bsky.feed.post/3mydfmsot7s25:cmn": {
+"keep": false,
+"why": "generic US and Canada"
+},
+"bluesky:at://did:plc:as332t7ahoyplhtjgwd75pzl/app.bsky.feed.post/3mzgztzm7sk2y:cmn": {
+"keep": true,
+"why": "BC Children's Extra Life CMN"
+},
+"bluesky:at://did:plc:w7c7vcxoxna43p7lin7vbim4/app.bsky.feed.post/3mzm6j5e3k22d:cmn": {
+"keep": false,
+"why": "generic US and Canada"
+},
+"bluesky:at://did:plc:6xsva6ea2azzo2a7aotp5tp5/app.bsky.feed.post/3mt27vvgt6u2c:cmn": {
+"keep": true,
+"why": "McMaster Children's Miracle Treat Day"
+},
+"bluesky:at://did:plc:m6k3eysxsmvtztf6bxgx4b7m/app.bsky.feed.post/3msz5moun7k2g:cmn": {
+"keep": true,
+"why": "Alberta Children's Miracle Treat Day"
+},
+"bluesky:at://did:plc:6xsva6ea2azzo2a7aotp5tp5/app.bsky.feed.post/3mslgrsnapa27:cmn": {
+"keep": true,
+"why": "McMaster Children's Miracle Treat Day"
+},
+"bluesky:at://did:plc:rekab24kuog6enbb4fzf5i6a/app.bsky.feed.post/3mtvo7asrys2c:cmn": {
+"keep": true,
+"why": "IWK Miracle Treat Day"
+},
+"bluesky:at://did:plc:ep2jpotirhbqgcip2pi7cqne/app.bsky.feed.post/3mszvskswrn2k:cmn": {
+"keep": true,
+"why": "BC Children's Miracle Treat Day"
+},
+"bluesky:at://did:plc:zd75oeaqltsoejyxiobqbgct/app.bsky.feed.post/3msz7syv6fm2n:cmn": {
+"keep": true,
+"why": "Ottawa DQ Miracle Treat Day"
+},
+"bluesky:at://did:plc:phyzkag74ic5v2wuxhwid7jd/app.bsky.feed.post/3msxzkilvvk2v:cmn": {
+"keep": true,
+"why": "Miracle Treat Day (Canada)"
+},
+"bluesky:at://did:plc:22wnbkngjrbzf3uysw3pklai/app.bsky.feed.post/3msxxqceh5c2v:cmn": {
+"keep": true,
+"why": "Alberta Children's Miracle Treat Day"
+},
+"bluesky:at://did:plc:rekab24kuog6enbb4fzf5i6a/app.bsky.feed.post/3msxgq2igp225:cmn": {
+"keep": true,
+"why": "IWK Miracle Treat Day"
+},
+"bluesky:at://did:plc:4v4da2z4f6pj7d3pygtgbw6o/app.bsky.feed.post/3msw3a27zjq27:cmn": {
+"keep": true,
+"why": "Edmonton Miracle Treat Day"
+},
+"bluesky:at://did:plc:3naaxyqw4gyttntwisrqdys2/app.bsky.feed.post/3msvnq2liao2o:cmn": {
+"keep": true,
+"why": "Jim Pattison Miracle Treat Day"
+},
+"bluesky:at://did:plc:3u34wfkamlrxdvck5ilio6hl/app.bsky.feed.post/3msswmr3nnk2o:cmn": {
+"keep": true,
+"why": "DQ Canada Miracle Treat Day"
+},
+"bluesky:at://did:plc:oscydrjaziwnvzhv7fielyh4/app.bsky.feed.post/3mrw7koed3u24:cmn": {
+"keep": true,
+"why": "Alberta Children's Miracle Treat Day"
+},
+"bluesky:at://did:plc:3l6h5tayy6vycige2igmorv4/app.bsky.feed.post/3mszuidxws225:makeawish": {
+"keep": true,
+"why": "Cape Breton teen raises for MAW Canada"
+},
+"bluesky:at://did:plc:ateuxgiutkzohvmibyiukgj5/app.bsky.feed.post/3mwqmukfsky2x:makeawish": {
+"keep": false,
+"why": "phrase only"
+},
+"bluesky:at://did:plc:zxh6uh5wehlxl3mmos7bz372/app.bsky.feed.post/3mqc7yl7u3k2q:makeawish": {
+"keep": false,
+"why": "phrase only"
+},
+"bluesky:at://did:plc:gs43s2jy6jexya2ctbnpwag4/app.bsky.feed.post/3mqkists7mc2b:makeawish": {
+"keep": false,
+"why": "phrase only"
+},
+"bluesky:at://did:plc:srkgdqcpqo34heovlm4cazt6/app.bsky.feed.post/3mqlakhtl5s2f:makeawish": {
+"keep": false,
+"why": "phrase only"
+},
+"bluesky:at://did:plc:slgeu2brnourpr5qpqqkybxn/app.bsky.feed.post/3mr4almy7zc2u:makeawish": {
+"keep": false,
+"why": "phrase only"
+},
+"bluesky:at://did:plc:ateuxgiutkzohvmibyiukgj5/app.bsky.feed.post/3mrgvhptkmk23:makeawish": {
+"keep": false,
+"why": "findom spam, phrase only"
+},
+"bluesky:at://did:plc:czk5eio6jjlbzf4b4somj5v4/app.bsky.feed.post/3mrkk5j34fy2z:makeawish": {
+"keep": true,
+"why": "Kelowna Jersey Mike's for MAW Canada"
+},
+"bluesky:at://did:plc:ateuxgiutkzohvmibyiukgj5/app.bsky.feed.post/3mri5obrm722o:makeawish": {
+"keep": false,
+"why": "findom spam, phrase only"
+},
+"bluesky:at://did:plc:czk5eio6jjlbzf4b4somj5v4/app.bsky.feed.post/3mrsgr6plyo2g:makeawish": {
+"keep": true,
+"why": "Kelowna Jersey Mike's for MAW Canada"
+},
+"bluesky:at://did:plc:wz2qyzl4g547jhajifdzkfq2/app.bsky.feed.post/3mrxtwugdt42i:makeawish": {
+"keep": true,
+"why": "Calgary Ghostbuster wish"
+},
+"bluesky:at://did:plc:eysc32szb7g3e647fqxgs3eq/app.bsky.feed.post/3mrxltde56f2w:makeawish": {
+"keep": true,
+"why": "Calgary Ghostbuster wish"
+},
+"bluesky:at://did:plc:slze2jaxixw4zawccanumzjj/app.bsky.feed.post/3n2vywje3is2o:makeawish": {
+"keep": false,
+"why": "Stir-Up Sunday phrase"
+},
+"bluesky:at://did:plc:eysc32szb7g3e647fqxgs3eq/app.bsky.feed.post/3n3d3p5kgjn2m:makeawish": {
+"keep": true,
+"why": "Trees of Joy Calgary"
+},
+"bluesky:at://did:plc:swhavnqrtvhstcm275j242my/app.bsky.feed.post/itgb3ej3g5v4c:makeawish": {
+"keep": true,
+"why": "MAW Canada Trees of Joy London"
+},
+"bluesky:at://did:plc:t2zexinozo2iqcgigsa2piw5/app.bsky.feed.post/3n3afwi25lj2h:makeawish": {
+"keep": true,
+"why": "MAW Canada job posting"
+},
+"bluesky:at://did:plc:sqsxijiszgklqaf326mednar/app.bsky.feed.post/3mq27h3yfyj2l:rmhc": {
+"keep": true,
+"why": "Manoir Ronald McDonald Quebec"
+},
+"bluesky:at://did:plc:hspls7u3a3ozk4oqkv6fy52s/app.bsky.feed.post/3mpyjxmoyqs2d:rmhc": {
+"keep": true,
+"why": "RMH Ottawa expansion"
+},
+"bluesky:at://did:plc:zd75oeaqltsoejyxiobqbgct/app.bsky.feed.post/3mpyfumjgry2o:rmhc": {
+"keep": true,
+"why": "RMH Ottawa expansion"
+},
+"bluesky:at://did:plc:hn2m2pvlx3d77t5osbwamdgj/app.bsky.feed.post/3mpydpxtlcc2v:rmhc": {
+"keep": true,
+"why": "Toronto McCaul RMHC build"
+},
+"bluesky:at://did:plc:3oetfprfe5bvthavfi2v7obu/app.bsky.feed.post/3mpy44kyf322p:rmhc": {
+"keep": true,
+"why": "Toronto RMH zoning fight"
+},
+"bluesky:at://did:plc:oyvq2l2ishxexdd4fpu56oyu/app.bsky.feed.post/3mqrfhuoki42k:rmhc": {
+"keep": true,
+"why": "RMH Ottawa expansion"
+},
+"bluesky:at://did:plc:mhh23w3jtcpjyqij6prkvtdy/app.bsky.feed.post/3mql5p3gujt2a:rmhc": {
+"keep": true,
+"why": "RMH Ottawa family from Iroquois Falls"
+},
+"bluesky:at://did:plc:zd75oeaqltsoejyxiobqbgct/app.bsky.feed.post/3mqkxcerwke2d:rmhc": {
+"keep": true,
+"why": "RMH Ottawa expansion CHEO"
+},
+"bluesky:at://did:plc:zd75oeaqltsoejyxiobqbgct/app.bsky.feed.post/3mqktxac7o52n:rmhc": {
+"keep": true,
+"why": "RMH Ottawa expansion"
+},
+"bluesky:at://did:plc:mhh23w3jtcpjyqij6prkvtdy/app.bsky.feed.post/3mqksjhhe3a25:rmhc": {
+"keep": true,
+"why": "RMH Ottawa expansion"
+},
+"bluesky:at://did:plc:wz2qyzl4g547jhajifdzkfq2/app.bsky.feed.post/3msh6bi5xiz2f:rmhc": {
+"keep": true,
+"why": "Calgary RMH families visit"
+},
+"bluesky:at://did:plc:eysc32szb7g3e647fqxgs3eq/app.bsky.feed.post/3msgyonqs532i:rmhc": {
+"keep": true,
+"why": "Calgary RMH families visit"
+},
+"bluesky:at://did:plc:fnug4gdyhzwpkkfjqmekad7d/app.bsky.feed.post/3ms74ep4gmi2l:rmhc": {
+"keep": true,
+"why": "Stanley Cup at BC Children's and RMH BC"
+},
+"bluesky:at://did:plc:fodopk5e4ffghokdertbw4qb/app.bsky.feed.post/3mwpdlsxppu2w:rmhc": {
+"keep": true,
+"why": "RMH Alberta Hustle for the House"
+},
+"bluesky:at://did:plc:nbo7sbdaqftjent7gndejypz/app.bsky.feed.post/3mwjakistac2f:rmhc": {
+"keep": true,
+"why": "RMH at Sick Kids hospital"
+},
+"bluesky:at://did:plc:nbo7sbdaqftjent7gndejypz/app.bsky.feed.post/3mwjakistac2f:sickkids": {
+"keep": true,
+"why": "RMH at Sick Kids hospital"
+},
+"bluesky:at://did:plc:djqd34v3bpffomysuz5zylmg/app.bsky.feed.post/3mwhlvjrrfc2i:rmhc": {
+"keep": true,
+"why": "RMH Ottawa lemonade stand"
+},
+"bluesky:at://did:plc:wuj2grs5tojgartv2rctywzd/app.bsky.feed.post/3mw7i3cwqb22x:rmhc": {
+"keep": true,
+"why": "RMHC Canada CEO named chair"
+},
+"bluesky:at://did:plc:wcbklqh2lyspt3oypwvrudl7/app.bsky.feed.post/3mvvwmma6nd2x:rmhc": {
+"keep": true,
+"why": "RMH BC & Yukon funding"
+},
+"bluesky:at://did:plc:jl7k6zcfbmblayk4auqu7koc/app.bsky.feed.post/3mvprxt3ax22v:rmhc": {
+"keep": true,
+"why": "RMH Edmonton experience"
+},
+"bluesky:at://did:plc:q3q3jazfaj5w4mww52tglkrd/app.bsky.feed.post/3mu5igvw24a2e:rmhc": {
+"keep": true,
+"why": "RMH Maritimes"
+},
+"bluesky:at://did:plc:iy7vzukgh2mmrvw7ihwwc45i/app.bsky.feed.post/3mxey7hpy2223:rmhc": {
+"keep": true,
+"why": "RMH Southwestern Ontario expansion"
+},
+"bluesky:at://did:plc:h3y7rhw6ao6nk5mmuskplxco/app.bsky.feed.post/3mwzhfsmcy22q:rmhc": {
+"keep": true,
+"why": "RMH and Toronto SickKids travel"
+},
+"bluesky:at://did:plc:vax23oilyd4ui2kmqkzupio5/app.bsky.feed.post/3mxh72hwgmo23:rmhc": {
+"keep": true,
+"why": "Ottawa singer supports RMH"
+},
+"bluesky:at://did:plc:yc5zv57rx3aic6gffcuowwub/app.bsky.feed.post/3mykmxms5zc2g:rmhc": {
+"keep": true,
+"why": "Toronto Marlies RMHC visit"
+},
+"bluesky:at://did:plc:r5wfqowcynorym5ijkuyhy3v/app.bsky.feed.post/3n3n5gnivt22g:rmhc": {
+"keep": true,
+"why": "RMH St. John's Newfoundland"
+},
+"bluesky:at://did:plc:vffxyek3t4vbts7ioteoe2bj/app.bsky.feed.post/3n3mkkylamk2u:rmhc": {
+"keep": true,
+"why": "RMH St. John's Newfoundland"
+},
+"bluesky:at://did:plc:3ajpvlmcknvvbenxwijizg5p/app.bsky.feed.post/3n3b7spxur22w:rmhc": {
+"keep": true,
+"why": "Vancouver family treatment, RMH context"
+},
+"bluesky:at://did:plc:2vyrsbbsxnsfwzv5vdefmsww/app.bsky.feed.post/3n36ixp2lrk2g:rmhc": {
+"keep": true,
+"why": "RMH Hamilton holiday event"
+},
+"bluesky:at://did:plc:v76nx4kq2lfqmv3dj5hrxiys/app.bsky.feed.post/3n35rjrufsc2u:rmhc": {
+"keep": true,
+"why": "RMH Saskatchewan grant"
+},
+"bluesky:at://did:plc:zd75oeaqltsoejyxiobqbgct/app.bsky.feed.post/3n2tg7byadf2z:rmhc": {
+"keep": true,
+"why": "Ottawa therapy dog, CHEO and RMH"
+},
+"bluesky:at://did:plc:zd75oeaqltsoejyxiobqbgct/app.bsky.feed.post/3n2sbcwj7rf2h:rmhc": {
+"keep": true,
+"why": "Ottawa therapy dog, CHEO and RMH"
+},
+"bluesky:at://did:plc:zd75oeaqltsoejyxiobqbgct/app.bsky.feed.post/3n2rqkkf5rn2s:rmhc": {
+"keep": true,
+"why": "Ottawa therapy dog, CHEO and RMH"
+},
+"bluesky:at://did:plc:zd75oeaqltsoejyxiobqbgct/app.bsky.feed.post/3n2rju2wta32q:rmhc": {
+"keep": true,
+"why": "Ottawa therapy dog, CHEO and RMH"
+},
+"bluesky:at://did:plc:urlbpjo2lzkpcduxcccdwuqj/app.bsky.feed.post/3mvusjh7kwk2b:sickkids": {
+"keep": true,
+"why": "Hospital for Sick Children, Toronto"
+},
+"bluesky:at://did:plc:dc77z6cnwyso6guubmimgxbz/app.bsky.feed.post/3mvietqbj7y2p:sickkids": {
+"keep": false,
+"why": "Vienna hospital"
+},
+"bluesky:at://did:plc:uf6566ur4zv2h7yl4les2ygh/app.bsky.feed.post/3mut34xeqgm22:sickkids": {
+"keep": false,
+"why": "Scottish hospital"
+},
+"bluesky:at://did:plc:cbzehtyfcvshubbuxyjbj6ae/app.bsky.feed.post/3n2lnj5gs7o2i:sickkids": {
+"keep": false,
+"why": "Irish hospital"
+},
+"bluesky:at://did:plc:d3yv3ejrfwebltkd2saohfvk/app.bsky.feed.post/3mzq4zqb27226:sickkids": {
+"keep": true,
+"why": "Extra Life #sickkidsvs"
+},
+"bluesky:at://did:plc:ojidikrufjpjorac4lkwjwti/app.bsky.feed.post/3mr6zghbj6227:sickkids": {
+"keep": true,
+"why": "SickKids patient relations"
+},
+"bluesky:at://did:plc:wb3mok46pj6a6rajl4hl7jfz/app.bsky.feed.post/3mswgiblvt224:sickkids": {
+"keep": false,
+"why": "unrelated scooter comment"
+},
+"bluesky:at://did:plc:kehbtzr66zb4ixt6rof2sowj/app.bsky.feed.post/3mst5vh4wrc2u:sickkids": {
+"keep": true,
+"why": "Great Cycle Challenge, #sickkids"
+},
+"bluesky:at://did:plc:7htg5qfxv27xwqa5fdsxwjqs/app.bsky.feed.post/3mrupmdryek2j:sickkids": {
+"keep": true,
+"why": "raising for @sickkidsvs"
+},
+"bluesky:at://did:plc:nolupqgevf5b3w52lqnfppaq/app.bsky.feed.post/3mrtb2lc3nk2o:sickkids": {
+"keep": true,
+"why": "SickKids event registration"
+},
+"bluesky:at://did:plc:y577nsqj4j76gkirhtd6gbjz/app.bsky.feed.post/3mrpyhumv3c25:sickkids": {
+"keep": true,
+"why": "access to SickKids Toronto"
+},
+"bluesky:at://did:plc:y577nsqj4j76gkirhtd6gbjz/app.bsky.feed.post/3mrpydnoud225:sickkids": {
+"keep": true,
+"why": "access to SickKids Toronto"
+},
+"bluesky:at://did:plc:73sdbpbvovkpo42sczrd4n4u/app.bsky.feed.post/3mrg6kr52fs2o:sickkids": {
+"keep": false,
+"why": "everyday phrase, AU union"
+},
+"bluesky:at://did:plc:5fqqd7l4jvr2gfxglhkxx5q5/app.bsky.feed.post/3mwe5pfi5d22a:sickkids": {
+"keep": true,
+"why": "Toronto SickKids world's best"
+},
+"bluesky:at://did:plc:2h7m2pmlm4foweae4sdxrkmo/app.bsky.feed.post/3mw5ncpv6kk2a:sickkids": {
+"keep": true,
+"why": "sickkids.ca link"
+},
+"bluesky:at://did:plc:yfexx6qesxcf3sp42isx3lun/app.bsky.feed.post/3mvxi7ufv4k2k:sickkids": {
+"keep": false,
+"why": "everyday phrase hashtag"
+},
+"bluesky:at://did:plc:dvwiv3fq3awwnkybtebi7lny/app.bsky.feed.post/3mukmfkex722s:sickkids": {
+"keep": true,
+"why": "SickKids and Mount Sinai collaboration"
+},
+"bluesky:at://did:plc:6cerjaoqr7yf474hw3gdfekz/app.bsky.feed.post/3mtvt7hfab22v:sickkids": {
+"keep": true,
+"why": "sickkids.ca research link"
+},
+"bluesky:at://did:plc:h67dptj47d7ybvse4afhkic2/app.bsky.feed.post/3mxcrrfp7j22w:sickkids": {
+"keep": true,
+"why": "SickKids Lottery"
+},
+"bluesky:at://did:plc:qodbnureiwwedhuvoytokakx/app.bsky.feed.post/3mww337q5cc2f:sickkids": {
+"keep": true,
+"why": "SickKids research centre"
+},
+"bluesky:at://did:plc:pubbgrl334ghqdzypxw7embf/app.bsky.feed.post/3n2yg52i3ls2h:sickkids": {
+"keep": true,
+"why": "SickKids science exhibition"
+},
+"bluesky:at://did:plc:yqayinbwlvuv5c2hqcdhxdzr/app.bsky.feed.post/3n2guamfnv22a:sickkids": {
+"keep": true,
+"why": "SickKids Grey Cup commercial"
+},
+"bluesky:at://did:plc:ltduqwuef6thqkzj3cnay42p/app.bsky.feed.post/3mwy3bsuiok2b:sickkids": {
+"keep": false,
+"why": "New Brunswick charity, sick kids phrase"
+},
+"bluesky:at://did:plc:o32lowdds5ugiv77gi6fsev6/app.bsky.feed.post/3mwxqiitwvs22:sickkids": {
+"keep": false,
+"why": "New Brunswick charity, sick kids phrase"
+}
+}

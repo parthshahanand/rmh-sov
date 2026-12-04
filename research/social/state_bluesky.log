@@ -1,0 +1,86 @@
+rmhc|"Ronald McDonald House"|2026-Q3 {'pages': 1, 'raw': 96, 'exhausted': True}
+rmhc|"Ronald McDonald House"|2026-Q4 {'pages': 1, 'raw': 99, 'exhausted': True}
+rmhc|"Ronald McDonald Houses"|2026-Q3 {'pages': 1, 'raw': 3, 'exhausted': True}
+rmhc|"Ronald McDonald Houses"|2026-Q4 {'pages': 1, 'raw': 1, 'exhausted': True}
+rmhc|"Ronald McDonald Family Room"|2026-Q3 {'pages': 1, 'raw': 4, 'exhausted': True}
+rmhc|"Ronald McDonald Family Room"|2026-Q4 {'pages': 1, 'raw': 1, 'exhausted': True}
+rmhc|"RMHC Canada"|2026-Q3 {'pages': 1, 'raw': 0, 'exhausted': True}
+rmhc|"RMHC Canada"|2026-Q4 {'pages': 1, 'raw': 0, 'exhausted': True}
+rmhc|"Manoir Ronald McDonald"|2026-Q3 {'pages': 1, 'raw': 1, 'exhausted': True}
+rmhc|"Manoir Ronald McDonald"|2026-Q4 {'pages': 1, 'raw': 0, 'exhausted': True}
+rmhc|#RonaldMcDonaldHouse|2026-Q3 {'pages': 1, 'raw': 2, 'exhausted': True}
+rmhc|#RonaldMcDonaldHouse|2026-Q4 {'pages': 1, 'raw': 1, 'exhausted': True}
+rmhc|#McHappyDay|2026-Q3 {'pages': 1, 'raw': 0, 'exhausted': True}
+rmhc|#McHappyDay|2026-Q4 {'pages': 1, 'raw': 1, 'exhausted': True}
+rmhc|#RMHC|2026-Q3 {'pages': 1, 'raw': 0, 'exhausted': True}
+rmhc|#RMHC|2026-Q4 {'pages': 1, 'raw': 0, 'exhausted': True}
+rmhc|#RMHCanada|2026-Q3 {'pages': 1, 'raw': 0, 'exhausted': True}
+rmhc|#RMHCanada|2026-Q4 {'pages': 1, 'raw': 0, 'exhausted': True}
+sickkids|SickKids|2026-Q3 {'pages': 5, 'raw': 202, 'exhausted': True}
+sickkids|SickKids|2026-Q4 {'pages': 1, 'raw': 99, 'exhausted': True}
+sickkids|"Sick Kids Foundation"|2026-Q3 {'pages': 1, 'raw': 2, 'exhausted': True}
+sickkids|"Sick Kids Foundation"|2026-Q4 {'pages': 1, 'raw': 3, 'exhausted': True}
+sickkids|"Hospital for Sick Children"|2026-Q3 {'pages': 1, 'raw': 98, 'exhausted': True}
+sickkids|"Hospital for Sick Children"|2026-Q4 {'pages': 1, 'raw': 35, 'exhausted': True}
+sickkids|#SickKids|2026-Q3 {'pages': 5, 'raw': 202, 'exhausted': True}
+sickkids|#SickKids|2026-Q4 {'pages': 1, 'raw': 99, 'exhausted': True}
+sickkids|#SickKidsVS|2026-Q3 {'pages': 1, 'raw': 0, 'exhausted': True}
+sickkids|#SickKidsVS|2026-Q4 {'pages': 1, 'raw': 1, 'exhausted': True}
+makeawish|"Rêves d'enfants"|2026-Q3 {'pages': 1, 'raw': 8, 'exhausted': True}
+makeawish|"Rêves d'enfants"|2026-Q4 {'pages': 1, 'raw': 8, 'exhausted': True}
+makeawish|"Make-A-Wish"|2026-Q3 {'pages': 1, 'raw': 97, 'exhausted': True}
+makeawish|"Make-A-Wish"|2026-Q4 {'pages': 13, 'raw': 588, 'exhausted': True}
+makeawish|#MakeAWishCanada|2026-Q3 {'pages': 1, 'raw': 0, 'exhausted': True}
+makeawish|#MakeAWishCanada|2026-Q4 {'pages': 1, 'raw': 0, 'exhausted': True}
+unicef|"UNICEF Canada"|2026-Q3 {'pages': 1, 'raw': 8, 'exhausted': True}
+unicef|"UNICEF Canada"|2026-Q4 {'pages': 1, 'raw': 15, 'exhausted': True}
+unicef|#UNICEFCanada|2026-Q3 {'pages': 1, 'raw': 0, 'exhausted': True}
+unicef|#UNICEFCanada|2026-Q4 {'pages': 1, 'raw': 1, 'exhausted': True}
+timscamps|"Tim Hortons Foundation Camps"|2026-Q3 {'pages': 1, 'raw': 12, 'exhausted': True}
+timscamps|"Tim Hortons Foundation Camps"|2026-Q4 {'pages': 1, 'raw': 2, 'exhausted': True}
+timscamps|"Tim Horton's Foundation Camps"|2026-Q3 {'pages': 1, 'raw': 0, 'exhausted': True}
+timscamps|"Tim Horton's Foundation Camps"|2026-Q4 {'pages': 1, 'raw': 0, 'exhausted': True}
+timscamps|"Tim Horton Foundation Camps"|2026-Q3 {'pages': 1, 'raw': 0, 'exhausted': True}
+timscamps|"Tim Horton Foundation Camps"|2026-Q4 {'pages': 1, 'raw': 0, 'exhausted': True}
+timscamps|"Tims Camps"|2026-Q3 {'pages': 1, 'raw': 4, 'exhausted': True}
+timscamps|"Tims Camps"|2026-Q4 {'pages': 1, 'raw': 1, 'exhausted': True}
+timscamps|"Tim's Camps"|2026-Q3 {'pages': 1, 'raw': 0, 'exhausted': True}
+timscamps|"Tim's Camps"|2026-Q4 {'pages': 1, 'raw': 1, 'exhausted': True}
+timscamps|"Tims Camp Day"|2026-Q3 {'pages': 1, 'raw': 0, 'exhausted': True}
+timscamps|"Tims Camp Day"|2026-Q4 {'pages': 1, 'raw': 0, 'exhausted': True}
+timscamps|"Camp Day Tim Hortons"|2026-Q3 {'pages': 1, 'raw': 1, 'exhausted': True}
+timscamps|"Camp Day Tim Hortons"|2026-Q4 {'pages': 1, 'raw': 0, 'exhausted': True}
+timscamps|"Camps de la Fondation Tim Hortons"|2026-Q3 {'pages': 1, 'raw': 0, 'exhausted': True}
+timscamps|"Camps de la Fondation Tim Hortons"|2026-Q4 {'pages': 1, 'raw': 0, 'exhausted': True}
+timscamps|"Camps Tim"|2026-Q3 {'pages': 1, 'raw': 1, 'exhausted': True}
+timscamps|"Camps Tim"|2026-Q4 {'pages': 1, 'raw': 0, 'exhausted': True}
+timscamps|"Jour des camps"|2026-Q3 {'pages': 1, 'raw': 1, 'exhausted': True}
+timscamps|"Jour des camps"|2026-Q4 {'pages': 1, 'raw': 0, 'exhausted': True}
+timscamps|#TimsCamps|2026-Q3 {'pages': 1, 'raw': 1, 'exhausted': True}
+timscamps|#TimsCamps|2026-Q4 {'pages': 1, 'raw': 0, 'exhausted': True}
+timscamps|#CampDay|2026-Q3 {'pages': 1, 'raw': 6, 'exhausted': True}
+timscamps|#CampDay|2026-Q4 {'pages': 1, 'raw': 6, 'exhausted': True}
+khp|"Kids Help Phone"|2026-Q3 {'pages': 1, 'raw': 99, 'exhausted': True}
+khp|"Kids Help Phone"|2026-Q4 {'pages': 3, 'raw': 101, 'exhausted': True}
+khp|KidsHelpPhone|2026-Q3 {'pages': 1, 'raw': 4, 'exhausted': True}
+khp|KidsHelpPhone|2026-Q4 {'pages': 1, 'raw': 6, 'exhausted': True}
+khp|"Jeunesse, J'écoute"|2026-Q3 {'pages': 1, 'raw': 7, 'exhausted': True}
+khp|"Jeunesse, J'écoute"|2026-Q4 {'pages': 1, 'raw': 1, 'exhausted': True}
+khp|#KidsHelpPhone|2026-Q3 {'pages': 1, 'raw': 4, 'exhausted': True}
+khp|#KidsHelpPhone|2026-Q4 {'pages': 1, 'raw': 6, 'exhausted': True}
+cmn|"Children's Miracle Network"|2026-Q3 {'pages': 9, 'raw': 372, 'exhausted': True}
+cmn|"Children's Miracle Network"|2026-Q4 {'pages': 27, 'raw': 1014, 'exhausted': True}
+cmn|"Childrens Miracle Network"|2026-Q3 {'pages': 1, 'raw': 0, 'exhausted': True}
+cmn|"Childrens Miracle Network"|2026-Q4 {'pages': 1, 'raw': 8, 'exhausted': True}
+cmn|"CMN Hospitals"|2026-Q3 {'pages': 1, 'raw': 2, 'exhausted': True}
+cmn|"CMN Hospitals"|2026-Q4 {'pages': 1, 'raw': 9, 'exhausted': True}
+cmn|"Miracle Treat Day"|2026-Q3 {'pages': 1, 'raw': 82, 'exhausted': True}
+cmn|"Miracle Treat Day"|2026-Q4 {'pages': 1, 'raw': 0, 'exhausted': True}
+cmn|"Réseau Enfants-Santé"|2026-Q3 {'pages': 1, 'raw': 0, 'exhausted': True}
+cmn|"Réseau Enfants-Santé"|2026-Q4 {'pages': 1, 'raw': 0, 'exhausted': True}
+cmn|"Réseau Miracle pour les Enfants"|2026-Q3 {'pages': 1, 'raw': 0, 'exhausted': True}
+cmn|"Réseau Miracle pour les Enfants"|2026-Q4 {'pages': 1, 'raw': 0, 'exhausted': True}
+cmn|#CMNCanada|2026-Q3 {'pages': 1, 'raw': 0, 'exhausted': True}
+cmn|#CMNCanada|2026-Q4 {'pages': 1, 'raw': 0, 'exhausted': True}
+cmn|#MiracleTreatDay|2026-Q3 {'pages': 1, 'raw': 10, 'exhausted': True}
+cmn|#MiracleTreatDay|2026-Q4 {'pages': 1, 'raw': 0, 'exhausted': True}

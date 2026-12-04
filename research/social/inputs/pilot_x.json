@@ -1,0 +1,1 @@
+{"query":"(\"Ronald McDonald House\" OR \"RMHCanada\") (Canada OR Toronto) since_time:1782864000 until_time:1782950400 -filter:retweets","queryType":"Latest"}

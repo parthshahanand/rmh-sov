@@ -1,0 +1,432 @@
+{
+ "rmhc|\"Ronald McDonald House\"|2026-Q3": {
+  "pages": 1,
+  "raw": 96,
+  "exhausted": true
+ },
+ "rmhc|\"Ronald McDonald House\"|2026-Q4": {
+  "pages": 1,
+  "raw": 99,
+  "exhausted": true
+ },
+ "rmhc|\"Ronald McDonald Houses\"|2026-Q3": {
+  "pages": 1,
+  "raw": 3,
+  "exhausted": true
+ },
+ "rmhc|\"Ronald McDonald Houses\"|2026-Q4": {
+  "pages": 1,
+  "raw": 1,
+  "exhausted": true
+ },
+ "rmhc|\"Ronald McDonald Family Room\"|2026-Q3": {
+  "pages": 1,
+  "raw": 4,
+  "exhausted": true
+ },
+ "rmhc|\"Ronald McDonald Family Room\"|2026-Q4": {
+  "pages": 1,
+  "raw": 1,
+  "exhausted": true
+ },
+ "rmhc|\"RMHC Canada\"|2026-Q3": {
+  "pages": 1,
+  "raw": 0,
+  "exhausted": true
+ },
+ "rmhc|\"RMHC Canada\"|2026-Q4": {
+  "pages": 1,
+  "raw": 0,
+  "exhausted": true
+ },
+ "rmhc|\"Manoir Ronald McDonald\"|2026-Q3": {
+  "pages": 1,
+  "raw": 1,
+  "exhausted": true
+ },
+ "rmhc|\"Manoir Ronald McDonald\"|2026-Q4": {
+  "pages": 1,
+  "raw": 0,
+  "exhausted": true
+ },
+ "rmhc|#RonaldMcDonaldHouse|2026-Q3": {
+  "pages": 1,
+  "raw": 2,
+  "exhausted": true
+ },
+ "rmhc|#RonaldMcDonaldHouse|2026-Q4": {
+  "pages": 1,
+  "raw": 1,
+  "exhausted": true
+ },
+ "rmhc|#McHappyDay|2026-Q3": {
+  "pages": 1,
+  "raw": 0,
+  "exhausted": true
+ },
+ "rmhc|#McHappyDay|2026-Q4": {
+  "pages": 1,
+  "raw": 1,
+  "exhausted": true
+ },
+ "rmhc|#RMHC|2026-Q3": {
+  "pages": 1,
+  "raw": 0,
+  "exhausted": true
+ },
+ "rmhc|#RMHC|2026-Q4": {
+  "pages": 1,
+  "raw": 0,
+  "exhausted": true
+ },
+ "rmhc|#RMHCanada|2026-Q3": {
+  "pages": 1,
+  "raw": 0,
+  "exhausted": true
+ },
+ "rmhc|#RMHCanada|2026-Q4": {
+  "pages": 1,
+  "raw": 0,
+  "exhausted": true
+ },
+ "sickkids|SickKids|2026-Q3": {
+  "pages": 5,
+  "raw": 202,
+  "exhausted": true
+ },
+ "sickkids|SickKids|2026-Q4": {
+  "pages": 1,
+  "raw": 99,
+  "exhausted": true
+ },
+ "sickkids|\"Sick Kids Foundation\"|2026-Q3": {
+  "pages": 1,
+  "raw": 2,
+  "exhausted": true
+ },
+ "sickkids|\"Sick Kids Foundation\"|2026-Q4": {
+  "pages": 1,
+  "raw": 3,
+  "exhausted": true
+ },
+ "sickkids|\"Hospital for Sick Children\"|2026-Q3": {
+  "pages": 1,
+  "raw": 98,
+  "exhausted": true
+ },
+ "sickkids|\"Hospital for Sick Children\"|2026-Q4": {
+  "pages": 1,
+  "raw": 35,
+  "exhausted": true
+ },
+ "sickkids|#SickKids|2026-Q3": {
+  "pages": 5,
+  "raw": 202,
+  "exhausted": true
+ },
+ "sickkids|#SickKids|2026-Q4": {
+  "pages": 1,
+  "raw": 99,
+  "exhausted": true
+ },
+ "sickkids|#SickKidsVS|2026-Q3": {
+  "pages": 1,
+  "raw": 0,
+  "exhausted": true
+ },
+ "sickkids|#SickKidsVS|2026-Q4": {
+  "pages": 1,
+  "raw": 1,
+  "exhausted": true
+ },
+ "makeawish|\"Rêves d'enfants\"|2026-Q3": {
+  "pages": 1,
+  "raw": 8,
+  "exhausted": true
+ },
+ "makeawish|\"Rêves d'enfants\"|2026-Q4": {
+  "pages": 1,
+  "raw": 8,
+  "exhausted": true
+ },
+ "makeawish|\"Make-A-Wish\"|2026-Q3": {
+  "pages": 1,
+  "raw": 97,
+  "exhausted": true
+ },
+ "makeawish|\"Make-A-Wish\"|2026-Q4": {
+  "pages": 13,
+  "raw": 588,
+  "exhausted": true
+ },
+ "makeawish|#MakeAWishCanada|2026-Q3": {
+  "pages": 1,
+  "raw": 0,
+  "exhausted": true
+ },
+ "makeawish|#MakeAWishCanada|2026-Q4": {
+  "pages": 1,
+  "raw": 0,
+  "exhausted": true
+ },
+ "unicef|\"UNICEF Canada\"|2026-Q3": {
+  "pages": 1,
+  "raw": 8,
+  "exhausted": true
+ },
+ "unicef|\"UNICEF Canada\"|2026-Q4": {
+  "pages": 1,
+  "raw": 15,
+  "exhausted": true
+ },
+ "unicef|#UNICEFCanada|2026-Q3": {
+  "pages": 1,
+  "raw": 0,
+  "exhausted": true
+ },
+ "unicef|#UNICEFCanada|2026-Q4": {
+  "pages": 1,
+  "raw": 1,
+  "exhausted": true
+ },
+ "timscamps|\"Tim Hortons Foundation Camps\"|2026-Q3": {
+  "pages": 1,
+  "raw": 12,
+  "exhausted": true
+ },
+ "timscamps|\"Tim Hortons Foundation Camps\"|2026-Q4": {
+  "pages": 1,
+  "raw": 2,
+  "exhausted": true
+ },
+ "timscamps|\"Tim Horton's Foundation Camps\"|2026-Q3": {
+  "pages": 1,
+  "raw": 0,
+  "exhausted": true
+ },
+ "timscamps|\"Tim Horton's Foundation Camps\"|2026-Q4": {
+  "pages": 1,
+  "raw": 0,
+  "exhausted": true
+ },
+ "timscamps|\"Tim Horton Foundation Camps\"|2026-Q3": {
+  "pages": 1,
+  "raw": 0,
+  "exhausted": true
+ },
+ "timscamps|\"Tim Horton Foundation Camps\"|2026-Q4": {
+  "pages": 1,
+  "raw": 0,
+  "exhausted": true
+ },
+ "timscamps|\"Tims Camps\"|2026-Q3": {
+  "pages": 1,
+  "raw": 4,
+  "exhausted": true
+ },
+ "timscamps|\"Tims Camps\"|2026-Q4": {
+  "pages": 1,
+  "raw": 1,
+  "exhausted": true
+ },
+ "timscamps|\"Tim's Camps\"|2026-Q3": {
+  "pages": 1,
+  "raw": 0,
+  "exhausted": true
+ },
+ "timscamps|\"Tim's Camps\"|2026-Q4": {
+  "pages": 1,
+  "raw": 1,
+  "exhausted": true
+ },
+ "timscamps|\"Tims Camp Day\"|2026-Q3": {
+  "pages": 1,
+  "raw": 0,
+  "exhausted": true
+ },
+ "timscamps|\"Tims Camp Day\"|2026-Q4": {
+  "pages": 1,
+  "raw": 0,
+  "exhausted": true
+ },
+ "timscamps|\"Camp Day Tim Hortons\"|2026-Q3": {
+  "pages": 1,
+  "raw": 1,
+  "exhausted": true
+ },
+ "timscamps|\"Camp Day Tim Hortons\"|2026-Q4": {
+  "pages": 1,
+  "raw": 0,
+  "exhausted": true
+ },
+ "timscamps|\"Camps de la Fondation Tim Hortons\"|2026-Q3": {
+  "pages": 1,
+  "raw": 0,
+  "exhausted": true
+ },
+ "timscamps|\"Camps de la Fondation Tim Hortons\"|2026-Q4": {
+  "pages": 1,
+  "raw": 0,
+  "exhausted": true
+ },
+ "timscamps|\"Camps Tim\"|2026-Q3": {
+  "pages": 1,
+  "raw": 1,
+  "exhausted": true
+ },
+ "timscamps|\"Camps Tim\"|2026-Q4": {
+  "pages": 1,
+  "raw": 0,
+  "exhausted": true
+ },
+ "timscamps|\"Jour des camps\"|2026-Q3": {
+  "pages": 1,
+  "raw": 1,
+  "exhausted": true
+ },
+ "timscamps|\"Jour des camps\"|2026-Q4": {
+  "pages": 1,
+  "raw": 0,
+  "exhausted": true
+ },
+ "timscamps|#TimsCamps|2026-Q3": {
+  "pages": 1,
+  "raw": 1,
+  "exhausted": true
+ },
+ "timscamps|#TimsCamps|2026-Q4": {
+  "pages": 1,
+  "raw": 0,
+  "exhausted": true
+ },
+ "timscamps|#CampDay|2026-Q3": {
+  "pages": 1,
+  "raw": 6,
+  "exhausted": true
+ },
+ "timscamps|#CampDay|2026-Q4": {
+  "pages": 1,
+  "raw": 6,
+  "exhausted": true
+ },
+ "khp|\"Kids Help Phone\"|2026-Q3": {
+  "pages": 1,
+  "raw": 99,
+  "exhausted": true
+ },
+ "khp|\"Kids Help Phone\"|2026-Q4": {
+  "pages": 3,
+  "raw": 101,
+  "exhausted": true
+ },
+ "khp|KidsHelpPhone|2026-Q3": {
+  "pages": 1,
+  "raw": 4,
+  "exhausted": true
+ },
+ "khp|KidsHelpPhone|2026-Q4": {
+  "pages": 1,
+  "raw": 6,
+  "exhausted": true
+ },
+ "khp|\"Jeunesse, J'écoute\"|2026-Q3": {
+  "pages": 1,
+  "raw": 7,
+  "exhausted": true
+ },
+ "khp|\"Jeunesse, J'écoute\"|2026-Q4": {
+  "pages": 1,
+  "raw": 1,
+  "exhausted": true
+ },
+ "khp|#KidsHelpPhone|2026-Q3": {
+  "pages": 1,
+  "raw": 4,
+  "exhausted": true
+ },
+ "khp|#KidsHelpPhone|2026-Q4": {
+  "pages": 1,
+  "raw": 6,
+  "exhausted": true
+ },
+ "cmn|\"Children's Miracle Network\"|2026-Q3": {
+  "pages": 9,
+  "raw": 372,
+  "exhausted": true
+ },
+ "cmn|\"Children's Miracle Network\"|2026-Q4": {
+  "pages": 27,
+  "raw": 1014,
+  "exhausted": true
+ },
+ "cmn|\"Childrens Miracle Network\"|2026-Q3": {
+  "pages": 1,
+  "raw": 0,
+  "exhausted": true
+ },
+ "cmn|\"Childrens Miracle Network\"|2026-Q4": {
+  "pages": 1,
+  "raw": 8,
+  "exhausted": true
+ },
+ "cmn|\"CMN Hospitals\"|2026-Q3": {
+  "pages": 1,
+  "raw": 2,
+  "exhausted": true
+ },
+ "cmn|\"CMN Hospitals\"|2026-Q4": {
+  "pages": 1,
+  "raw": 9,
+  "exhausted": true
+ },
+ "cmn|\"Miracle Treat Day\"|2026-Q3": {
+  "pages": 1,
+  "raw": 82,
+  "exhausted": true
+ },
+ "cmn|\"Miracle Treat Day\"|2026-Q4": {
+  "pages": 1,
+  "raw": 0,
+  "exhausted": true
+ },
+ "cmn|\"Réseau Enfants-Santé\"|2026-Q3": {
+  "pages": 1,
+  "raw": 0,
+  "exhausted": true
+ },
+ "cmn|\"Réseau Enfants-Santé\"|2026-Q4": {
+  "pages": 1,
+  "raw": 0,
+  "exhausted": true
+ },
+ "cmn|\"Réseau Miracle pour les Enfants\"|2026-Q3": {
+  "pages": 1,
+  "raw": 0,
+  "exhausted": true
+ },
+ "cmn|\"Réseau Miracle pour les Enfants\"|2026-Q4": {
+  "pages": 1,
+  "raw": 0,
+  "exhausted": true
+ },
+ "cmn|#CMNCanada|2026-Q3": {
+  "pages": 1,
+  "raw": 0,
+  "exhausted": true
+ },
+ "cmn|#CMNCanada|2026-Q4": {
+  "pages": 1,
+  "raw": 0,
+  "exhausted": true
+ },
+ "cmn|#MiracleTreatDay|2026-Q3": {
+  "pages": 1,
+  "raw": 10,
+  "exhausted": true
+ },
+ "cmn|#MiracleTreatDay|2026-Q4": {
+  "pages": 1,
+  "raw": 0,
+  "exhausted": true
+ }
+}

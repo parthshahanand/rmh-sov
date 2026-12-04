@@ -1,0 +1,208 @@
+{
+ "2025-Q4": {
+  "total9": 154185,
+  "total7": 100818,
+  "rows": [
+   {
+    "name": "Sick Kids Canada",
+    "mentions": 33056,
+    "months": {
+     "Oct": 11616,
+     "Nov": 10560,
+     "Dec": 10560
+    },
+    "sov9": 21.4,
+    "sov7": 32.8
+   },
+   {
+    "name": "Food Banks Canada",
+    "mentions": 34755,
+    "months": {
+     "Oct": 11756,
+     "Nov": 8464,
+     "Dec": 14107
+    },
+    "sov9": 22.5
+   },
+   {
+    "name": "Ronald McDonald House",
+    "mentions": 23273,
+    "months": {
+     "Oct": 6266,
+     "Nov": 6963,
+     "Dec": 9748
+    },
+    "sov9": 15.1,
+    "sov7": 23.1
+   },
+   {
+    "name": "Canadian Red Cross",
+    "mentions": 18612,
+    "months": {
+     "Oct": 5940,
+     "Nov": 5940,
+     "Dec": 6534
+    },
+    "sov9": 12.1
+   },
+   {
+    "name": "Make A Wish Canada",
+    "mentions": 12630,
+    "months": {
+     "Oct": 3366,
+     "Nov": 3960,
+     "Dec": 5148
+    },
+    "sov9": 8.2,
+    "sov7": 12.5
+   },
+   {
+    "name": "UNICEF Canada",
+    "mentions": 11203,
+    "months": {
+     "Oct": 3465,
+     "Nov": 3811,
+     "Dec": 3811
+    },
+    "sov9": 7.3,
+    "sov7": 11.1
+   },
+   {
+    "name": "Kids Help Phone",
+    "mentions": 9342,
+    "months": {
+     "Oct": 2884,
+     "Nov": 3643,
+     "Dec": 2732
+    },
+    "sov9": 6.1,
+    "sov7": 9.3
+   },
+   {
+    "name": "Childrens Miracle Network",
+    "mentions": 6209,
+    "months": {
+     "Oct": 1811,
+     "Nov": 2013,
+     "Dec": 2314
+    },
+    "sov9": 4.0,
+    "sov7": 6.2
+   },
+   {
+    "name": "Tim Hortons Foundation",
+    "mentions": 5105,
+    "months": {
+     "Oct": 1514,
+     "Nov": 1683,
+     "Dec": 1851
+    },
+    "sov9": 3.3,
+    "sov7": 5.1
+   }
+  ]
+ },
+ "2026-Q1": {
+  "total9": 211918,
+  "total7": 120084,
+  "rows": [
+   {
+    "name": "Canadian Red Cross",
+    "mentions": 50347,
+    "months": {
+     "Jan": 15835,
+     "Feb": 19906,
+     "Mar": 14176
+    },
+    "sov9": 23.8
+   },
+   {
+    "name": "Food Banks Canada",
+    "mentions": 41487,
+    "months": {
+     "Jan": 15510,
+     "Feb": 11787,
+     "Mar": 13772
+    },
+    "sov9": 19.6
+   },
+   {
+    "name": "Sick Kids Canada",
+    "mentions": 35275,
+    "months": {
+     "Jan": 9263,
+     "Feb": 11369,
+     "Mar": 14211
+    },
+    "sov9": 16.6,
+    "sov7": 29.4
+   },
+   {
+    "name": "Kids Help Phone",
+    "mentions": 23909,
+    "months": {
+     "Jan": 10025,
+     "Feb": 6874,
+     "Mar": 6802
+    },
+    "sov9": 11.3,
+    "sov7": 19.9
+   },
+   {
+    "name": "Make A Wish Canada",
+    "mentions": 16374,
+    "months": {
+     "Jan": 4590,
+     "Feb": 6349,
+     "Mar": 5274
+    },
+    "sov9": 7.7,
+    "sov7": 13.6
+   },
+   {
+    "name": "Ronald McDonald House",
+    "mentions": 15723,
+    "months": {
+     "Jan": 4170,
+     "Feb": 5904,
+     "Mar": 5482
+    },
+    "sov9": 7.4,
+    "sov7": 13.1
+   },
+   {
+    "name": "UNICEF Canada",
+    "mentions": 12180,
+    "months": {
+     "Jan": 4908,
+     "Feb": 4139,
+     "Mar": 3040
+    },
+    "sov9": 5.7,
+    "sov7": 10.1
+   },
+   {
+    "name": "Childrens Miracle Network",
+    "mentions": 9189,
+    "months": {
+     "Jan": 2848,
+     "Feb": 3067,
+     "Mar": 3177
+    },
+    "sov9": 4.3,
+    "sov7": 7.7
+   },
+   {
+    "name": "Tim Hortons Foundation",
+    "mentions": 7434,
+    "months": {
+     "Jan": 1636,
+     "Feb": 1857,
+     "Mar": 3825
+    },
+    "sov9": 3.5,
+    "sov7": 6.2
+   }
+  ]
+ }
+}

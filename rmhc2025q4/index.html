@@ -1,0 +1,876 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Share of Voice Dashboard | RMHC Canada Q4 2025</title>
+    <meta name="description" content="Interactive Share of Voice analysis for Ronald McDonald House Canada vs Canadian charities - Q4 2025">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #d97706;
+            --primary-light: #fbbf24;
+            --primary-dark: #b45309;
+            --surface: #ffffff;
+            --background: #0f172a;
+            --background-secondary: #1e293b;
+            --text-primary: #f8fafc;
+            --text-secondary: #94a3b8;
+            --accent-blue: #3b82f6;
+            --accent-teal: #14b8a6;
+            --accent-purple: #8b5cf6;
+            --accent-rose: #f43f5e;
+            --accent-green: #22c55e;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background: var(--background);
+            color: var(--text-primary);
+            min-height: 100vh;
+        }
+
+        /* Glassmorphism Cards */
+        .glass-card {
+            background: rgba(30, 41, 59, 0.7);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            border-radius: 16px;
+            transition: all 0.3s ease;
+        }
+
+        .glass-card:hover {
+            border-color: rgba(255, 255, 255, 0.15);
+            transform: translateY(-2px);
+            box-shadow: 0 20px 40px -15px rgba(0, 0, 0, 0.4);
+        }
+
+        /* KPI Highlight Card */
+        .kpi-card {
+            background: linear-gradient(135deg, rgba(217, 119, 6, 0.15), rgba(217, 119, 6, 0.05));
+            border: 1px solid rgba(217, 119, 6, 0.3);
+        }
+
+        .kpi-card:hover {
+            border-color: rgba(217, 119, 6, 0.5);
+        }
+
+        /* Chart Container */
+        .chart-container {
+            position: relative;
+            width: 100%;
+            height: 320px;
+            max-height: 380px;
+        }
+
+        @media (min-width: 1024px) {
+            .chart-container {
+                height: 360px;
+            }
+        }
+
+        .chart-container-lg {
+            height: 400px;
+        }
+
+        /* Period Toggle */
+        .period-toggle {
+            background: rgba(30, 41, 59, 0.8);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 12px;
+            padding: 4px;
+        }
+
+        .period-btn {
+            padding: 10px 20px;
+            border-radius: 8px;
+            font-weight: 500;
+            font-size: 14px;
+            color: var(--text-secondary);
+            transition: all 0.2s ease;
+            background: transparent;
+            border: none;
+            cursor: pointer;
+        }
+
+        .period-btn:hover:not(.active) {
+            color: var(--text-primary);
+            background: rgba(255, 255, 255, 0.05);
+        }
+
+        .period-btn.active {
+            background: linear-gradient(135deg, var(--primary), var(--primary-dark));
+            color: white;
+            box-shadow: 0 4px 12px rgba(217, 119, 6, 0.3);
+        }
+
+        /* Gradient Text */
+        .gradient-text {
+            background: linear-gradient(135deg, var(--primary-light), var(--primary));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        /* Animations */
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .animate-in {
+            animation: fadeInUp 0.6s ease-out forwards;
+        }
+
+        .delay-1 { animation-delay: 0.1s; }
+        .delay-2 { animation-delay: 0.2s; }
+        .delay-3 { animation-delay: 0.3s; }
+        .delay-4 { animation-delay: 0.4s; }
+
+        /* Pulse Glow */
+        @keyframes pulse-glow {
+            0%, 100% {
+                box-shadow: 0 0 20px rgba(217, 119, 6, 0.2);
+            }
+            50% {
+                box-shadow: 0 0 40px rgba(217, 119, 6, 0.4);
+            }
+        }
+
+        .pulse-glow {
+            animation: pulse-glow 3s ease-in-out infinite;
+        }
+
+        /* Scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+            height: 8px;
+        }
+
+        ::-webkit-scrollbar-track {
+            background: var(--background-secondary);
+        }
+
+        ::-webkit-scrollbar-thumb {
+            background: rgba(148, 163, 184, 0.3);
+            border-radius: 4px;
+        }
+
+        ::-webkit-scrollbar-thumb:hover {
+            background: rgba(148, 163, 184, 0.5);
+        }
+
+        /* Table */
+        .data-table {
+            width: 100%;
+            border-collapse: separate;
+            border-spacing: 0;
+        }
+
+        .data-table thead {
+            background: rgba(15, 23, 42, 0.8);
+            position: sticky;
+            top: 0;
+        }
+
+        .data-table th {
+            padding: 14px 16px;
+            text-align: left;
+            font-weight: 600;
+            font-size: 12px;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            color: var(--text-secondary);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .data-table td {
+            padding: 14px 16px;
+            font-size: 14px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+        }
+
+        .data-table tbody tr {
+            transition: background 0.2s ease;
+        }
+
+        .data-table tbody tr:hover {
+            background: rgba(255, 255, 255, 0.03);
+        }
+
+        .data-table tbody tr.highlight {
+            background: rgba(217, 119, 6, 0.1);
+        }
+
+        /* Trend Badge */
+        .trend-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 4px;
+            padding: 4px 10px;
+            border-radius: 20px;
+            font-size: 12px;
+            font-weight: 600;
+        }
+
+        .trend-up {
+            background: rgba(34, 197, 94, 0.15);
+            color: #4ade80;
+        }
+
+        .trend-stable {
+            background: rgba(148, 163, 184, 0.15);
+            color: #94a3b8;
+        }
+
+        .trend-down {
+            background: rgba(244, 63, 94, 0.15);
+            color: #fb7185;
+        }
+
+        /* Section Header */
+        .section-header {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 24px;
+        }
+
+        .section-header::before {
+            content: '';
+            width: 4px;
+            height: 24px;
+            background: linear-gradient(180deg, var(--primary), var(--primary-dark));
+            border-radius: 2px;
+        }
+
+        /* Nav Tabs */
+        .nav-tabs {
+            display: flex;
+            gap: 8px;
+            overflow-x: auto;
+            padding-bottom: 4px;
+        }
+
+        .nav-tab {
+            padding: 8px 16px;
+            font-size: 13px;
+            font-weight: 500;
+            color: var(--text-secondary);
+            background: transparent;
+            border: 1px solid transparent;
+            border-radius: 8px;
+            cursor: pointer;
+            white-space: nowrap;
+            transition: all 0.2s ease;
+        }
+
+        .nav-tab:hover {
+            color: var(--text-primary);
+            background: rgba(255, 255, 255, 0.05);
+        }
+
+        .nav-tab.active {
+            color: var(--primary);
+            background: rgba(217, 119, 6, 0.1);
+            border-color: rgba(217, 119, 6, 0.3);
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header class="sticky top-0 z-50 backdrop-blur-xl bg-slate-900/80 border-b border-white/10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
+            <div class="flex flex-col lg:flex-row justify-between items-start lg:items-center gap-4">
+                <div>
+                    <div class="flex items-center gap-3 mb-1">
+                        <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-amber-500 to-amber-700 flex items-center justify-center shadow-lg shadow-amber-500/20">
+                            <span class="text-white font-bold text-lg">R</span>
+                        </div>
+                        <div>
+                            <h1 class="text-xl font-bold text-white tracking-tight">Share of Voice Dashboard</h1>
+                            <p class="text-sm text-slate-400">Canadian Charity Sector Analysis</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="flex items-center gap-4">
+                    <div class="period-toggle flex" id="period-controls">
+                        <button onclick="updateDashboard('all')" id="btn-all" class="period-btn active">Q4 Full</button>
+                        <button onclick="updateDashboard('oct')" id="btn-oct" class="period-btn">October</button>
+                        <button onclick="updateDashboard('nov')" id="btn-nov" class="period-btn">November</button>
+                        <button onclick="updateDashboard('dec')" id="btn-dec" class="period-btn">December</button>
+                    </div>
+                    <div class="hidden md:block text-right">
+                        <div class="text-xs text-slate-500 uppercase tracking-wider">Report Period</div>
+                        <div class="text-sm font-medium text-slate-300">Oct 1 – Dec 31, 2025</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 space-y-8">
+        
+        <!-- KPI Grid -->
+        <section class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4 animate-in">
+            <!-- Total Mentions -->
+            <div class="glass-card p-5">
+                <div class="flex items-center justify-between mb-3">
+                    <span class="text-xs font-semibold uppercase tracking-wider text-slate-400">Total Industry Mentions</span>
+                    <span class="trend-badge trend-up">↑ 12%</span>
+                </div>
+                <div id="kpi-total-vol" class="text-3xl font-bold text-white">142,500</div>
+                <div class="text-sm text-slate-500 mt-1">vs Q3 2025</div>
+            </div>
+
+            <!-- RMHC SOV - Highlighted -->
+            <div class="glass-card kpi-card p-5 pulse-glow">
+                <div class="flex items-center justify-between mb-3">
+                    <span class="text-xs font-semibold uppercase tracking-wider text-amber-400">RMHC Share of Voice</span>
+                    <span class="text-xs bg-amber-500/20 text-amber-300 px-2 py-1 rounded-full">Focus Brand</span>
+                </div>
+                <div id="kpi-sov" class="text-3xl font-bold gradient-text">14.8%</div>
+                <div id="kpi-rank" class="text-sm text-slate-400 mt-1">Rank: #3 of 9</div>
+            </div>
+
+            <!-- Top Competitor -->
+            <div class="glass-card p-5">
+                <div class="flex items-center justify-between mb-3">
+                    <span class="text-xs font-semibold uppercase tracking-wider text-slate-400">Top Competitor</span>
+                    <div class="w-3 h-3 rounded-full bg-blue-500"></div>
+                </div>
+                <div class="text-2xl font-bold text-white">SickKids Canada</div>
+                <div class="text-sm text-slate-500 mt-1">22.4% Share</div>
+            </div>
+
+            <!-- Sentiment -->
+            <div class="glass-card p-5">
+                <div class="flex items-center justify-between mb-3">
+                    <span class="text-xs font-semibold uppercase tracking-wider text-slate-400">Net Sentiment</span>
+                    <span class="trend-badge trend-up">Best in Class</span>
+                </div>
+                <div id="kpi-sentiment" class="text-3xl font-bold text-teal-400">+82</div>
+                <div class="text-sm text-slate-500 mt-1">Sector Avg: +65</div>
+            </div>
+        </section>
+
+        <!-- Main SOV Chart + Insights -->
+        <section class="grid grid-cols-1 lg:grid-cols-3 gap-6 animate-in delay-1">
+            <div class="lg:col-span-2 glass-card p-6">
+                <div class="flex flex-col sm:flex-row justify-between items-start sm:items-center gap-4 mb-6">
+                    <div class="section-header mb-0">
+                        <h2 class="text-lg font-bold text-white">Share of Voice Breakdown</h2>
+                    </div>
+                    <div class="text-xs text-slate-500 bg-slate-800/50 px-3 py-1.5 rounded-lg">Cross-Platform Analysis</div>
+                </div>
+                <div class="chart-container chart-container-lg">
+                    <canvas id="sovChart"></canvas>
+                </div>
+            </div>
+
+            <div class="glass-card p-6 flex flex-col">
+                <h3 class="text-lg font-bold text-white mb-4">Key Insights</h3>
+                <div id="dynamic-insight-text" class="space-y-4 text-sm text-slate-300 leading-relaxed flex-grow">
+                    <p>Loading insights...</p>
+                </div>
+                <div class="mt-6 pt-4 border-t border-white/10">
+                    <div class="text-xs font-semibold text-slate-500 uppercase tracking-wider mb-2">Highlight</div>
+                    <div class="bg-gradient-to-r from-amber-500/10 to-transparent p-4 rounded-lg border-l-2 border-amber-500">
+                        <div class="flex items-center gap-2 mb-1">
+                            <div class="w-2 h-2 rounded-full bg-amber-500"></div>
+                            <span class="font-semibold text-amber-300">RMHC Leads in Engagement</span>
+                        </div>
+                        <p class="text-xs text-slate-400">Highest shares & comments per mention ratio among all competitors.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Trend Chart -->
+        <section class="glass-card p-6 animate-in delay-2">
+            <div class="flex flex-col sm:flex-row justify-between items-start sm:items-center gap-4 mb-6">
+                <div>
+                    <div class="section-header mb-0">
+                        <h2 class="text-lg font-bold text-white">Volume Trends Over Time</h2>
+                    </div>
+                    <p class="text-sm text-slate-400 ml-4 mt-1">Weekly mention velocity across Q4 2025</p>
+                </div>
+            </div>
+            <div class="chart-container chart-container-lg">
+                <canvas id="trendChart"></canvas>
+            </div>
+        </section>
+
+        <!-- Sentiment & Channel -->
+        <section class="grid grid-cols-1 lg:grid-cols-2 gap-6 animate-in delay-3">
+            <!-- Sentiment -->
+            <div class="glass-card p-6">
+                <div class="section-header">
+                    <h3 class="text-lg font-bold text-white">Sentiment Analysis</h3>
+                </div>
+                <p class="text-sm text-slate-400 mb-6">Positive vs Neutral vs Negative tone distribution</p>
+                <div class="chart-container">
+                    <canvas id="sentimentChart"></canvas>
+                </div>
+            </div>
+
+            <!-- Channel Mix -->
+            <div class="glass-card p-6">
+                <div class="section-header">
+                    <h3 class="text-lg font-bold text-white">Channel Distribution</h3>
+                </div>
+                <p class="text-sm text-slate-400 mb-6">Where are the conversations happening?</p>
+                <div class="chart-container">
+                    <canvas id="channelChart"></canvas>
+                </div>
+            </div>
+        </section>
+
+        <!-- Data Table -->
+        <section class="glass-card overflow-hidden animate-in delay-4">
+            <div class="p-6 border-b border-white/10 bg-slate-900/50">
+                <div class="section-header mb-0">
+                    <h3 class="text-lg font-bold text-white">Detailed Metrics by Competitor</h3>
+                </div>
+            </div>
+            <div class="overflow-x-auto">
+                <table class="data-table">
+                    <thead>
+                        <tr>
+                            <th>Brand</th>
+                            <th class="text-right">Total Mentions</th>
+                            <th class="text-right">SOV %</th>
+                            <th class="text-right">Potential Reach</th>
+                            <th class="text-center">Trend</th>
+                        </tr>
+                    </thead>
+                    <tbody id="metrics-table-body">
+                        <!-- JS populated -->
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="border-t border-white/10 py-8 mt-12">
+        <div class="max-w-7xl mx-auto px-4 text-center">
+            <p class="text-sm text-slate-500">© 2026 Competitive Intelligence Unit · Data simulated for demonstration</p>
+            <p class="text-xs text-slate-600 mt-2">Report Generated: January 16, 2026</p>
+        </div>
+    </footer>
+
+    <script>
+        // --- CONFIGURATION ---
+        Chart.defaults.font.family = "'Inter', sans-serif";
+        Chart.defaults.color = '#94a3b8';
+
+        // --- DATA STORE ---
+        const brands = [
+            { name: "Sick Kids Canada", color: "#3b82f6", baseVol: 32000, sentiment: { pos: 65, neu: 30, neg: 5 } },
+            { name: "Food Banks Canada", color: "#14b8a6", baseVol: 28500, sentiment: { pos: 70, neu: 25, neg: 5 } },
+            { name: "Ronald McDonald House", color: "#f59e0b", baseVol: 21100, sentiment: { pos: 82, neu: 15, neg: 3 } },
+            { name: "Canadian Red Cross", color: "#ef4444", baseVol: 18000, sentiment: { pos: 55, neu: 35, neg: 10 } },
+            { name: "Make A Wish Canada", color: "#8b5cf6", baseVol: 12000, sentiment: { pos: 78, neu: 20, neg: 2 } },
+            { name: "UNICEF Canada", color: "#06b6d4", baseVol: 10500, sentiment: { pos: 60, neu: 35, neg: 5 } },
+            { name: "Kids Help Phone", color: "#ec4899", baseVol: 9200, sentiment: { pos: 72, neu: 25, neg: 3 } },
+            { name: "Childrens Miracle Network", color: "#eab308", baseVol: 6100, sentiment: { pos: 75, neu: 23, neg: 2 } },
+            { name: "Tim Hortons Foundation", color: "#6366f1", baseVol: 5100, sentiment: { pos: 68, neu: 28, neg: 4 } }
+        ];
+
+        const periods = {
+            oct: { label: "October 2025", modifiers: [1.1, 1.25, 0.9, 1.0, 0.85, 1.0, 0.95, 0.9, 0.9] },
+            nov: { label: "November 2025", modifiers: [1.0, 0.9, 1.0, 1.0, 1.0, 1.1, 1.2, 1.0, 1.0] },
+            dec: { label: "December 2025", modifiers: [1.0, 1.5, 1.4, 1.1, 1.3, 1.1, 0.9, 1.15, 1.1] }
+        };
+
+        let currentPeriod = 'all';
+        let sovChartInstance = null;
+        let trendChartInstance = null;
+        let sentimentChartInstance = null;
+        let channelChartInstance = null;
+
+        // --- UTILITY FUNCTIONS ---
+        function generateData(periodKey) {
+            if (periodKey === 'all') {
+                return brands.map((b, i) => {
+                    const oct = b.baseVol * periods.oct.modifiers[i] * 0.33;
+                    const nov = b.baseVol * periods.nov.modifiers[i] * 0.33;
+                    const dec = b.baseVol * periods.dec.modifiers[i] * 0.34;
+                    return Math.floor(oct + nov + dec);
+                });
+            }
+            return brands.map((b, i) => Math.floor(b.baseVol * periods[periodKey].modifiers[i] * 0.33));
+        }
+
+        function calculateMetrics(data) {
+            const total = data.reduce((a, b) => a + b, 0);
+            const rmhcIndex = 2;
+            const rmhcVol = data[rmhcIndex];
+            const rmhcSov = ((rmhcVol / total) * 100).toFixed(1);
+            const sorted = [...data].sort((a, b) => b - a);
+            const rank = sorted.indexOf(rmhcVol) + 1;
+            return { total, rmhcSov, rank };
+        }
+
+        // --- CHART RENDERING ---
+        function renderSOVChart(dataValues) {
+            const ctx = document.getElementById('sovChart').getContext('2d');
+            if (sovChartInstance) sovChartInstance.destroy();
+
+            sovChartInstance = new Chart(ctx, {
+                type: 'doughnut',
+                data: {
+                    labels: brands.map(b => b.name),
+                    datasets: [{
+                        data: dataValues,
+                        backgroundColor: brands.map(b => b.color),
+                        borderWidth: 0,
+                        hoverOffset: 12,
+                        borderRadius: 4
+                    }]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    cutout: '55%',
+                    plugins: {
+                        legend: {
+                            position: 'right',
+                            labels: {
+                                usePointStyle: true,
+                                pointStyle: 'circle',
+                                boxWidth: 8,
+                                padding: 16,
+                                font: { size: 12 }
+                            }
+                        },
+                        tooltip: {
+                            backgroundColor: 'rgba(15, 23, 42, 0.95)',
+                            titleColor: '#f8fafc',
+                            bodyColor: '#e2e8f0',
+                            borderColor: 'rgba(255,255,255,0.1)',
+                            borderWidth: 1,
+                            cornerRadius: 8,
+                            padding: 12,
+                            callbacks: {
+                                label: function(context) {
+                                    let label = context.label || '';
+                                    if (label) label += ': ';
+                                    const value = context.raw;
+                                    const total = context.chart._metasets[context.datasetIndex].total;
+                                    const percentage = ((value / total) * 100).toFixed(1) + "%";
+                                    return label + value.toLocaleString() + " (" + percentage + ")";
+                                }
+                            }
+                        }
+                    },
+                    layout: { padding: 16 }
+                }
+            });
+        }
+
+        function renderTrendChart(periodKey) {
+            const ctx = document.getElementById('trendChart').getContext('2d');
+            if (trendChartInstance) trendChartInstance.destroy();
+
+            const weeks = periodKey === 'all' 
+                ? ['Oct W1', 'Oct W2', 'Oct W3', 'Oct W4', 'Nov W1', 'Nov W2', 'Nov W3', 'Nov W4', 'Dec W1', 'Dec W2', 'Dec W3', 'Dec W4']
+                : ['Week 1', 'Week 2', 'Week 3', 'Week 4'];
+
+            // Generate trend data for top 3 + RMHC
+            const trendData = {
+                'Sick Kids': [2200, 2300, 2100, 2400, 2500, 2600, 2800, 2900, 3000, 3100, 3200, 2900],
+                'Food Banks': [1500, 1600, 1800, 1500, 1600, 1900, 2200, 2800, 3500, 4200, 4500, 3100],
+                'RMHC': [1200, 1250, 1300, 1300, 1400, 1500, 1800, 2100, 2400, 2600, 2800, 2200],
+                'Red Cross': [1400, 1350, 1400, 1500, 1450, 1500, 1550, 1600, 1700, 1650, 1700, 1600]
+            };
+
+            // Slice data based on period
+            const sliceData = (data) => {
+                if (periodKey === 'all') return data;
+                const startIdx = periodKey === 'oct' ? 0 : periodKey === 'nov' ? 4 : 8;
+                return data.slice(startIdx, startIdx + 4);
+            };
+
+            const datasets = [
+                {
+                    label: 'Sick Kids',
+                    data: sliceData(trendData['Sick Kids']),
+                    borderColor: '#3b82f6',
+                    backgroundColor: 'rgba(59, 130, 246, 0.1)',
+                    tension: 0.4,
+                    fill: false,
+                    borderWidth: 2,
+                    pointRadius: 3,
+                    pointHoverRadius: 6
+                },
+                {
+                    label: 'Food Banks',
+                    data: sliceData(trendData['Food Banks']),
+                    borderColor: '#14b8a6',
+                    backgroundColor: 'rgba(20, 184, 166, 0.1)',
+                    tension: 0.4,
+                    fill: false,
+                    borderWidth: 2,
+                    pointRadius: 3,
+                    pointHoverRadius: 6
+                },
+                {
+                    label: 'RMHC',
+                    data: sliceData(trendData['RMHC']),
+                    borderColor: '#f59e0b',
+                    backgroundColor: 'rgba(245, 158, 11, 0.15)',
+                    tension: 0.4,
+                    fill: true,
+                    borderWidth: 3,
+                    pointRadius: 5,
+                    pointHoverRadius: 8,
+                    pointBackgroundColor: '#f59e0b'
+                },
+                {
+                    label: 'Red Cross',
+                    data: sliceData(trendData['Red Cross']),
+                    borderColor: '#ef4444',
+                    backgroundColor: 'rgba(239, 68, 68, 0.1)',
+                    tension: 0.4,
+                    fill: false,
+                    borderWidth: 2,
+                    pointRadius: 3,
+                    pointHoverRadius: 6
+                }
+            ];
+
+            trendChartInstance = new Chart(ctx, {
+                type: 'line',
+                data: { labels: periodKey === 'all' ? weeks : ['Week 1', 'Week 2', 'Week 3', 'Week 4'], datasets },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    interaction: { mode: 'index', intersect: false },
+                    plugins: {
+                        legend: {
+                            position: 'top',
+                            labels: { usePointStyle: true, boxWidth: 8, padding: 20 }
+                        },
+                        tooltip: {
+                            backgroundColor: 'rgba(15, 23, 42, 0.95)',
+                            titleColor: '#f8fafc',
+                            bodyColor: '#e2e8f0',
+                            borderColor: 'rgba(255,255,255,0.1)',
+                            borderWidth: 1,
+                            cornerRadius: 8,
+                            padding: 12
+                        }
+                    },
+                    scales: {
+                        y: {
+                            beginAtZero: true,
+                            grid: { color: 'rgba(148, 163, 184, 0.1)' },
+                            ticks: { padding: 8 }
+                        },
+                        x: {
+                            grid: { display: false },
+                            ticks: { padding: 8 }
+                        }
+                    }
+                }
+            });
+        }
+
+        function renderSentimentChart() {
+            const ctx = document.getElementById('sentimentChart').getContext('2d');
+            if (sentimentChartInstance) sentimentChartInstance.destroy();
+
+            const top5 = brands.slice(0, 5);
+
+            sentimentChartInstance = new Chart(ctx, {
+                type: 'bar',
+                data: {
+                    labels: top5.map(b => b.name.split(' ').slice(0, 2).join(' ')),
+                    datasets: [
+                        { label: 'Positive', data: top5.map(b => b.sentiment.pos), backgroundColor: '#22c55e', borderRadius: 4 },
+                        { label: 'Neutral', data: top5.map(b => b.sentiment.neu), backgroundColor: '#64748b', borderRadius: 4 },
+                        { label: 'Negative', data: top5.map(b => b.sentiment.neg), backgroundColor: '#f43f5e', borderRadius: 4 }
+                    ]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    indexAxis: 'y',
+                    scales: {
+                        x: { stacked: true, max: 100, grid: { color: 'rgba(148, 163, 184, 0.1)' } },
+                        y: { stacked: true, grid: { display: false } }
+                    },
+                    plugins: {
+                        legend: { position: 'bottom', labels: { boxWidth: 10, padding: 20 } },
+                        tooltip: {
+                            backgroundColor: 'rgba(15, 23, 42, 0.95)',
+                            callbacks: { label: ctx => ctx.dataset.label + ': ' + ctx.raw + '%' }
+                        }
+                    }
+                }
+            });
+        }
+
+        function renderChannelChart() {
+            const ctx = document.getElementById('channelChart').getContext('2d');
+            if (channelChartInstance) channelChartInstance.destroy();
+
+            channelChartInstance = new Chart(ctx, {
+                type: 'radar',
+                data: {
+                    labels: ['News', 'Social Media', 'Blogs/Forums', 'Video', 'Podcasts'],
+                    datasets: [
+                        {
+                            label: 'RMHC',
+                            data: [25, 85, 35, 45, 20],
+                            fill: true,
+                            backgroundColor: 'rgba(245, 158, 11, 0.2)',
+                            borderColor: '#f59e0b',
+                            pointBackgroundColor: '#f59e0b',
+                            pointBorderColor: '#0f172a',
+                            pointHoverBackgroundColor: '#fbbf24'
+                        },
+                        {
+                            label: 'Industry Avg',
+                            data: [45, 60, 25, 30, 15],
+                            fill: true,
+                            backgroundColor: 'rgba(100, 116, 139, 0.15)',
+                            borderColor: '#64748b',
+                            pointBackgroundColor: '#64748b',
+                            borderDash: [5, 5]
+                        }
+                    ]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    scales: {
+                        r: {
+                            angleLines: { color: 'rgba(148, 163, 184, 0.15)' },
+                            grid: { color: 'rgba(148, 163, 184, 0.15)' },
+                            pointLabels: { font: { size: 11, weight: '500' }, color: '#94a3b8' },
+                            ticks: { display: false },
+                            suggestedMin: 0,
+                            suggestedMax: 100
+                        }
+                    },
+                    plugins: {
+                        legend: { position: 'bottom', labels: { boxWidth: 10, padding: 20 } }
+                    }
+                }
+            });
+        }
+
+        function updateInsights(periodKey, metrics) {
+            const container = document.getElementById('dynamic-insight-text');
+            const kpiVol = document.getElementById('kpi-total-vol');
+            const kpiSov = document.getElementById('kpi-sov');
+            const kpiRank = document.getElementById('kpi-rank');
+
+            kpiVol.innerText = metrics.total.toLocaleString();
+            kpiSov.innerText = metrics.rmhcSov + "%";
+            kpiRank.innerText = `Rank: #${metrics.rank} of 9`;
+
+            const insights = {
+                all: `
+                    <p><strong class="text-amber-400">Performance Summary:</strong> Across Q4 2025, Ronald McDonald House Canada secured a solid 3rd position in Share of Voice (${metrics.rmhcSov}%), trailing Sick Kids and Food Banks Canada.</p>
+                    <p><strong class="text-slate-200">Key Driver:</strong> The holiday "Season of Giving" campaigns significantly elevated RMHC's visibility, with a 40% increase in daily mentions during December.</p>
+                    <p><strong class="text-slate-200">Competitive Edge:</strong> While Sick Kids dominates in news volume, RMHC leads in sentiment (+82) and engagement efficiency—generating more shares per mention.</p>
+                `,
+                oct: `
+                    <p><strong class="text-amber-400">October Snapshot:</strong> A quieter month for RMHC (Rank #${metrics.rank}). Conversations were dominated by Food Banks Canada (Thanksgiving) and Sick Kids research announcements.</p>
+                    <p><strong class="text-slate-200">Opportunity:</strong> October's "pre-holiday lull" offers potential for RMHC to capture attention with less competitive noise.</p>
+                `,
+                nov: `
+                    <p><strong class="text-amber-400">November Snapshot:</strong> Steady growth observed. RMHC mentions increased 5% MOM as holiday campaign preparations gained traction on social channels.</p>
+                    <p><strong class="text-slate-200">Notable:</strong> Kids Help Phone spiked due to Bullying Awareness Week, temporarily capturing 12% SOV.</p>
+                `,
+                dec: `
+                    <p><strong class="text-amber-400">December Peak:</strong> RMHC's strongest month. SOV surged to 16.5%. Community fundraising and "Home for the Holidays" narratives drove exceptional social engagement.</p>
+                    <p><strong class="text-slate-200">Context:</strong> Food Banks also peaked aggressively (22% SOV), but RMHC maintained the highest positive sentiment ratio in the sector.</p>
+                `
+            };
+
+            container.innerHTML = insights[periodKey];
+        }
+
+        function renderTable(dataValues) {
+            const tbody = document.getElementById('metrics-table-body');
+            tbody.innerHTML = '';
+
+            const tableData = brands.map((b, i) => ({
+                ...b,
+                vol: dataValues[i],
+                sov: ((dataValues[i] / dataValues.reduce((a, c) => a + c, 0)) * 100).toFixed(1)
+            })).sort((a, b) => b.vol - a.vol);
+
+            tableData.forEach((row, idx) => {
+                const isRMHC = row.name.includes("Ronald");
+                const trend = idx < 3 ? 'up' : (Math.random() > 0.5 ? 'stable' : 'up');
+                const trendLabel = trend === 'up' ? '↗ Rising' : '→ Stable';
+                const trendClass = trend === 'up' ? 'trend-up' : 'trend-stable';
+
+                const tr = document.createElement('tr');
+                if (isRMHC) tr.classList.add('highlight');
+
+                tr.innerHTML = `
+                    <td>
+                        <div class="flex items-center gap-3">
+                            <div class="w-3 h-3 rounded-full" style="background-color: ${row.color}"></div>
+                            <span class="${isRMHC ? 'font-semibold text-amber-300' : 'text-slate-200'}">${row.name}</span>
+                        </div>
+                    </td>
+                    <td class="text-right text-slate-300 font-medium">${row.vol.toLocaleString()}</td>
+                    <td class="text-right font-bold ${isRMHC ? 'text-amber-400' : 'text-white'}">${row.sov}%</td>
+                    <td class="text-right text-slate-400">${(row.vol * 142).toLocaleString()}</td>
+                    <td class="text-center">
+                        <span class="trend-badge ${trendClass}">${trendLabel}</span>
+                    </td>
+                `;
+                tbody.appendChild(tr);
+            });
+        }
+
+        // --- MAIN CONTROLLER ---
+        function updateDashboard(periodKey) {
+            currentPeriod = periodKey;
+
+            // Update button states
+            document.querySelectorAll('#period-controls button').forEach(b => b.classList.remove('active'));
+            document.getElementById('btn-' + periodKey).classList.add('active');
+
+            // Generate and render
+            const currentData = generateData(periodKey);
+            const metrics = calculateMetrics(currentData);
+
+            renderSOVChart(currentData);
+            updateInsights(periodKey, metrics);
+            renderTrendChart(periodKey);
+            renderSentimentChart();
+            renderChannelChart();
+            renderTable(currentData);
+        }
+
+        // Initialize
+        document.addEventListener('DOMContentLoaded', () => {
+            updateDashboard('all');
+        });
+    </script>
+</body>
+</html>

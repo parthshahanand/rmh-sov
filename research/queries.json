@@ -1,0 +1,291 @@
+{
+  "_about": "Fixed query spec for RMHC Canada share of voice. Reuse unchanged every quarter so results stay comparable. Edit only with a dated note in _changelog.",
+  "_changelog": [
+    "2026-12-02: v1. Brand set from client email of 2026-12-02 (RMHC + 6 competitors). French names marked verify=true still need confirmation from research.",
+    "2026-12-02: v1.1. French names verified from official sites: Make-A-Wish is 'Rêves d'enfants Canada' (not Fais-un-Vœu); Tims Camps 'Les Camps de la fondation Tim Hortons' / 'Camps Tim'; CMN 'Réseau Enfants-Santé'. Open question: Tim Hortons Foundation Camps appears renamed 'Tim Hortons Youth Foundation' (Fondation Tim Hortons pour les jeunes) in Nov 2026 releases; not yet added pending client decision.",
+    "2026-12-02: v1.2. SickKids counts the foundation only (client decision). 'Hospital for Sick Children' removed from search terms; every SickKids row is reviewed as foundation or hospital (review/sickkids_foundation.json)."
+  ],
+  "market": "Canada",
+  "periods": {
+    "2026-Q3": {
+      "start": "2026-07-01",
+      "end": "2026-09-30",
+      "label": "Q3 2026"
+    },
+    "2026-Q4": {
+      "start": "2026-10-01",
+      "end": "2026-12-01",
+      "label": "Q4 2026 (to Dec 1)",
+      "partial": true
+    }
+  },
+  "canada_geo_terms": [
+    "Canada",
+    "Canadian",
+    "Ontario",
+    "Quebec",
+    "Québec",
+    "British Columbia",
+    "Alberta",
+    "Manitoba",
+    "Saskatchewan",
+    "Nova Scotia",
+    "New Brunswick",
+    "Newfoundland",
+    "PEI",
+    "Toronto",
+    "Montreal",
+    "Montréal",
+    "Vancouver",
+    "Calgary",
+    "Edmonton",
+    "Ottawa",
+    "Winnipeg",
+    "Halifax",
+    "Hamilton",
+    "London Ont",
+    "Kingston",
+    "Saskatoon",
+    "Regina",
+    "Victoria BC",
+    "Quebec City",
+    "Sudbury",
+    "Thunder Bay",
+    "St. John's",
+    "Moncton",
+    "Kitchener"
+  ],
+  "brands": [
+    {
+      "id": "rmhc",
+      "name": "Ronald McDonald House Canada",
+      "short": "RMHC",
+      "focus": true,
+      "exact_phrases": [
+        "Ronald McDonald House",
+        "Ronald McDonald Houses",
+        "Ronald McDonald Family Room",
+        "RMHC Canada",
+        "Ronald McDonald House Charities Canada"
+      ],
+      "french_phrases": [
+        "Manoir Ronald McDonald",
+        "Fondation Manoir Ronald McDonald"
+      ],
+      "handles": {
+        "x": [
+          "RMHCanada"
+        ],
+        "instagram": [
+          "rmhcanada"
+        ],
+        "tiktok": [],
+        "youtube": []
+      },
+      "hashtags": [
+        "RonaldMcDonaldHouse",
+        "McHappyDay",
+        "RMHC",
+        "RMHCanada"
+      ],
+      "needs_geo_filter": true,
+      "disambiguation": "RMHC exists in 60+ countries. Keep a mention only if it names a Canadian place, Canadian house, Canadian outlet, or a Canadian account. Exclude US chapters (RMHC Chicago, etc.)."
+    },
+    {
+      "id": "sickkids",
+      "name": "SickKids Foundation",
+      "short": "SickKids Foundation",
+      "exact_phrases": [
+        "SickKids Foundation",
+        "Sick Kids Foundation",
+        "SickKids",
+        "SickKids VS",
+        "SickKids Lottery"
+      ],
+      "french_phrases": [
+        "Fondation SickKids"
+      ],
+      "handles": {
+        "x": [
+          "SickKidsToronto",
+          "SickKidsNews"
+        ],
+        "instagram": [
+          "sickkidstoronto",
+          "sickkidsfoundation"
+        ]
+      },
+      "hashtags": [
+        "SickKids",
+        "SickKidsVS"
+      ],
+      "needs_geo_filter": false,
+      "disambiguation": "Client decision 02 Dec 2026: count the SickKids Foundation only. Keep fundraising, donations, campaigns (SickKids VS, Heal the Future, lottery), donor and partner stories, and the foundation's own posts. Drop hospital news: research, patient care, staff, rankings, buildings, and the everyday phrase 'sick kids'."
+    },
+    {
+      "id": "makeawish",
+      "name": "Make-A-Wish Canada",
+      "short": "Make-A-Wish",
+      "exact_phrases": [
+        "Make-A-Wish Canada",
+        "Make A Wish Canada",
+        "Make-A-Wish Foundation of Canada",
+        "Make-A-Wish Southwestern Ontario",
+        "Make-A-Wish BC",
+        "Make-A-Wish Northern Alberta",
+        "Make-A-Wish Quebec"
+      ],
+      "french_phrases": [
+        "Make-A-Wish | Rêves d'enfants Canada",
+        "Rêves d'enfants Canada",
+        "Rêves d'enfants"
+      ],
+      "handles": {
+        "x": [
+          "MakeAWishCanada"
+        ],
+        "instagram": [
+          "makeawishcanada"
+        ]
+      },
+      "hashtags": [
+        "MakeAWishCanada"
+      ],
+      "needs_geo_filter": true,
+      "disambiguation": "Plain 'Make-A-Wish' is mostly US. Keep only with Canada, a Canadian chapter, a Canadian place, or a Canadian team/athlete context."
+    },
+    {
+      "id": "unicef",
+      "name": "UNICEF Canada",
+      "short": "UNICEF Canada",
+      "exact_phrases": [
+        "UNICEF Canada"
+      ],
+      "french_phrases": [
+        "UNICEF Canada"
+      ],
+      "handles": {
+        "x": [
+          "UNICEFCanada"
+        ],
+        "instagram": [
+          "unicefcanada"
+        ]
+      },
+      "hashtags": [
+        "UNICEFCanada"
+      ],
+      "needs_geo_filter": false,
+      "disambiguation": "Global UNICEF coverage is excluded. Count only the exact phrase UNICEF Canada or posts from Canadian UNICEF accounts."
+    },
+    {
+      "id": "timscamps",
+      "name": "Tim Hortons Foundation Camps",
+      "short": "Tims Camps",
+      "exact_phrases": [
+        "Tim Hortons Foundation Camps",
+        "Tim Horton's Foundation Camps",
+        "Tim Horton Foundation Camps",
+        "Tims Camps",
+        "Tim's Camps",
+        "Tims Camp Day",
+        "Camp Day Tim Hortons"
+      ],
+      "french_phrases": [
+        "Les Camps de la fondation Tim Hortons",
+        "Camps de la Fondation Tim Hortons",
+        "Camps Tim",
+        "Jour des camps"
+      ],
+      "handles": {
+        "x": [
+          "TimsCamps"
+        ],
+        "instagram": [
+          "timscamps"
+        ]
+      },
+      "hashtags": [
+        "TimsCamps",
+        "CampDay"
+      ],
+      "needs_geo_filter": false,
+      "disambiguation": "Client instruction: search the exact names \"Tim Horton's Foundation Camps\" or \"Tims Camps\". Generic Tim Hortons coffee/promo posts do not count unless they name the camps or Camp Day."
+    },
+    {
+      "id": "khp",
+      "name": "Kids Help Phone",
+      "short": "Kids Help Phone",
+      "exact_phrases": [
+        "Kids Help Phone",
+        "KidsHelpPhone"
+      ],
+      "french_phrases": [
+        "Jeunesse, J'écoute",
+        "Jeunesse J'écoute"
+      ],
+      "handles": {
+        "x": [
+          "KidsHelpPhone"
+        ],
+        "instagram": [
+          "kidshelpphone"
+        ]
+      },
+      "hashtags": [
+        "KidsHelpPhone"
+      ],
+      "needs_geo_filter": false,
+      "disambiguation": "Count crisis-resource footers but tag them mention_type=resource_footer so they can be shown separately."
+    },
+    {
+      "id": "cmn",
+      "name": "Children's Miracle Network (Canada)",
+      "short": "CMN",
+      "exact_phrases": [
+        "Children's Miracle Network",
+        "Childrens Miracle Network",
+        "Children's Miracle Network Hospitals",
+        "CMN Hospitals",
+        "Miracle Treat Day"
+      ],
+      "french_phrases": [
+        "Réseau Enfants-Santé",
+        "Réseau Miracle pour les Enfants"
+      ],
+      "handles": {
+        "x": [
+          "CMNCanada"
+        ],
+        "instagram": [
+          "cmncanada"
+        ]
+      },
+      "hashtags": [
+        "CMNCanada",
+        "MiracleTreatDay"
+      ],
+      "needs_geo_filter": true,
+      "disambiguation": "CMN is mostly US. Keep only with Canada, a Canadian member hospital foundation (CHEO, Janeway, BC Children's, Stollery, Alberta Children's, Jim Pattison, McMaster, London Health Sciences/Children's Health Foundation, IWK, Montreal Children's, Sainte-Justine, Children's Hospital Foundation of Manitoba, SickKids), a Canadian place, or a Canadian partner (Walmart Canada, Dairy Queen Canada, Marriott Canada, Shoppers)."
+    }
+  ],
+  "platforms": [
+    "x",
+    "tiktok",
+    "reddit",
+    "youtube",
+    "threads",
+    "instagram",
+    "facebook",
+    "linkedin",
+    "bluesky",
+    "news"
+  ],
+  "count_rules": {
+    "unit": "one mention = one unique post, video, or article that names the brand in the period, deduplicated by URL or platform ID",
+    "dates": "keep only items whose own timestamp falls inside the period (UTC)",
+    "retweets": "exclude pure reposts; keep quotes and replies that name the brand",
+    "language": "English and French",
+    "sov": "brand mentions / sum of all 7 brands' mentions, per platform and overall"
+  }
+}

@@ -1,0 +1,80 @@
+{
+ "rmhc|Ronald McDonald House Canada": {
+  "pages": 1,
+  "raw": 50,
+  "exhausted": false,
+  "limit": 50
+ },
+ "rmhc|Manoir Ronald McDonald": {
+  "pages": 1,
+  "raw": 50,
+  "exhausted": false,
+  "limit": 50
+ },
+ "sickkids|SickKids": {
+  "pages": 1,
+  "raw": 50,
+  "exhausted": false,
+  "limit": 50
+ },
+ "sickkids|Fondation SickKids": {
+  "pages": 1,
+  "raw": 50,
+  "exhausted": false,
+  "limit": 50
+ },
+ "makeawish|Make-A-Wish Canada": {
+  "pages": 1,
+  "raw": 50,
+  "exhausted": false,
+  "limit": 50
+ },
+ "makeawish|Fais-un-Vœu": {
+  "pages": 1,
+  "raw": 50,
+  "exhausted": false,
+  "limit": 50
+ },
+ "unicef|UNICEF Canada": {
+  "pages": 1,
+  "raw": 50,
+  "exhausted": false,
+  "limit": 50
+ },
+ "timscamps|Tims Camps": {
+  "pages": 1,
+  "raw": 50,
+  "exhausted": false,
+  "limit": 50
+ },
+ "timscamps|Tim Hortons Foundation Camps": {
+  "pages": 1,
+  "raw": 50,
+  "exhausted": false,
+  "limit": 50
+ },
+ "khp|Kids Help Phone": {
+  "pages": 1,
+  "raw": 50,
+  "exhausted": false,
+  "limit": 50
+ },
+ "khp|Jeunesse, J'écoute": {
+  "pages": 1,
+  "raw": 50,
+  "exhausted": false,
+  "limit": 50
+ },
+ "cmn|Children's Miracle Network Canada": {
+  "pages": 1,
+  "raw": 50,
+  "exhausted": false,
+  "limit": 50
+ },
+ "cmn|Miracle Treat Day": {
+  "pages": 1,
+  "raw": 50,
+  "exhausted": false,
+  "limit": 50
+ }
+}

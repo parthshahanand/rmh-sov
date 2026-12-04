@@ -1,0 +1,194 @@
+{
+ "rmhc|Ronald McDonald House|2026-Q3": {
+  "pages": 3,
+  "exhausted": true,
+  "stop": "reached start",
+  "raw": 41
+ },
+ "rmhc|Ronald McDonald House|2026-Q4": {
+  "pages": 4,
+  "exhausted": true,
+  "stop": "reached start",
+  "raw": 62
+ },
+ "rmhc|Manoir Ronald McDonald|2026-Q3": {
+  "pages": 1,
+  "exhausted": true,
+  "stop": "empty",
+  "raw": 0
+ },
+ "rmhc|Manoir Ronald McDonald|2026-Q4": {
+  "pages": 1,
+  "exhausted": true,
+  "stop": "empty",
+  "raw": 0
+ },
+ "sickkids|SickKids|2026-Q3": {
+  "pages": 4,
+  "exhausted": true,
+  "stop": "reached start",
+  "raw": 51
+ },
+ "sickkids|SickKids|2026-Q4": {
+  "pages": 3,
+  "exhausted": true,
+  "stop": "reached start",
+  "raw": 34
+ },
+ "sickkids|Fondation SickKids|2026-Q3": {
+  "pages": 1,
+  "exhausted": true,
+  "stop": "empty",
+  "raw": 0
+ },
+ "sickkids|Fondation SickKids|2026-Q4": {
+  "pages": 1,
+  "exhausted": true,
+  "stop": "empty",
+  "raw": 0
+ },
+ "makeawish|Make-A-Wish|2026-Q3": {
+  "pages": 5,
+  "exhausted": true,
+  "stop": "reached start",
+  "raw": 79
+ },
+ "makeawish|Make-A-Wish|2026-Q4": {
+  "pages": 5,
+  "exhausted": true,
+  "stop": "reached start",
+  "raw": 88
+ },
+ "makeawish|Fais-un-Vœu|2026-Q3": {
+  "pages": 1,
+  "exhausted": true,
+  "stop": "empty",
+  "raw": 0
+ },
+ "makeawish|Fais-un-Vœu|2026-Q4": {
+  "pages": 1,
+  "exhausted": true,
+  "stop": "empty",
+  "raw": 0
+ },
+ "unicef|UNICEF Canada|2026-Q3": {
+  "pages": 1,
+  "exhausted": true,
+  "stop": "empty",
+  "raw": 0
+ },
+ "unicef|UNICEF Canada|2026-Q4": {
+  "pages": 1,
+  "exhausted": true,
+  "stop": "empty",
+  "raw": 0
+ },
+ "timscamps|Tims Camps|2026-Q3": {
+  "pages": 1,
+  "exhausted": true,
+  "stop": "empty",
+  "raw": 0
+ },
+ "timscamps|Tims Camps|2026-Q4": {
+  "pages": 1,
+  "exhausted": true,
+  "stop": "empty",
+  "raw": 0
+ },
+ "timscamps|Tim Hortons Foundation Camps|2026-Q3": {
+  "pages": 1,
+  "exhausted": true,
+  "stop": "empty",
+  "raw": 0
+ },
+ "timscamps|Tim Hortons Foundation Camps|2026-Q4": {
+  "pages": 1,
+  "exhausted": true,
+  "stop": "empty",
+  "raw": 0
+ },
+ "khp|Kids Help Phone|2026-Q3": {
+  "pages": 3,
+  "exhausted": true,
+  "stop": "reached start",
+  "raw": 42
+ },
+ "khp|Kids Help Phone|2026-Q4": {
+  "pages": 4,
+  "exhausted": true,
+  "stop": "reached start",
+  "raw": 55
+ },
+ "khp|Jeunesse, J'écoute|2026-Q3": {
+  "pages": 1,
+  "exhausted": true,
+  "stop": "empty",
+  "raw": 0
+ },
+ "khp|Jeunesse, J'écoute|2026-Q4": {
+  "pages": 1,
+  "exhausted": true,
+  "stop": "empty",
+  "raw": 0
+ },
+ "cmn|Children's Miracle Network|2026-Q3": {
+  "pages": 1,
+  "exhausted": true,
+  "stop": "empty",
+  "raw": 0
+ },
+ "cmn|Children's Miracle Network|2026-Q4": {
+  "pages": 1,
+  "exhausted": true,
+  "stop": "empty",
+  "raw": 0
+ },
+ "cmn|Miracle Treat Day|2026-Q3": {
+  "pages": 1,
+  "exhausted": true,
+  "stop": "empty",
+  "raw": 0
+ },
+ "cmn|Miracle Treat Day|2026-Q4": {
+  "pages": 1,
+  "exhausted": true,
+  "stop": "empty",
+  "raw": 0
+ },
+ "makeawish|Rêves d'enfants|2026-Q3": {
+  "pages": 1,
+  "exhausted": true,
+  "stop": "empty",
+  "raw": 0
+ },
+ "makeawish|Rêves d'enfants|2026-Q4": {
+  "pages": 1,
+  "exhausted": true,
+  "stop": "empty",
+  "raw": 0
+ },
+ "timscamps|Camps Tim|2026-Q3": {
+  "pages": 1,
+  "exhausted": true,
+  "stop": "empty",
+  "raw": 0
+ },
+ "timscamps|Camps Tim|2026-Q4": {
+  "pages": 1,
+  "exhausted": true,
+  "stop": "empty",
+  "raw": 0
+ },
+ "cmn|Réseau Miracle pour les Enfants|2026-Q3": {
+  "pages": 1,
+  "exhausted": true,
+  "stop": "empty",
+  "raw": 0
+ },
+ "cmn|Réseau Miracle pour les Enfants|2026-Q4": {
+  "pages": 1,
+  "exhausted": true,
+  "stop": "empty",
+  "raw": 0
+ }
+}

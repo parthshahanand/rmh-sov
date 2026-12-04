@@ -1,0 +1,552 @@
+{
+ "2025-Q4": {
+  "months": [
+   "October",
+   "November",
+   "December"
+  ],
+  "rows": [
+   {
+    "id": "sickkids",
+    "name": "SickKids",
+    "tracked": true,
+    "quarter": 33056,
+    "months": {
+     "October": 11616,
+     "November": 10560,
+     "December": 10560
+    },
+    "sentiment": {
+     "pos": 65,
+     "neu": 30,
+     "neg": 5
+    }
+   },
+   {
+    "id": "foodbanks",
+    "name": "Food Banks Canada",
+    "tracked": false,
+    "quarter": 34755,
+    "months": {
+     "October": 11756,
+     "November": 8464,
+     "December": 14107
+    },
+    "sentiment": {
+     "pos": 70,
+     "neu": 25,
+     "neg": 5
+    }
+   },
+   {
+    "id": "rmhc",
+    "name": "RMHC",
+    "tracked": true,
+    "quarter": 23273,
+    "months": {
+     "October": 6266,
+     "November": 6963,
+     "December": 9748
+    },
+    "sentiment": {
+     "pos": 82,
+     "neu": 15,
+     "neg": 3
+    }
+   },
+   {
+    "id": "redcross",
+    "name": "Canadian Red Cross",
+    "tracked": false,
+    "quarter": 18612,
+    "months": {
+     "October": 5940,
+     "November": 5940,
+     "December": 6534
+    },
+    "sentiment": {
+     "pos": 55,
+     "neu": 35,
+     "neg": 10
+    }
+   },
+   {
+    "id": "makeawish",
+    "name": "Make-A-Wish",
+    "tracked": true,
+    "quarter": 12630,
+    "months": {
+     "October": 3366,
+     "November": 3960,
+     "December": 5148
+    },
+    "sentiment": {
+     "pos": 78,
+     "neu": 20,
+     "neg": 2
+    }
+   },
+   {
+    "id": "unicef",
+    "name": "UNICEF Canada",
+    "tracked": true,
+    "quarter": 11203,
+    "months": {
+     "October": 3465,
+     "November": 3811,
+     "December": 3811
+    },
+    "sentiment": {
+     "pos": 60,
+     "neu": 35,
+     "neg": 5
+    }
+   },
+   {
+    "id": "khp",
+    "name": "Kids Help Phone",
+    "tracked": true,
+    "quarter": 9342,
+    "months": {
+     "October": 2884,
+     "November": 3643,
+     "December": 2732
+    },
+    "sentiment": {
+     "pos": 72,
+     "neu": 25,
+     "neg": 3
+    }
+   },
+   {
+    "id": "cmn",
+    "name": "CMN",
+    "tracked": true,
+    "quarter": 6209,
+    "months": {
+     "October": 1811,
+     "November": 2013,
+     "December": 2314
+    },
+    "sentiment": {
+     "pos": 75,
+     "neu": 23,
+     "neg": 2
+    }
+   },
+   {
+    "id": "timscamps",
+    "name": "Tims Camps",
+    "tracked": true,
+    "quarter": 5105,
+    "months": {
+     "October": 1514,
+     "November": 1683,
+     "December": 1851
+    },
+    "sentiment": {
+     "pos": 68,
+     "neu": 28,
+     "neg": 4
+    }
+   }
+  ],
+  "totalChange": "Up 12% from Q3 2025",
+  "netSentiment": 82,
+  "sectorSentiment": 65,
+  "highlight": {
+   "title": "RMHC led in engagement",
+   "body": "RMHC had the most shares and comments per mention of all nine organizations."
+  },
+  "trend": {
+   "unit": "week",
+   "labels": [
+    "Oct W1",
+    "Oct W2",
+    "Oct W3",
+    "Oct W4",
+    "Nov W1",
+    "Nov W2",
+    "Nov W3",
+    "Nov W4",
+    "Dec W1",
+    "Dec W2",
+    "Dec W3",
+    "Dec W4"
+   ],
+   "series": [
+    {
+     "id": "sickkids",
+     "name": "SickKids",
+     "values": [
+      2200,
+      2300,
+      2100,
+      2400,
+      2500,
+      2600,
+      2800,
+      2900,
+      3000,
+      3100,
+      3200,
+      2900
+     ]
+    },
+    {
+     "id": "foodbanks",
+     "name": "Food Banks Canada",
+     "values": [
+      1500,
+      1600,
+      1800,
+      1500,
+      1600,
+      1900,
+      2200,
+      2800,
+      3500,
+      4200,
+      4500,
+      3100
+     ]
+    },
+    {
+     "id": "rmhc",
+     "name": "RMHC",
+     "values": [
+      1200,
+      1250,
+      1300,
+      1300,
+      1400,
+      1500,
+      1800,
+      2100,
+      2400,
+      2600,
+      2800,
+      2200
+     ]
+    },
+    {
+     "id": "redcross",
+     "name": "Canadian Red Cross",
+     "values": [
+      1400,
+      1350,
+      1400,
+      1500,
+      1450,
+      1500,
+      1550,
+      1600,
+      1700,
+      1650,
+      1700,
+      1600
+     ]
+    }
+   ]
+  },
+  "channels": {
+   "labels": [
+    "News",
+    "Social media",
+    "Blogs and forums",
+    "Video",
+    "Podcasts"
+   ],
+   "rmhc": [
+    25,
+    85,
+    35,
+    45,
+    20
+   ],
+   "avg": [
+    45,
+    60,
+    25,
+    30,
+    15
+   ]
+  },
+  "insights": {
+   "quarter": [
+    "RMHC ranked third in Q4 2025, behind Food Banks Canada and SickKids.",
+    "Holiday giving campaigns lifted RMHC in December, with mentions up 40% from November.",
+    "SickKids led in news volume. RMHC led in sentiment, at +82."
+   ],
+   "October": [
+    "October was a quieter month for RMHC, at a 12.9% share. Food Banks Canada's Thanksgiving drives and SickKids research news led the conversation.",
+    "The quieter weeks before the holidays give RMHC room to stand out with less competing news."
+   ],
+   "November": [
+    "RMHC mentions grew 11% from October, to a 14.8% share, as holiday campaigns started on social media.",
+    "Kids Help Phone rose during Bullying Awareness Week, to a 7.7% share."
+   ],
+   "December": [
+    "December was RMHC's strongest month, at a 17.2% share. Community fundraising and stories about families at home for the holidays drew the most engagement.",
+    "Food Banks Canada also peaked, at a 24.8% share, but RMHC kept the highest share of positive mentions."
+   ]
+  }
+ },
+ "2026-Q1": {
+  "months": [
+   "January",
+   "February",
+   "March"
+  ],
+  "rows": [
+   {
+    "id": "redcross",
+    "name": "Canadian Red Cross",
+    "tracked": false,
+    "quarter": 50347,
+    "months": {
+     "January": 15835,
+     "February": 19906,
+     "March": 14176
+    },
+    "sentiment": {
+     "pos": 55,
+     "neu": 35,
+     "neg": 10
+    }
+   },
+   {
+    "id": "foodbanks",
+    "name": "Food Banks Canada",
+    "tracked": false,
+    "quarter": 41487,
+    "months": {
+     "January": 15510,
+     "February": 11787,
+     "March": 13772
+    },
+    "sentiment": {
+     "pos": 30,
+     "neu": 35,
+     "neg": 35
+    }
+   },
+   {
+    "id": "sickkids",
+    "name": "SickKids",
+    "tracked": true,
+    "quarter": 35275,
+    "months": {
+     "January": 9263,
+     "February": 11369,
+     "March": 14211
+    },
+    "sentiment": {
+     "pos": 60,
+     "neu": 25,
+     "neg": 15
+    }
+   },
+   {
+    "id": "khp",
+    "name": "Kids Help Phone",
+    "tracked": true,
+    "quarter": 23909,
+    "months": {
+     "January": 10025,
+     "February": 6874,
+     "March": 6802
+    },
+    "sentiment": {
+     "pos": 45,
+     "neu": 50,
+     "neg": 5
+    }
+   },
+   {
+    "id": "makeawish",
+    "name": "Make-A-Wish",
+    "tracked": true,
+    "quarter": 16374,
+    "months": {
+     "January": 4590,
+     "February": 6349,
+     "March": 5274
+    },
+    "sentiment": {
+     "pos": 88,
+     "neu": 10,
+     "neg": 2
+    }
+   },
+   {
+    "id": "rmhc",
+    "name": "RMHC",
+    "tracked": true,
+    "quarter": 15723,
+    "months": {
+     "January": 4170,
+     "February": 5904,
+     "March": 5482
+    },
+    "sentiment": {
+     "pos": 85,
+     "neu": 13,
+     "neg": 2
+    }
+   },
+   {
+    "id": "unicef",
+    "name": "UNICEF Canada",
+    "tracked": true,
+    "quarter": 12180,
+    "months": {
+     "January": 4908,
+     "February": 4139,
+     "March": 3040
+    },
+    "sentiment": {
+     "pos": 40,
+     "neu": 45,
+     "neg": 15
+    }
+   },
+   {
+    "id": "cmn",
+    "name": "CMN",
+    "tracked": true,
+    "quarter": 9189,
+    "months": {
+     "January": 2848,
+     "February": 3067,
+     "March": 3177
+    },
+    "sentiment": {
+     "pos": 78,
+     "neu": 20,
+     "neg": 2
+    }
+   },
+   {
+    "id": "timscamps",
+    "name": "Tims Camps",
+    "tracked": true,
+    "quarter": 7434,
+    "months": {
+     "January": 1636,
+     "February": 1857,
+     "March": 3825
+    },
+    "sentiment": {
+     "pos": 72,
+     "neu": 25,
+     "neg": 3
+    }
+   }
+  ],
+  "totalChange": "Up 35% from Q4 2025",
+  "netSentiment": 83,
+  "sectorSentiment": 52,
+  "highlight": {
+   "title": "RMHC had the safest brand profile",
+   "body": "85% of RMHC mentions were positive and 2% were negative, the strongest mix of all nine organizations."
+  },
+  "trend": {
+   "unit": "month",
+   "labels": [
+    "January",
+    "February",
+    "March"
+   ],
+   "series": [
+    {
+     "id": "redcross",
+     "name": "Canadian Red Cross",
+     "values": [
+      14500,
+      17900,
+      13300
+     ]
+    },
+    {
+     "id": "foodbanks",
+     "name": "Food Banks Canada",
+     "values": [
+      14200,
+      10800,
+      12600
+     ]
+    },
+    {
+     "id": "sickkids",
+     "name": "SickKids",
+     "values": [
+      8500,
+      10400,
+      13000
+     ]
+    },
+    {
+     "id": "khp",
+     "name": "Kids Help Phone",
+     "values": [
+      9200,
+      6300,
+      6200
+     ]
+    },
+    {
+     "id": "rmhc",
+     "name": "RMHC",
+     "values": [
+      3800,
+      5400,
+      5000
+     ]
+    }
+   ]
+  },
+  "channels": {
+   "labels": [
+    "News",
+    "Social media",
+    "Blogs and forums",
+    "Video",
+    "Podcasts"
+   ],
+   "rmhc": [
+    15,
+    85,
+    30,
+    25,
+    10
+   ],
+   "avg": [
+    50,
+    55,
+    20,
+    20,
+    10
+   ]
+  },
+  "insights": {
+   "quarter": [
+    "RMHC ranked sixth of nine in Q1 2026, behind Canadian Red Cross, Food Banks Canada, SickKids, Kids Help Phone, and Make-A-Wish.",
+    "The \"Canada's Most Essential House\" campaign led RMHC's coverage. An open house for media and creators in Toronto and Montreal ran in Strategy, LBBOnline, and other advertising trade press.",
+    "Canadian Red Cross and Food Banks Canada led in volume because of crises and the cost of living."
+   ],
+   "January": [
+    "January was RMHC's quietest month, at a 6.1% share and seventh of nine. StrategyCorp published a long piece on RMHC Canada's 30 years. Bell Let's Talk Day on 22 January lifted Kids Help Phone.",
+    "Food Banks Canada led after Prime Minister Carney cited its data when he announced the Canada Groceries and Essentials Benefit on 26 January."
+   ],
+   "February": [
+    "February was RMHC's strongest month, at an 8.3% share. The \"Canada's Most Essential House\" open house in Toronto and Montreal drew the quarter's most RMHC mentions.",
+    "Canadian Red Cross rose sharply with the Tumbler Ridge tragedy in BC and the Fraser Valley floods. Architecture press covered the expanded Ronald McDonald House Atlantic in Halifax."
+   ],
+   "March": [
+    "March was steady for RMHC, at a 7.9% share. The Maritimes house earned Zero Carbon Building certification, which drew green building press.",
+    "Tim Hortons and Ryan Reynolds released a donut and T-shirts that raised money for SickKids Foundation and Tims Camps. RMHC wasn't part of it, and it lifted SickKids to third for the quarter."
+   ]
+  }
+ }
+}

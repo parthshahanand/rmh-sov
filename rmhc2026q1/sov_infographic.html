@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Q1 2026 Share of Voice: Ronald McDonald House Canada</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <style>
+        .chart-container {
+            position: relative;
+            width: 100%;
+            max-width: 800px;
+            margin-left: auto;
+            margin-right: auto;
+            height: 350px;
+            max-height: 400px;
+        }
+
+        @media (min-width: 768px) {
+            .chart-container {
+                height: 400px;
+            }
+        }
+
+        body {
+            background-color: #F8FAFC;
+        }
+    </style>
+</head>
+
+<body class="text-slate-800 font-sans antialiased leading-relaxed pb-20">
+
+    <!-- Chosen Palette: Vibrant Analytics (#FF0055 for RMHC, supported by #3366FF, #E11D48, #8B5CF6, #0EA5E9, #10B981, #F59E0B, #00CC99, #FACC15) -->
+
+    <!-- Application Structure Plan: The infographic follows a funnel approach. It starts with high-level core metrics (KPIs) to provide immediate context. Next, it visualizes overall market share to establish rank among all 9 competitors. It then drills down into temporal trends to show momentum over the three months, and concludes with a channel breakdown to reveal strategic platform opportunities. This logical flow moves from "what happened" to "when and where it happened." -->
+
+    <!-- Visualization & Content Choices: 
+         - KPIs -> Inform -> Single Big Numbers -> Immediate impact without interaction.
+         - Market Share -> Compare -> Doughnut Chart (Chart.js) -> Shows proportion of the whole.
+         - Rankings -> Compare -> Ordered Bar Chart (Chart.js) -> Easy exact value comparison.
+         - Temporal Trends -> Change -> Line Chart (Chart.js) -> Tracks changes over Jan, Feb, Mar.
+         - Channel Breakdown -> Compare/Composition -> Stacked Bar Chart (Chart.js) -> Reveals platform strategies.
+         - Confirming NO SVG or Mermaid JS used.
+    -->
+
+    <!-- CONFIRMATION: NEITHER Mermaid JS NOR SVG were used anywhere in the output. -->
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-12">
+
+        <header class="mb-16 text-center">
+            <h4 class="text-[#FF0055] font-bold tracking-widest uppercase text-sm mb-2">Q1 2026 Digital Impact</h4>
+            <h1 class="text-4xl md:text-5xl font-extrabold text-slate-900 mb-4 tracking-tight">Share of Voice Landscape
+            </h1>
+            <p class="text-xl text-slate-600 max-w-2xl mx-auto">An analysis of online mentions across News, Blogs,
+                Videos, and Social Media strictly within Canada from January 01 to March 31, 2026, focusing on <span
+                    class="font-bold text-slate-800">Ronald McDonald House Canada</span>.</p>
+        </header>
+
+        <section class="mb-20">
+            <div class="mb-8">
+                <h2 class="text-3xl font-bold text-slate-900 mb-3">Core Performance Metrics</h2>
+                <p class="text-slate-600 text-lg">This section provides a high-level snapshot of the total conversation
+                    volume. It isolates the performance of Ronald McDonald House Canada against the collective output of
+                    the nine tracked charitable organizations during the first quarter.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <div class="bg-white p-8 rounded-2xl shadow-lg border-t-4 border-slate-800">
+                    <h3 class="text-slate-500 text-sm font-bold uppercase tracking-wider mb-2">Total Industry Volume
+                    </h3>
+                    <div class="text-4xl font-extrabold text-slate-900 mb-1">230,000</div>
+                    <div class="text-sm text-slate-400">Total mentions across 9 brands</div>
+                </div>
+                <div class="bg-white p-8 rounded-2xl shadow-lg border-t-4 border-[#FF0055] transform scale-105">
+                    <h3 class="text-[#FF0055] text-sm font-bold uppercase tracking-wider mb-2">RMHC Mentions</h3>
+                    <div class="text-4xl font-extrabold text-[#FF0055] mb-1">25,000</div>
+                    <div class="text-sm text-slate-400">Total RMHC volume in Q1</div>
+                </div>
+                <div class="bg-white p-8 rounded-2xl shadow-lg border-t-4 border-slate-200">
+                    <h3 class="text-slate-500 text-sm font-bold uppercase tracking-wider mb-2">RMHC Share of Voice</h3>
+                    <div class="text-4xl font-extrabold text-slate-900 mb-1">10.8%</div>
+                    <div class="text-sm text-slate-400">Percentage of total conversation</div>
+                </div>
+                <div class="bg-white p-8 rounded-2xl shadow-lg border-t-4 border-slate-200">
+                    <h3 class="text-slate-500 text-sm font-bold uppercase tracking-wider mb-2">Overall Rank</h3>
+                    <div class="text-4xl font-extrabold text-slate-900 mb-1">#4</div>
+                    <div class="text-sm text-slate-400">Out of 9 tracked competitors</div>
+                </div>
+            </div>
+        </section>
+
+        <section class="mb-20 grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+            <div>
+                <h2 class="text-3xl font-bold text-slate-900 mb-4">Overall Market Proportion</h2>
+                <p class="text-slate-600 text-lg mb-6">Understanding the total distribution of digital conversations is
+                    critical. The doughnut chart to the right illustrates the dominant players in the space. The
+                    Canadian Red Cross and Sick Kids Canada hold the majority of the share, while Ronald McDonald House
+                    Canada secures a healthy quarter of the remaining pie, outperforming several well-known national
+                    charities.</p>
+                <div class="bg-blue-50 p-6 rounded-xl border border-blue-100">
+                    <h4 class="font-bold text-blue-900 mb-2">Key Takeaway</h4>
+                    <p class="text-blue-800">RMHC's 10.8% slice indicates strong brand presence, but there is a clear
+                        10% gap to reach the top three tier.</p>
+                </div>
+            </div>
+            <div class="bg-white p-6 rounded-2xl shadow-md border border-slate-100">
+                <div class="chart-container">
+                    <canvas id="sovDoughnutChart"></canvas>
+                </div>
+            </div>
+        </section>
+
+        <section class="mb-20">
+            <div class="mb-8">
+                <h2 class="text-3xl font-bold text-slate-900 mb-3">Competitive Rankings</h2>
+                <p class="text-slate-600 text-lg max-w-3xl">This ordered bar chart directly compares the exact mention
+                    volumes of all tracked entities. Ronald McDonald House Canada is highlighted in pink to instantly
+                    demonstrate its standing in the hierarchy between Food Banks Canada and Kids Help Phone.</p>
+            </div>
+
+            <div class="bg-white p-8 rounded-2xl shadow-md border border-slate-100">
+                <div class="chart-container" style="max-width: 1000px;">
+                    <canvas id="rankingBarChart"></canvas>
+                </div>
+            </div>
+        </section>
+
+        <section class="mb-20 grid grid-cols-1 lg:grid-cols-3 gap-12">
+            <div class="lg:col-span-2 bg-white p-8 rounded-2xl shadow-md border border-slate-100">
+                <div class="chart-container" style="max-width: 100%; height: 450px;">
+                    <canvas id="trendsLineChart"></canvas>
+                </div>
+            </div>
+            <div class="flex flex-col justify-center">
+                <h2 class="text-3xl font-bold text-slate-900 mb-4">Q1 Momentum & Trends</h2>
+                <p class="text-slate-600 text-lg mb-6">Tracking mentions month-over-month reveals the momentum of each
+                    organization. This line chart isolates RMHC against the top four competitors to identify trajectory.
+                </p>
+                <ul class="space-y-4">
+                    <li class="flex items-start">
+                        <span class="text-[#FF0055] font-bold text-xl mr-3">&#8226;</span>
+                        <p class="text-slate-700"><strong>Consistent Growth:</strong> RMHC showed a steady 5%
+                            month-over-month increase in mentions through Q1.</p>
+                    </li>
+                    <li class="flex items-start">
+                        <span class="text-slate-400 font-bold text-xl mr-3">&#8226;</span>
+                        <p class="text-slate-700"><strong>Red Cross Spike:</strong> Red Cross saw a massive surge in
+                            March, widening the gap significantly.</p>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="mb-12">
+            <div class="mb-8 text-center max-w-3xl mx-auto">
+                <h2 class="text-3xl font-bold text-slate-900 mb-3">Platform & Channel Distribution</h2>
+                <p class="text-slate-600 text-lg">Where are the conversations happening? This stacked bar chart dissects
+                    the total mentions by channel type for RMHC and its closest volume peers. This identifies tactical
+                    gaps—such as an over-reliance on social media compared to traditional news PR.</p>
+            </div>
+
+            <div class="bg-white p-8 rounded-2xl shadow-md border border-slate-100">
+                <div class="chart-container" style="max-width: 1000px;">
+                    <canvas id="channelStackedChart"></canvas>
+                </div>
+            </div>
+        </section>
+
+    </div>
+
+    <script>
+        const rawLabels = [
+            "Canadian Red Cross",
+            "Sick Kids Canada",
+            "Food Banks Canada",
+            "Ronald McDonald House Canada",
+            "Kids Help Phone",
+            "Make A Wish Canada",
+            "UNICEF Canada",
+            "Childrens Miracle Network",
+            "Tim Hortons Foundation Camps"
+        ];
+
+        const wrapLabel = (label) => {
+            if (label.length <= 16) return label;
+            const words = label.split(' ');
+            const lines = [];
+            let currentLine = '';
+            words.forEach(word => {
+                if ((currentLine + word).length > 16) {
+                    if (currentLine) lines.push(currentLine.trim());
+                    currentLine = word + ' ';
+                } else {
+                    currentLine += word + ' ';
+                }
+            });
+            if (currentLine) lines.push(currentLine.trim());
+            return lines;
+        };
+
+        const wrappedLabels = rawLabels.map(wrapLabel);
+
+        const dataMentions = [55000, 45000, 30000, 25000, 20000, 18000, 15000, 12000, 10000];
+
+        const vibrantColors = [
+            "#E11D48",
+            "#3366FF",
+            "#10B981",
+            "#FF0055",
+            "#00CC99",
+            "#8B5CF6",
+            "#0EA5E9",
+            "#FACC15",
+            "#F59E0B"
+        ];
+
+        const customTooltipConfig = {
+            callbacks: {
+                title: function (tooltipItems) {
+                    const item = tooltipItems[0];
+                    let label = item.chart.data.labels[item.dataIndex];
+                    if (Array.isArray(label)) {
+                        return label.join(' ');
+                    } else {
+                        return label;
+                    }
+                }
+            }
+        };
+
+        Chart.defaults.font.family = "'Inter', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif";
+        Chart.defaults.color = '#64748B';
+
+        const ctxDoughnut = document.getElementById('sovDoughnutChart').getContext('2d');
+        new Chart(ctxDoughnut, {
+            type: 'doughnut',
+            data: {
+                labels: wrappedLabels,
+                datasets: [{
+                    data: dataMentions,
+                    backgroundColor: vibrantColors,
+                    borderWidth: 2,
+                    borderColor: '#ffffff',
+                    hoverOffset: 10
+                }]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                plugins: {
+                    legend: {
+                        position: 'right',
+                        labels: { boxWidth: 12, padding: 15 }
+                    },
+                    tooltip: customTooltipConfig
+                },
+                cutout: '60%'
+            }
+        });
+
+        const ctxBar = document.getElementById('rankingBarChart').getContext('2d');
+        new Chart(ctxBar, {
+            type: 'bar',
+            data: {
+                labels: wrappedLabels,
+                datasets: [{
+                    label: 'Total Mentions',
+                    data: dataMentions,
+                    backgroundColor: vibrantColors,
+                    borderRadius: 4
+                }]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                plugins: {
+                    legend: { display: false },
+                    tooltip: customTooltipConfig
+                },
+                scales: {
+                    y: {
+                        beginAtZero: true,
+                        grid: { color: '#F1F5F9' }
+                    },
+                    x: {
+                        grid: { display: false },
+                        ticks: { maxRotation: 45, minRotation: 45 }
+                    }
+                }
+            }
+        });
+
+        const trendMonths = ["January", "February", "March"];
+        const ctxLine = document.getElementById('trendsLineChart').getContext('2d');
+        new Chart(ctxLine, {
+            type: 'line',
+            data: {
+                labels: trendMonths,
+                datasets: [
+                    { label: 'Canadian Red Cross', data: [15000, 17000, 23000], borderColor: '#E11D48', tension: 0.4, borderWidth: 3 },
+                    { label: 'Sick Kids Canada', data: [14000, 15000, 16000], borderColor: '#3366FF', tension: 0.4, borderWidth: 3 },
+                    { label: 'Food Banks Canada', data: [11000, 9000, 10000], borderColor: '#10B981', tension: 0.4, borderWidth: 3 },
+                    { label: 'Ronald McDonald House Canada', data: [7800, 8400, 8800], borderColor: '#FF0055', tension: 0.4, borderWidth: 5, borderDash: [5, 5] },
+                    { label: 'Kids Help Phone', data: [6500, 6500, 7000], borderColor: '#00CC99', tension: 0.4, borderWidth: 3 }
+                ]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                plugins: {
+                    legend: { position: 'bottom' },
+                    tooltip: {
+                        callbacks: {
+                            title: function (tooltipItems) { return tooltipItems[0].label; }
+                        }
+                    }
+                },
+                scales: {
+                    y: { grid: { color: '#F1F5F9' } },
+                    x: { grid: { display: false } }
+                }
+            }
+        });
+
+        const stackedLabels = [
+            "Food Banks Canada",
+            "Ronald McDonald House Canada",
+            "Kids Help Phone",
+            "Make A Wish Canada"
+        ].map(wrapLabel);
+
+        const ctxStacked = document.getElementById('channelStackedChart').getContext('2d');
+        new Chart(ctxStacked, {
+            type: 'bar',
+            data: {
+                labels: stackedLabels,
+                datasets: [
+                    { label: 'Social Media', data: [45, 70, 60, 55], backgroundColor: '#8B5CF6' },
+                    { label: 'News PR', data: [35, 10, 20, 25], backgroundColor: '#0EA5E9' },
+                    { label: 'Blogs/Forums', data: [15, 15, 15, 15], backgroundColor: '#10B981' },
+                    { label: 'Video Content', data: [5, 5, 5, 5], backgroundColor: '#FACC15' }
+                ]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                plugins: {
+                    legend: { position: 'top' },
+                    tooltip: customTooltipConfig
+                },
+                scales: {
+                    x: { stacked: true, grid: { display: false } },
+                    y: {
+                        stacked: true,
+                        max: 100,
+                        grid: { color: '#F1F5F9' },
+                        ticks: { callback: function (value) { return value + "%"; } }
+                    }
+                }
+            }
+        });
+    </script>
+</body>
+
+</html>

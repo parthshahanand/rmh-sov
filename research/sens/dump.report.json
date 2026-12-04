@@ -1,0 +1,141 @@
+{
+ "2026-Q3": {
+  "totals": {
+   "sickkids": 1452,
+   "rmhc": 96,
+   "makeawish": 109,
+   "timscamps": 243,
+   "khp": 374,
+   "cmn": 67,
+   "unicef": 78
+  },
+  "by_channel": {
+   "news": {
+    "sickkids": 196,
+    "rmhc": 47,
+    "makeawish": 64,
+    "timscamps": 69,
+    "khp": 85,
+    "cmn": 40,
+    "unicef": 15
+   },
+   "x": {
+    "sickkids": 1080,
+    "rmhc": 27,
+    "makeawish": 32,
+    "timscamps": 165,
+    "khp": 204,
+    "cmn": 11,
+    "unicef": 48
+   },
+   "reddit": {
+    "sickkids": 2,
+    "rmhc": 2,
+    "makeawish": 8,
+    "timscamps": 0,
+    "khp": 37,
+    "cmn": 1,
+    "unicef": 8
+   },
+   "bluesky": {
+    "sickkids": 174,
+    "rmhc": 20,
+    "makeawish": 5,
+    "timscamps": 9,
+    "khp": 48,
+    "cmn": 15,
+    "unicef": 7
+   }
+  },
+  "owned": {
+   "unicef": 3,
+   "makeawish": 13,
+   "rmhc": 8,
+   "khp": 5,
+   "sickkids": 42
+  }
+ },
+ "2026-Q4": {
+  "totals": {
+   "sickkids": 896,
+   "rmhc": 112,
+   "makeawish": 94,
+   "timscamps": 94,
+   "khp": 205,
+   "cmn": 33,
+   "unicef": 105
+  },
+  "by_channel": {
+   "news": {
+    "sickkids": 159,
+    "rmhc": 75,
+    "makeawish": 65,
+    "timscamps": 75,
+    "khp": 49,
+    "cmn": 23,
+    "unicef": 37
+   },
+   "x": {
+    "sickkids": 602,
+    "rmhc": 23,
+    "makeawish": 22,
+    "timscamps": 17,
+    "khp": 92,
+    "cmn": 3,
+    "unicef": 60
+   },
+   "reddit": {
+    "sickkids": 32,
+    "rmhc": 1,
+    "makeawish": 4,
+    "timscamps": 0,
+    "khp": 30,
+    "cmn": 5,
+    "unicef": 0
+   },
+   "bluesky": {
+    "sickkids": 103,
+    "rmhc": 13,
+    "makeawish": 3,
+    "timscamps": 2,
+    "khp": 34,
+    "cmn": 2,
+    "unicef": 8
+   }
+  },
+  "owned": {
+   "makeawish": 7,
+   "unicef": 15,
+   "rmhc": 9,
+   "khp": 4,
+   "sickkids": 28
+  }
+ },
+ "social_drops": {
+  "author_cap|khp|2026-Q3": 160,
+  "author_cap|khp|2026-Q4": 187,
+  "author_cap|makeawish|2026-Q3": 6,
+  "author_cap|sickkids|2026-Q3": 154,
+  "author_cap|sickkids|2026-Q4": 102,
+  "author_cap|unicef|2026-Q3": 4,
+  "author_cap|unicef|2026-Q4": 2,
+  "review|cmn|2026-Q3": 16,
+  "review|cmn|2026-Q4": 8,
+  "review|makeawish|2026-Q3": 57,
+  "review|makeawish|2026-Q4": 40,
+  "review|rmhc|2026-Q3": 2,
+  "review|rmhc|2026-Q4": 7,
+  "review|sickkids|2026-Q3": 97,
+  "review|sickkids|2026-Q4": 116,
+  "tag_only|khp|2026-Q3": 6,
+  "tag_only|khp|2026-Q4": 2,
+  "tag_only|makeawish|2026-Q3": 1,
+  "tag_only|sickkids|2026-Q3": 73,
+  "tag_only|sickkids|2026-Q4": 64,
+  "tag_only|timscamps|2026-Q3": 11,
+  "tag_only|unicef|2026-Q3": 5,
+  "tag_only|unicef|2026-Q4": 143,
+  "tims_exact_name|timscamps|2026-Q3": 56,
+  "tims_exact_name|timscamps|2026-Q4": 3
+ }
+}

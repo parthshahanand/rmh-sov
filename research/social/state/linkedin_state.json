@@ -1,0 +1,37 @@
+{
+ "rmhc|Ronald McDonald House Canada": {
+  "pages": 2,
+  "raw": 20,
+  "exhausted": false
+ },
+ "sickkids|SickKids": {
+  "pages": 2,
+  "raw": 19,
+  "exhausted": false
+ },
+ "makeawish|Make-A-Wish Canada": {
+  "pages": 2,
+  "raw": 19,
+  "exhausted": false
+ },
+ "unicef|UNICEF Canada": {
+  "pages": 2,
+  "raw": 19,
+  "exhausted": false
+ },
+ "timscamps|Tims Camps": {
+  "pages": 2,
+  "raw": 19,
+  "exhausted": false
+ },
+ "khp|Kids Help Phone": {
+  "pages": 2,
+  "raw": 19,
+  "exhausted": false
+ },
+ "cmn|Children's Miracle Network Canada": {
+  "pages": 2,
+  "raw": 19,
+  "exhausted": false
+ }
+}

@@ -1,0 +1,7 @@
+rmhc|q {'pages': 11, 'exhausted': True, 'stop': 'reached before 2026-07-01', 'raw': 266, 'earliest_utc': '2026-06-23T02:34:31+00:00'}
+sickkids|q {'pages': 20, 'exhausted': False, 'stop': 'page cap', 'raw': 489, 'earliest_utc': '2026-09-29T20:18:51+00:00'}
+makeawish|q {'pages': 20, 'exhausted': False, 'stop': 'page cap', 'raw': 489, 'earliest_utc': '2026-11-14T21:59:48+00:00'}
+unicef|q {'pages': 2, 'exhausted': True, 'stop': 'empty page', 'raw': 12, 'earliest_utc': '2026-08-06T14:49:47+00:00'}
+timscamps|q {'pages': 1, 'exhausted': True, 'stop': 'reached before 2026-07-01', 'raw': 20, 'earliest_utc': '2025-12-10T12:42:43+00:00'}
+khp|q {'pages': 4, 'exhausted': True, 'stop': 'reached before 2026-07-01', 'raw': 100, 'earliest_utc': '2026-05-05T12:00:42+00:00'}
+cmn|q {'pages': 7, 'exhausted': True, 'stop': 'reached before 2026-07-01', 'raw': 175, 'earliest_utc': '2026-06-23T10:22:32+00:00'}

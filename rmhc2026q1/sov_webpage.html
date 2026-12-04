@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Q1 2026 Share of Voice: Ronald McDonald House Canada</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <style>
+        /* Embedded CSS specifically for strict Chart Container constraints as requested */
+        .chart-container {
+            position: relative;
+            width: 100%;
+            max-width: 900px;
+            /* Prevents extreme width on ultrawides */
+            margin-left: auto;
+            margin-right: auto;
+            height: 300px;
+            /* Base height for mobile/small screens */
+            max-height: 450px;
+        }
+
+        @media (min-width: 768px) {
+            .chart-container {
+                height: 400px;
+                /* Taller height for desktop */
+            }
+        }
+
+        /* Custom scrollbar for tables */
+        .custom-scrollbar::-webkit-scrollbar {
+            height: 6px;
+            width: 6px;
+        }
+
+        .custom-scrollbar::-webkit-scrollbar-track {
+            background: #f5f5f4;
+        }
+
+        .custom-scrollbar::-webkit-scrollbar-thumb {
+            background: #d6d3d1;
+            border-radius: 4px;
+        }
+
+        .custom-scrollbar::-webkit-scrollbar-thumb:hover {
+            background: #a8a29e;
+        }
+    </style>
+</head>
+
+<body class="bg-stone-50 text-stone-800 font-sans antialiased leading-relaxed">
+
+    <!-- Chosen Palette: Warm Stone & Signature Red (Background: stone-50, Text: stone-800, Accent/RMHC: red-600 #dc2626, Competitors: varying shades of stone/gray to ensure RMHC stands out) -->
+
+    <!-- Application Structure Plan: 
+         - Header: Context setting (Date, Region, Brand).
+         - Section 1 (Executive Summary): KPI cards for instant high-level understanding of RMHC's position without scrolling.
+         - Section 2 (Overall Market Share): A side-by-side view of a Doughnut chart and a detailed data table. Allows for visual comparison and exact figure lookup.
+         - Section 3 (Temporal Trends): A line chart showing movement over the 3 months, highlighting if RMHC is gaining or losing momentum vs top competitors.
+         - Section 4 (Channel Breakdown): A stacked bar chart focusing on where the conversations are happening, revealing strategic opportunities.
+         Rationale: This structure moves the user from a high-level summary down into specific actionable details (when and where), which is the most logical flow for a marketing/PR analysis report.
+    -->
+
+    <!-- Visualization & Content Choices: 
+         - Goal: Inform (Summary) -> Cards with bold numbers. Quickest time-to-insight.
+         - Goal: Compare (Overall SOV) -> Doughnut Chart (Chart.js Canvas) + Data Table. Doughnut shows proportional dominance well; table allows precise rank viewing. Interaction: Table rows can be hovered to focus.
+         - Goal: Change (Trends) -> Line Chart (Chart.js Canvas). Best for showing timeline (Jan-Mar 2026).
+         - Goal: Relationships (Channels) -> Stacked Bar Chart (Chart.js Canvas). Shows composition of mentions per brand to identify channel gaps.
+         - NO SVG/Mermaid used. Layout powered strictly by Tailwind flex/grid.
+    -->
+
+    <!-- CONFIRMATION: NO SVG graphics used. NO Mermaid JS used. -->
+
+    <div class="max-w-6xl mx-auto px-4 py-8 sm:px-6 lg:px-8">
+
+        <!-- Header -->
+        <header
+            class="mb-10 pb-6 border-b border-stone-200 flex flex-col md:flex-row justify-between items-start md:items-end gap-4">
+            <div>
+                <h4 class="text-red-600 font-semibold tracking-wider uppercase text-sm mb-1">Competitive Analysis</h4>
+                <h1 class="text-3xl md:text-4xl font-bold text-stone-900 mb-2">Share of Voice Report</h1>
+                <p class="text-stone-500 text-lg">Focus: <span class="font-semibold text-stone-800">Ronald McDonald
+                        House Canada</span></p>
+            </div>
+            <div class="bg-white px-4 py-3 rounded-lg shadow-sm border border-stone-100 text-sm">
+                <div class="flex justify-between gap-6 mb-1">
+                    <span class="text-stone-500">Period:</span>
+                    <span class="font-medium">Jan 01 - Mar 31, 2026</span>
+                </div>
+                <div class="flex justify-between gap-6 mb-1">
+                    <span class="text-stone-500">Region:</span>
+                    <span class="font-medium">Strictly Canadian</span>
+                </div>
+                <div class="flex justify-between gap-6">
+                    <span class="text-stone-500">Sources:</span>
+                    <span class="font-medium">News, Blogs, Social, Video</span>
+                </div>
+            </div>
+        </header>
+
+        <!-- Executive Summary Section -->
+        <section class="mb-12">
+            <h2 class="text-2xl font-bold text-stone-900 mb-4">Executive Summary</h2>
+            <p class="text-stone-600 mb-6 max-w-3xl">
+                This section provides a high-level overview of the digital landscape for Q1 2026. It highlights the
+                total volume of conversation across all tracked Canadian charities and specifically isolates Ronald
+                McDonald House Canada's standing, offering an immediate snapshot of market penetration and overall rank.
+            </p>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4">
+                <!-- KPI Card 1 -->
+                <div class="bg-white p-6 rounded-xl shadow-sm border border-stone-100">
+                    <h3 class="text-stone-500 text-sm font-medium mb-2">Total Industry Mentions</h3>
+                    <div class="text-3xl font-bold text-stone-800 mb-1" id="kpi-total">--</div>
+                    <div class="text-xs text-stone-400">Across all 9 tracked entities</div>
+                </div>
+                <!-- KPI Card 2 -->
+                <div class="bg-white p-6 rounded-xl shadow-sm border border-stone-100 border-t-4 border-t-red-600">
+                    <h3 class="text-stone-500 text-sm font-medium mb-2">RMHC Mentions</h3>
+                    <div class="text-3xl font-bold text-red-600 mb-1" id="kpi-rmhc">--</div>
+                    <div class="text-xs text-stone-400">Total volume in Q1 2026</div>
+                </div>
+                <!-- KPI Card 3 -->
+                <div class="bg-white p-6 rounded-xl shadow-sm border border-stone-100">
+                    <h3 class="text-stone-500 text-sm font-medium mb-2">RMHC Share of Voice</h3>
+                    <div class="text-3xl font-bold text-stone-800 mb-1" id="kpi-sov">--%</div>
+                    <div class="text-xs text-stone-400">Percentage of total conversation</div>
+                </div>
+                <!-- KPI Card 4 -->
+                <div class="bg-white p-6 rounded-xl shadow-sm border border-stone-100">
+                    <h3 class="text-stone-500 text-sm font-medium mb-2">RMHC Rank</h3>
+                    <div class="text-3xl font-bold text-stone-800 mb-1" id="kpi-rank">--</div>
+                    <div class="text-xs text-stone-400">Out of 9 tracked charities</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Overall Market Share Section -->
+        <section class="mb-16">
+            <h2 class="text-2xl font-bold text-stone-900 mb-4">Overall Market Share (Q1 2026)</h2>
+            <p class="text-stone-600 mb-6 max-w-4xl">
+                Explore the total distribution of online mentions. The doughnut chart provides a visual representation
+                of how the conversation is divided, while the adjacent table offers precise figures. Ronald McDonald
+                House Canada is highlighted in red to easily assess its size relative to dominant players like the
+                Canadian Red Cross and Sick Kids.
+            </p>
+
+            <div
+                class="grid grid-cols-1 lg:grid-cols-2 gap-8 items-center bg-white p-6 rounded-xl shadow-sm border border-stone-100">
+
+                <div class="w-full">
+                    <!-- CRITICAL: Chart Container styled per requirements -->
+                    <div class="chart-container">
+                        <canvas id="sovDoughnutChart"></canvas>
+                    </div>
+                </div>
+
+                <div class="w-full overflow-x-auto custom-scrollbar">
+                    <table class="w-full text-left border-collapse">
+                        <thead>
+                            <tr class="border-b-2 border-stone-200">
+                                <th class="py-3 px-4 text-sm font-semibold text-stone-600">Rank</th>
+                                <th class="py-3 px-4 text-sm font-semibold text-stone-600">Organization</th>
+                                <th class="py-3 px-4 text-sm font-semibold text-stone-600 text-right">Mentions</th>
+                                <th class="py-3 px-4 text-sm font-semibold text-stone-600 text-right">SOV %</th>
+                            </tr>
+                        </thead>
+                        <tbody id="dataTableBody" class="text-sm">
+                            <!-- Populated by JS -->
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <!-- Temporal Trends Section -->
+        <section class="mb-16">
+            <h2 class="text-2xl font-bold text-stone-900 mb-4">Mention Trends: January - March</h2>
+            <p class="text-stone-600 mb-6 max-w-4xl">
+                This timeline tracks the volume of mentions month-over-month. It visualizes the momentum of Ronald
+                McDonald House Canada against the top 4 competitors in the space. Use the legend above the chart to
+                toggle specific competitors on or off to isolate comparisons.
+            </p>
+
+            <div class="bg-white p-6 rounded-xl shadow-sm border border-stone-100">
+                <!-- CRITICAL: Chart Container styled per requirements -->
+                <div class="chart-container">
+                    <canvas id="trendLineChart"></canvas>
+                </div>
+            </div>
+        </section>
+
+        <!-- Channel Breakdown Section -->
+        <section class="mb-16">
+            <h2 class="text-2xl font-bold text-stone-900 mb-4">Channel Breakdown Analysis</h2>
+            <p class="text-stone-600 mb-6 max-w-4xl">
+                Understanding <em>where</em> the conversation happens is as crucial as knowing <em>how much</em>. This
+                chart breaks down the source of mentions (Social Media, News, Blogs, Videos) for RMHC and key
+                competitors. It helps identify if RMHC is over-reliant on one channel or missing opportunities in others
+                (e.g., video content) compared to peers.
+            </p>
+
+            <div class="bg-white p-6 rounded-xl shadow-sm border border-stone-100">
+                <!-- CRITICAL: Chart Container styled per requirements -->
+                <div class="chart-container">
+                    <canvas id="channelBarChart"></canvas>
+                </div>
+
+                <div class="mt-6 p-4 bg-stone-50 rounded-lg border border-stone-200">
+                    <h4 class="font-semibold text-stone-800 mb-2">Key Insight:</h4>
+                    <p class="text-stone-600 text-sm" id="dynamic-insight">
+                        <!-- Populated by JS based on mock data -->
+                        Analyzing channel data...
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <footer class="mt-12 pt-8 border-t border-stone-200 text-center text-stone-500 text-sm">
+            <p>Data simulated for Q1 2026 Share of Voice Report. Strictly Canadian digital sources.</p>
+        </footer>
+
+    </div>
+
+    <script>
+        // --- 1. Data Definitions (Mock data for Q1 2026) ---
+        const BRAND_NAME = "Ronald McDonald House Canada";
+        const BRAND_COLOR = "#dc2626"; // Tailwind red-600
+        const NEUTRAL_COLORS = [
+            '#475569', // slate-600
+            '#64748b', // slate-500
+            '#94a3b8', // slate-400
+            '#a8a29e', // stone-400
+            '#78716c', // stone-500
+            '#d6d3d1', // stone-300
+            '#cbd5e1', // slate-300
+            '#e2e8f0'  // slate-200
+        ];
+
+        // Raw mention data (Total Jan 1 - Mar 31)
+        const rawData = [
+            { name: "Canadian Red Cross", mentions: 61500 },
+            { name: "Sick Kids Canada", mentions: 49200 },
+            { name: "Food Banks Canada", mentions: 38100 },
+            { name: "Kids Help Phone", mentions: 31400 },
+            { name: BRAND_NAME, mentions: 26800 },
+            { name: "Make A Wish Canada", mentions: 19500 },
+            { name: "Childrens Miracle Network", mentions: 14200 },
+            { name: "Tim Hortons Foundation Camps", mentions: 12800 },
+            { name: "UNICEF Canada", mentions: 10500 }
+        ];
+
+        // Sort data descending
+        rawData.sort((a, b) => b.mentions - a.mentions);
+
+        // Calculate totals
+        const totalMentions = rawData.reduce((sum, item) => sum + item.mentions, 0);
+
+        // Prepare arrays for Chart.js
+        const labels = rawData.map(item => item.name);
+        const dataValues = rawData.map(item => item.mentions);
+
+        // Assign colors dynamically to ensure RMHC is red, others are grayscale/stone
+        let colorIndex = 0;
+        const backgroundColors = rawData.map(item => {
+            if (item.name === BRAND_NAME) return BRAND_COLOR;
+            const color = NEUTRAL_COLORS[colorIndex % NEUTRAL_COLORS.length];
+            colorIndex++;
+            return color;
+        });
+
+        // Temporal Trend Data (Jan, Feb, Mar)
+        const trendMonths = ["January", "February", "March"];
+        const trendData = {
+            "Canadian Red Cross": [18000, 21000, 22500],
+            "Sick Kids Canada": [15000, 16200, 18000],
+            "Food Banks Canada": [14000, 11500, 12600],
+            "Kids Help Phone": [10000, 10200, 11200],
+            [BRAND_NAME]: [8200, 8900, 9700] // Showing a positive growth trend
+        };
+
+        // Channel Breakdown Data (Percentages)
+        const channelData = {
+            brands: ["Canadian Red Cross", "Sick Kids Canada", BRAND_NAME, "Make A Wish Canada"],
+            social: [45, 60, 68, 75],
+            news: [40, 25, 15, 10],
+            blogs: [10, 10, 12, 10],
+            video: [5, 5, 5, 5]
+        };
+
+
+        // --- 2. Initialize Application State & UI Updates ---
+
+        // Populate KPIs
+        const rmhcData = rawData.find(item => item.name === BRAND_NAME);
+        const rmhcRank = rawData.findIndex(item => item.name === BRAND_NAME) + 1;
+        const rmhcSov = ((rmhcData.mentions / totalMentions) * 100).toFixed(1);
+
+        document.getElementById('kpi-total').textContent = totalMentions.toLocaleString();
+        document.getElementById('kpi-rmhc').textContent = rmhcData.mentions.toLocaleString();
+        document.getElementById('kpi-sov').textContent = rmhcSov + '%';
+        document.getElementById('kpi-rank').textContent = `#${rmhcRank}`;
+
+        // Populate Table
+        const tableBody = document.getElementById('dataTableBody');
+        rawData.forEach((item, index) => {
+            const sov = ((item.mentions / totalMentions) * 100).toFixed(1);
+            const isBrand = item.name === BRAND_NAME;
+
+            const tr = document.createElement('tr');
+            tr.className = `border-b border-stone-100 hover:bg-stone-50 transition-colors ${isBrand ? 'bg-red-50/30' : ''}`;
+
+            tr.innerHTML = `
+                <td class="py-3 px-4 ${isBrand ? 'font-bold text-red-600' : 'text-stone-500'}">${index + 1}</td>
+                <td class="py-3 px-4 ${isBrand ? 'font-bold text-red-600' : 'text-stone-800'}">${item.name}</td>
+                <td class="py-3 px-4 text-right font-medium">${item.mentions.toLocaleString()}</td>
+                <td class="py-3 px-4 text-right ${isBrand ? 'font-bold text-red-600' : 'text-stone-500'}">${sov}%</td>
+            `;
+            tableBody.appendChild(tr);
+        });
+
+        // Generate Insight
+        document.getElementById('dynamic-insight').innerHTML = `
+            While <strong>${BRAND_NAME}</strong> maintains a solid #${rmhcRank} position overall, the channel breakdown reveals a heavy reliance on Social Media (${channelData.social[2]}%). Compared to top leaders like the Canadian Red Cross, there is a notable gap in traditional News coverage (${channelData.news[2]}% vs ${channelData.news[0]}%). Increasing PR outreach to news outlets and blogs could be a strategic lever to capture broader share of voice in Q2.
+        `;
+
+        // --- 3. Chart.js Configurations ---
+
+        // Common Options
+        Chart.defaults.font.family = "'Inter', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif";
+        Chart.defaults.color = '#78716c';
+
+        // Doughnut Chart
+        const ctxDoughnut = document.getElementById('sovDoughnutChart').getContext('2d');
+        new Chart(ctxDoughnut, {
+            type: 'doughnut',
+            data: {
+                labels: labels,
+                datasets: [{
+                    data: dataValues,
+                    backgroundColor: backgroundColors,
+                    borderWidth: 2,
+                    borderColor: '#ffffff',
+                    hoverOffset: 4
+                }]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false, // CRITICAL: Allows CSS container to dictate height
+                plugins: {
+                    legend: {
+                        display: false // Hidden to let the table act as the legend
+                    },
+                    tooltip: {
+                        callbacks: {
+                            label: function (context) {
+                                let label = context.label || '';
+                                if (label) label += ': ';
+                                label += context.parsed.toLocaleString() + ' mentions';
+                                return label;
+                            }
+                        }
+                    }
+                },
+                cutout: '65%'
+            }
+        });
+
+        // Line Chart (Trends)
+        const trendDatasets = Object.keys(trendData).map((orgName, index) => {
+            const isBrand = orgName === BRAND_NAME;
+            return {
+                label: orgName,
+                data: trendData[orgName],
+                borderColor: isBrand ? BRAND_COLOR : NEUTRAL_COLORS[index],
+                backgroundColor: isBrand ? BRAND_COLOR : NEUTRAL_COLORS[index],
+                borderWidth: isBrand ? 3 : 2,
+                borderDash: isBrand ? [] : [5, 5], // Dashed lines for competitors to make RMHC pop
+                pointRadius: isBrand ? 5 : 3,
+                tension: 0.3
+            };
+        });
+
+        const ctxTrend = document.getElementById('trendLineChart').getContext('2d');
+        new Chart(ctxTrend, {
+            type: 'line',
+            data: {
+                labels: trendMonths,
+                datasets: trendDatasets
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false, // CRITICAL
+                interaction: {
+                    mode: 'index',
+                    intersect: false,
+                },
+                plugins: {
+                    legend: {
+                        position: 'top',
+                        labels: {
+                            usePointStyle: true,
+                            boxWidth: 8
+                        }
+                    },
+                    tooltip: {
+                        callbacks: {
+                            label: function (context) {
+                                return context.dataset.label + ': ' + context.parsed.y.toLocaleString();
+                            }
+                        }
+                    }
+                },
+                scales: {
+                    y: {
+                        beginAtZero: true,
+                        grid: { borderDash: [4, 4], color: '#f5f5f4' },
+                        ticks: {
+                            callback: function (value) {
+                                return value >= 1000 ? value / 1000 + 'k' : value;
+                            }
+                        }
+                    },
+                    x: {
+                        grid: { display: false }
+                    }
+                }
+            }
+        });
+
+        // Stacked Bar Chart (Channels)
+        const ctxChannel = document.getElementById('channelBarChart').getContext('2d');
+        new Chart(ctxChannel, {
+            type: 'bar',
+            data: {
+                labels: channelData.brands,
+                datasets: [
+                    { label: 'Social Media', data: channelData.social, backgroundColor: '#94a3b8' },
+                    { label: 'News', data: channelData.news, backgroundColor: '#64748b' },
+                    { label: 'Blogs', data: channelData.blogs, backgroundColor: '#475569' },
+                    { label: 'Video', data: channelData.video, backgroundColor: '#cbd5e1' }
+                ]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false, // CRITICAL
+                plugins: {
+                    legend: { position: 'bottom' },
+                    tooltip: {
+                        callbacks: {
+                            label: function (context) {
+                                return context.dataset.label + ': ' + context.parsed.y + '%';
+                            }
+                        }
+                    }
+                },
+                scales: {
+                    x: {
+                        stacked: true,
+                        grid: { display: false }
+                    },
+                    y: {
+                        stacked: true,
+                        max: 100,
+                        grid: { borderDash: [4, 4], color: '#f5f5f4' },
+                        ticks: {
+                            callback: function (value) { return value + '%'; }
+                        }
+                    }
+                }
+            }
+        });
+
+    </script>
+</body>
+
+</html>

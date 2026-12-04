@@ -1,0 +1,8 @@
+makeawish|Make-A-Wish Canada {'pages': 3, 'exhausted': True, 'stop': 'empty page', 'raw': 43, 'earliest_utc': '2026-07-27T19:47:41+00:00'}
+makeawish|Rêves d'enfants {'pages': 3, 'exhausted': True, 'stop': 'reached before 2026-07-01', 'raw': 75, 'earliest_utc': '2026-06-10T17:00:00+00:00'}
+timscamps|Tims Camps {'pages': 2, 'exhausted': True, 'stop': 'reached before 2026-07-01', 'raw': 29, 'earliest_utc': '2026-06-27T05:23:41+00:00'}
+timscamps|Tim Hortons Foundation Camps {'pages': 3, 'exhausted': True, 'stop': 'empty page', 'raw': 57, 'earliest_utc': '2026-07-06T21:22:18+00:00'}
+timscamps|Camps Tim {'pages': 2, 'exhausted': True, 'stop': 'reached before 2026-07-01', 'raw': 31, 'earliest_utc': '2026-06-12T20:31:52+00:00'}
+cmn|Children's Miracle Network Canada {'pages': 3, 'exhausted': True, 'stop': 'reached before 2026-07-01', 'raw': 71, 'earliest_utc': '2026-06-06T15:35:00+00:00'}
+cmn|Miracle Treat Day {'pages': 2, 'exhausted': True, 'stop': 'reached before 2026-07-01', 'raw': 41, 'earliest_utc': '2026-06-10T16:23:45+00:00'}
+cmn|Réseau Miracle pour les Enfants {'pages': 2, 'exhausted': True, 'stop': 'empty page', 'raw': 26, 'earliest_utc': '2026-09-04T07:55:42+00:00'}

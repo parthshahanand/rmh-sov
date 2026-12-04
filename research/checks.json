@@ -1,0 +1,76 @@
+{
+ "2026-Q3": [
+  {
+   "key": "base",
+   "label": "All counted sources",
+   "share": 8.0,
+   "rank": 5,
+   "newsShare": 12.6
+  },
+  {
+   "key": "gn",
+   "label": "Google News only for news",
+   "share": 6.4,
+   "rank": 6,
+   "newsShare": 8.6
+  },
+  {
+   "key": "core",
+   "label": "Same three searches for every organization",
+   "share": 8.2,
+   "rank": 4,
+   "newsShare": 21.9
+  },
+  {
+   "key": "earned",
+   "label": "Without organizations' own posts and pages",
+   "share": 7.6,
+   "rank": 5,
+   "newsShare": 11.2
+  },
+  {
+   "key": "tims",
+   "label": "Counting the new Tims Camps name",
+   "share": 8.0,
+   "rank": 5,
+   "newsShare": 12.6
+  }
+ ],
+ "2026-Q4": [
+  {
+   "key": "base",
+   "label": "All counted sources",
+   "share": 12.8,
+   "rank": 3,
+   "newsShare": 19.4
+  },
+  {
+   "key": "gn",
+   "label": "Google News only for news",
+   "share": 9.1,
+   "rank": 4,
+   "newsShare": 14.6
+  },
+  {
+   "key": "core",
+   "label": "Same three searches for every organization",
+   "share": 12.5,
+   "rank": 3,
+   "newsShare": 29.2
+  },
+  {
+   "key": "earned",
+   "label": "Without organizations' own posts and pages",
+   "share": 12.4,
+   "rank": 3,
+   "newsShare": 18.5
+  },
+  {
+   "key": "tims",
+   "label": "Counting the new Tims Camps name",
+   "share": 12.6,
+   "rank": 3,
+   "newsShare": 18.9
+  }
+ ]
+}

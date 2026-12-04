@@ -1,0 +1,3066 @@
+{
+ "generated": "2026-12-03T01:25:53+00:00",
+ "spend_usd": 0.96415,
+ "balance_before": 6.59,
+ "balance_after": 5.62,
+ "spend_check": "balance drop 0.97 vs logged 0.96415",
+ "runs_logged": 2934,
+ "periods": {
+  "2026-Q3": [
+   "2026-07-01T00:00:00+00:00",
+   "2026-09-30T23:59:59+00:00"
+  ],
+  "2026-Q4": [
+   "2026-10-01T00:00:00+00:00",
+   "2026-12-01T23:59:59+00:00"
+  ]
+ },
+ "coverage": {
+  "x": {
+   "endpoint": "anyapi /twitter.search (queryType Latest)",
+   "method": "keyword search",
+   "date_filter": "server",
+   "notes": "OR-joined exact phrases, French names, hashtags, @handles and from:handles; generic terms of geo brands ANDed with a 14-term Canada geo clause. since_time/until_time epoch windows, -filter:retweets. Breadth pass per period, then weekly slices (cap 25 pages each), then a gap-fill pass that re-queried [slice start, earliest post] for every slice, then v1.1 French supplemental queries (weekly). Pages are counted across all passes. exhausted = every weekly/gap slice ended on an empty page or no new ids (none hit the page cap).",
+   "per_brand_period": {
+    "rmhc|2026-Q3": {
+     "pages": 73,
+     "exhausted": true,
+     "status": "exhausted",
+     "raw": 30,
+     "kept": 29
+    },
+    "rmhc|2026-Q4": {
+     "pages": 48,
+     "exhausted": true,
+     "status": "exhausted",
+     "raw": 25,
+     "kept": 25
+    },
+    "sickkids|2026-Q3": {
+     "pages": 110,
+     "exhausted": true,
+     "status": "exhausted",
+     "raw": 1477,
+     "kept": 1393
+    },
+    "sickkids|2026-Q4": {
+     "pages": 93,
+     "exhausted": true,
+     "status": "exhausted",
+     "raw": 924,
+     "kept": 851
+    },
+    "makeawish|2026-Q3": {
+     "pages": 126,
+     "exhausted": true,
+     "status": "exhausted",
+     "raw": 92,
+     "kept": 79
+    },
+    "makeawish|2026-Q4": {
+     "pages": 85,
+     "exhausted": true,
+     "status": "exhausted",
+     "raw": 49,
+     "kept": 43
+    },
+    "unicef|2026-Q3": {
+     "pages": 54,
+     "exhausted": true,
+     "status": "exhausted",
+     "raw": 57,
+     "kept": 54
+    },
+    "unicef|2026-Q4": {
+     "pages": 47,
+     "exhausted": true,
+     "status": "exhausted",
+     "raw": 211,
+     "kept": 205
+    },
+    "timscamps|2026-Q3": {
+     "pages": 75,
+     "exhausted": true,
+     "status": "exhausted",
+     "raw": 245,
+     "kept": 228
+    },
+    "timscamps|2026-Q4": {
+     "pages": 37,
+     "exhausted": true,
+     "status": "exhausted",
+     "raw": 28,
+     "kept": 20
+    },
+    "khp|2026-Q3": {
+     "pages": 80,
+     "exhausted": true,
+     "status": "exhausted",
+     "raw": 356,
+     "kept": 316
+    },
+    "khp|2026-Q4": {
+     "pages": 46,
+     "exhausted": true,
+     "status": "exhausted",
+     "raw": 242,
+     "kept": 217
+    },
+    "cmn|2026-Q3": {
+     "pages": 74,
+     "exhausted": true,
+     "status": "exhausted",
+     "raw": 22,
+     "kept": 21
+    },
+    "cmn|2026-Q4": {
+     "pages": 47,
+     "exhausted": true,
+     "status": "exhausted",
+     "raw": 8,
+     "kept": 7
+    }
+   },
+   "status_summary": {
+    "exhausted": 14
+   }
+  },
+  "tiktok": {
+   "endpoint": "anyapi /tiktok.search_keyword (route koala, sortBy date-posted, datePosted 180)",
+   "method": "keyword search",
+   "date_filter": "client",
+   "notes": "One keyword per main English and French name (geo brands use the name + 'Canada'). One newest-first fetch per term covers both periods; pages are shared by Q3 and Q4. exhausted = paging reached posts older than 2026-07-01 for every term. TikTok search depth is shallow (often 1 to 3 pages), so treat counts as a sample.",
+   "per_brand_period": {
+    "rmhc|2026-Q3": {
+     "pages": 3,
+     "exhausted": true,
+     "status": "sampled",
+     "raw": 27,
+     "kept": 12
+    },
+    "rmhc|2026-Q4": {
+     "pages": 3,
+     "exhausted": true,
+     "status": "sampled",
+     "raw": 35,
+     "kept": 19
+    },
+    "sickkids|2026-Q3": {
+     "pages": 5,
+     "exhausted": false,
+     "status": "sampled",
+     "raw": 28,
+     "kept": 8
+    },
+    "sickkids|2026-Q4": {
+     "pages": 5,
+     "exhausted": false,
+     "status": "sampled",
+     "raw": 49,
+     "kept": 9
+    },
+    "makeawish|2026-Q3": {
+     "pages": 8,
+     "exhausted": false,
+     "status": "sampled",
+     "raw": 51,
+     "kept": 3
+    },
+    "makeawish|2026-Q4": {
+     "pages": 8,
+     "exhausted": false,
+     "status": "sampled",
+     "raw": 118,
+     "kept": 6
+    },
+    "unicef|2026-Q3": {
+     "pages": 1,
+     "exhausted": true,
+     "status": "sampled",
+     "raw": 2,
+     "kept": 2
+    },
+    "unicef|2026-Q4": {
+     "pages": 1,
+     "exhausted": true,
+     "status": "sampled",
+     "raw": 6,
+     "kept": 2
+    },
+    "timscamps|2026-Q3": {
+     "pages": 7,
+     "exhausted": false,
+     "status": "sampled",
+     "raw": 59,
+     "kept": 25
+    },
+    "timscamps|2026-Q4": {
+     "pages": 7,
+     "exhausted": false,
+     "status": "sampled",
+     "raw": 43,
+     "kept": 5
+    },
+    "khp|2026-Q3": {
+     "pages": 5,
+     "exhausted": true,
+     "status": "sampled",
+     "raw": 14,
+     "kept": 1
+    },
+    "khp|2026-Q4": {
+     "pages": 5,
+     "exhausted": true,
+     "status": "sampled",
+     "raw": 50,
+     "kept": 2
+    },
+    "cmn|2026-Q3": {
+     "pages": 7,
+     "exhausted": false,
+     "status": "sampled",
+     "raw": 61,
+     "kept": 11
+    },
+    "cmn|2026-Q4": {
+     "pages": 7,
+     "exhausted": false,
+     "status": "sampled",
+     "raw": 68,
+     "kept": 16
+    }
+   },
+   "status_summary": {
+    "sampled": 14
+   }
+  },
+  "reddit": {
+   "endpoint": "anyapi /reddit.search (route bison, sort new, timeframe year)",
+   "method": "keyword search",
+   "date_filter": "client",
+   "notes": "One OR query of quoted exact + French phrases per brand, newest first, paged until posts older than 2026-07-01. Reddit stops returning results after about 500 posts (page 21 empty). SickKids reached only 2026-09-29, so its Q3 Reddit count is a floor. Make-A-Wish used a geo-clause query (same clause as X) after the plain query hit the same depth limit at 2026-11-14; both queries' items are included. Depth attempt for SickKids on scrapecreators /reddit/search stopped at about 250 posts (2026-11-03), so SickKids Q3 stays capped. v1.1 French names ran as one extra query per brand (key '<brand>|fr11').",
+   "per_brand_period": {
+    "rmhc|2026-Q3": {
+     "pages": 11,
+     "exhausted": true,
+     "status": "exhausted",
+     "raw": 128,
+     "kept": 2
+    },
+    "rmhc|2026-Q4": {
+     "pages": 11,
+     "exhausted": true,
+     "status": "exhausted",
+     "raw": 121,
+     "kept": 6
+    },
+    "sickkids|2026-Q3": {
+     "pages": 31,
+     "exhausted": false,
+     "status": "capped",
+     "raw": 11,
+     "kept": 2
+    },
+    "sickkids|2026-Q4": {
+     "pages": 31,
+     "exhausted": true,
+     "status": "exhausted",
+     "raw": 475,
+     "kept": 56
+    },
+    "makeawish|2026-Q3": {
+     "pages": 25,
+     "exhausted": true,
+     "status": "exhausted",
+     "raw": 30,
+     "kept": 18
+    },
+    "makeawish|2026-Q4": {
+     "pages": 25,
+     "exhausted": true,
+     "status": "exhausted",
+     "raw": 492,
+     "kept": 22
+    },
+    "unicef|2026-Q3": {
+     "pages": 2,
+     "exhausted": true,
+     "status": "exhausted",
+     "raw": 11,
+     "kept": 11
+    },
+    "unicef|2026-Q4": {
+     "pages": 2,
+     "exhausted": true,
+     "status": "exhausted",
+     "raw": 1,
+     "kept": 0
+    },
+    "timscamps|2026-Q3": {
+     "pages": 2,
+     "exhausted": true,
+     "status": "exhausted",
+     "raw": 8,
+     "kept": 0
+    },
+    "timscamps|2026-Q4": {
+     "pages": 2,
+     "exhausted": true,
+     "status": "exhausted",
+     "raw": 5,
+     "kept": 0
+    },
+    "khp|2026-Q3": {
+     "pages": 4,
+     "exhausted": true,
+     "status": "exhausted",
+     "raw": 45,
+     "kept": 37
+    },
+    "khp|2026-Q4": {
+     "pages": 4,
+     "exhausted": true,
+     "status": "exhausted",
+     "raw": 35,
+     "kept": 30
+    },
+    "cmn|2026-Q3": {
+     "pages": 8,
+     "exhausted": true,
+     "status": "exhausted",
+     "raw": 64,
+     "kept": 3
+    },
+    "cmn|2026-Q4": {
+     "pages": 8,
+     "exhausted": true,
+     "status": "exhausted",
+     "raw": 105,
+     "kept": 7
+    }
+   },
+   "status_summary": {
+    "exhausted": 13,
+    "capped": 1
+   }
+  },
+  "youtube": {
+   "endpoint": "everyinfra /youtube/search (sort newest, limit 50)",
+   "method": "keyword search",
+   "date_filter": "client",
+   "notes": "One call of 50 results per main English/French name (geo brands: name + 'Canada'). YouTube's 'newest' order is loose and there is no paging, so most results predate the periods. Sample only.",
+   "per_brand_period": {
+    "rmhc|2026-Q3": {
+     "pages": 2,
+     "exhausted": false,
+     "status": "sampled",
+     "raw": 8,
+     "kept": 3
+    },
+    "rmhc|2026-Q4": {
+     "pages": 2,
+     "exhausted": false,
+     "status": "sampled",
+     "raw": 3,
+     "kept": 1
+    },
+    "sickkids|2026-Q3": {
+     "pages": 2,
+     "exhausted": false,
+     "status": "sampled",
+     "raw": 2,
+     "kept": 2
+    },
+    "sickkids|2026-Q4": {
+     "pages": 2,
+     "exhausted": false,
+     "status": "sampled",
+     "raw": 4,
+     "kept": 4
+    },
+    "makeawish|2026-Q3": {
+     "pages": 2,
+     "exhausted": false,
+     "status": "sampled",
+     "raw": 0,
+     "kept": 0
+    },
+    "makeawish|2026-Q4": {
+     "pages": 2,
+     "exhausted": false,
+     "status": "sampled",
+     "raw": 6,
+     "kept": 3
+    },
+    "unicef|2026-Q3": {
+     "pages": 1,
+     "exhausted": false,
+     "status": "sampled",
+     "raw": 0,
+     "kept": 0
+    },
+    "unicef|2026-Q4": {
+     "pages": 1,
+     "exhausted": false,
+     "status": "sampled",
+     "raw": 1,
+     "kept": 0
+    },
+    "timscamps|2026-Q3": {
+     "pages": 2,
+     "exhausted": false,
+     "status": "sampled",
+     "raw": 2,
+     "kept": 1
+    },
+    "timscamps|2026-Q4": {
+     "pages": 2,
+     "exhausted": false,
+     "status": "sampled",
+     "raw": 1,
+     "kept": 0
+    },
+    "khp|2026-Q3": {
+     "pages": 2,
+     "exhausted": false,
+     "status": "sampled",
+     "raw": 5,
+     "kept": 5
+    },
+    "khp|2026-Q4": {
+     "pages": 2,
+     "exhausted": false,
+     "status": "sampled",
+     "raw": 0,
+     "kept": 0
+    },
+    "cmn|2026-Q3": {
+     "pages": 2,
+     "exhausted": false,
+     "status": "sampled",
+     "raw": 20,
+     "kept": 3
+    },
+    "cmn|2026-Q4": {
+     "pages": 2,
+     "exhausted": false,
+     "status": "sampled",
+     "raw": 0,
+     "kept": 0
+    }
+   },
+   "status_summary": {
+    "sampled": 14
+   }
+  },
+  "threads": {
+   "endpoint": "anyapi /threads.search (route giraffe, startDate/endDate)",
+   "method": "keyword search (treated as sample)",
+   "date_filter": "server",
+   "notes": "One keyword per main English/French name, per period, walking endDate back until the period start. Threads search returned no posts at all for UNICEF Canada, Tims Camps, Tim Hortons Foundation Camps, Children's Miracle Network, Miracle Treat Day and every French name (rechecked UNICEF Canada on the fox route and on scrapecreators /threads/search: also 0). The endpoint documents that multi-word searches often return nothing even when posts exist, so zeros here are not proof of no mentions.",
+   "per_brand_period": {
+    "rmhc|2026-Q3": {
+     "pages": 4,
+     "exhausted": true,
+     "status": "sampled",
+     "raw": 52,
+     "kept": 0
+    },
+    "rmhc|2026-Q4": {
+     "pages": 5,
+     "exhausted": true,
+     "status": "sampled",
+     "raw": 66,
+     "kept": 2
+    },
+    "sickkids|2026-Q3": {
+     "pages": 5,
+     "exhausted": true,
+     "status": "sampled",
+     "raw": 66,
+     "kept": 15
+    },
+    "sickkids|2026-Q4": {
+     "pages": 4,
+     "exhausted": true,
+     "status": "sampled",
+     "raw": 46,
+     "kept": 8
+    },
+    "makeawish|2026-Q3": {
+     "pages": 7,
+     "exhausted": true,
+     "status": "sampled",
+     "raw": 79,
+     "kept": 0
+    },
+    "makeawish|2026-Q4": {
+     "pages": 7,
+     "exhausted": true,
+     "status": "sampled",
+     "raw": 88,
+     "kept": 1
+    },
+    "unicef|2026-Q3": {
+     "pages": 1,
+     "exhausted": true,
+     "status": "sampled",
+     "raw": 0,
+     "kept": 0
+    },
+    "unicef|2026-Q4": {
+     "pages": 1,
+     "exhausted": true,
+     "status": "sampled",
+     "raw": 0,
+     "kept": 0
+    },
+    "timscamps|2026-Q3": {
+     "pages": 3,
+     "exhausted": true,
+     "status": "sampled",
+     "raw": 0,
+     "kept": 0
+    },
+    "timscamps|2026-Q4": {
+     "pages": 3,
+     "exhausted": true,
+     "status": "sampled",
+     "raw": 0,
+     "kept": 0
+    },
+    "khp|2026-Q3": {
+     "pages": 4,
+     "exhausted": true,
+     "status": "sampled",
+     "raw": 42,
+     "kept": 2
+    },
+    "khp|2026-Q4": {
+     "pages": 5,
+     "exhausted": true,
+     "status": "sampled",
+     "raw": 54,
+     "kept": 4
+    },
+    "cmn|2026-Q3": {
+     "pages": 3,
+     "exhausted": true,
+     "status": "sampled",
+     "raw": 0,
+     "kept": 0
+    },
+    "cmn|2026-Q4": {
+     "pages": 3,
+     "exhausted": true,
+     "status": "sampled",
+     "raw": 0,
+     "kept": 0
+    }
+   },
+   "status_summary": {
+    "sampled": 14
+   }
+  },
+  "news": {
+   "endpoint": "litescrape /google/news (gl=CA, hl=en-CA and fr-CA, limit 100)",
+   "method": "keyword search",
+   "date_filter": "server",
+   "notes": "One query per exact/French phrase (supersets dropped) with after:/before: date operators, Canada edition in English and French; queries returning 100 were split by month. A first pass with one long OR query per brand is also included (deduplicated by link). Only the headline is returned, so an article Google matched on the quoted phrase counts even when the headline lacks it (matched_phrase starts with 'query:'). Geo brands keep only Canadian outlets (.ca domain or known outlet name as whole words) or Canadian places in the headline. Google News returns a ranked subset, so 'exhausted' only means no query hit the 100 cap, not that every article was found.",
+   "per_brand_period": {
+    "rmhc|2026-Q3": {
+     "pages": 12,
+     "exhausted": true,
+     "status": "exhausted",
+     "raw": 61,
+     "kept": 15
+    },
+    "rmhc|2026-Q4": {
+     "pages": 12,
+     "exhausted": true,
+     "status": "exhausted",
+     "raw": 88,
+     "kept": 22
+    },
+    "sickkids|2026-Q3": {
+     "pages": 11,
+     "exhausted": true,
+     "status": "exhausted",
+     "raw": 131,
+     "kept": 131
+    },
+    "sickkids|2026-Q4": {
+     "pages": 8,
+     "exhausted": true,
+     "status": "exhausted",
+     "raw": 108,
+     "kept": 108
+    },
+    "makeawish|2026-Q3": {
+     "pages": 13,
+     "exhausted": true,
+     "status": "exhausted",
+     "raw": 192,
+     "kept": 24
+    },
+    "makeawish|2026-Q4": {
+     "pages": 10,
+     "exhausted": true,
+     "status": "exhausted",
+     "raw": 135,
+     "kept": 16
+    },
+    "unicef|2026-Q3": {
+     "pages": 4,
+     "exhausted": true,
+     "status": "exhausted",
+     "raw": 10,
+     "kept": 10
+    },
+    "unicef|2026-Q4": {
+     "pages": 4,
+     "exhausted": true,
+     "status": "exhausted",
+     "raw": 19,
+     "kept": 19
+    },
+    "timscamps|2026-Q3": {
+     "pages": 24,
+     "exhausted": true,
+     "status": "exhausted",
+     "raw": 29,
+     "kept": 29
+    },
+    "timscamps|2026-Q4": {
+     "pages": 24,
+     "exhausted": true,
+     "status": "exhausted",
+     "raw": 26,
+     "kept": 26
+    },
+    "khp|2026-Q3": {
+     "pages": 8,
+     "exhausted": true,
+     "status": "exhausted",
+     "raw": 48,
+     "kept": 48
+    },
+    "khp|2026-Q4": {
+     "pages": 8,
+     "exhausted": true,
+     "status": "exhausted",
+     "raw": 38,
+     "kept": 38
+    },
+    "cmn|2026-Q3": {
+     "pages": 17,
+     "exhausted": false,
+     "status": "capped",
+     "raw": 145,
+     "kept": 31
+    },
+    "cmn|2026-Q4": {
+     "pages": 17,
+     "exhausted": true,
+     "status": "exhausted",
+     "raw": 152,
+     "kept": 9
+    }
+   },
+   "status_summary": {
+    "exhausted": 13,
+    "capped": 1
+   }
+  },
+  "instagram": {
+   "endpoint": "scrapecreators /instagram/search-hashtag (date_posted last-year)",
+   "method": "hashtag sample",
+   "date_filter": "client",
+   "notes": "2 pages (about 20 posts) per brand hashtag from queries.json; Google-indexed, not chronological. Sample only.",
+   "per_brand_period": {
+    "rmhc|2026-Q3": {
+     "pages": 8,
+     "exhausted": false,
+     "status": "sampled",
+     "raw": 8,
+     "kept": 0
+    },
+    "rmhc|2026-Q4": {
+     "pages": 8,
+     "exhausted": false,
+     "status": "sampled",
+     "raw": 49,
+     "kept": 9
+    },
+    "sickkids|2026-Q3": {
+     "pages": 4,
+     "exhausted": false,
+     "status": "sampled",
+     "raw": 12,
+     "kept": 12
+    },
+    "sickkids|2026-Q4": {
+     "pages": 4,
+     "exhausted": false,
+     "status": "sampled",
+     "raw": 16,
+     "kept": 15
+    },
+    "makeawish|2026-Q3": {
+     "pages": 2,
+     "exhausted": false,
+     "status": "sampled",
+     "raw": 6,
+     "kept": 5
+    },
+    "makeawish|2026-Q4": {
+     "pages": 2,
+     "exhausted": false,
+     "status": "sampled",
+     "raw": 8,
+     "kept": 8
+    },
+    "unicef|2026-Q3": {
+     "pages": 2,
+     "exhausted": false,
+     "status": "sampled",
+     "raw": 8,
+     "kept": 8
+    },
+    "unicef|2026-Q4": {
+     "pages": 2,
+     "exhausted": false,
+     "status": "sampled",
+     "raw": 4,
+     "kept": 4
+    },
+    "timscamps|2026-Q3": {
+     "pages": 4,
+     "exhausted": false,
+     "status": "sampled",
+     "raw": 25,
+     "kept": 23
+    },
+    "timscamps|2026-Q4": {
+     "pages": 4,
+     "exhausted": false,
+     "status": "sampled",
+     "raw": 7,
+     "kept": 5
+    },
+    "khp|2026-Q3": {
+     "pages": 2,
+     "exhausted": false,
+     "status": "sampled",
+     "raw": 9,
+     "kept": 7
+    },
+    "khp|2026-Q4": {
+     "pages": 2,
+     "exhausted": false,
+     "status": "sampled",
+     "raw": 9,
+     "kept": 8
+    },
+    "cmn|2026-Q3": {
+     "pages": 4,
+     "exhausted": false,
+     "status": "sampled",
+     "raw": 24,
+     "kept": 3
+    },
+    "cmn|2026-Q4": {
+     "pages": 4,
+     "exhausted": false,
+     "status": "sampled",
+     "raw": 5,
+     "kept": 0
+    }
+   },
+   "status_summary": {
+    "sampled": 14
+   }
+  },
+  "bluesky": {
+   "endpoint": "Bluesky AppView app.bsky.feed.searchPosts at api.bsky.app (free, no auth)",
+   "method": "keyword search",
+   "date_filter": "server",
+   "notes": "public.api.bsky.app returned HTTP 403; api.bsky.app worked. One query per phrase and hashtag per period with since/until. Cursor paging returns HTTP 403 without auth, so windows with a full page (100) were split in half until each returned fewer than 100. No Monid cost.",
+   "per_brand_period": {
+    "rmhc|2026-Q3": {
+     "pages": 9,
+     "exhausted": true,
+     "status": "exhausted",
+     "raw": 237,
+     "kept": 20
+    },
+    "rmhc|2026-Q4": {
+     "pages": 9,
+     "exhausted": true,
+     "status": "exhausted",
+     "raw": 183,
+     "kept": 13
+    },
+    "sickkids|2026-Q3": {
+     "pages": 13,
+     "exhausted": true,
+     "status": "exhausted",
+     "raw": 263,
+     "kept": 185
+    },
+    "sickkids|2026-Q4": {
+     "pages": 5,
+     "exhausted": true,
+     "status": "exhausted",
+     "raw": 143,
+     "kept": 112
+    },
+    "makeawish|2026-Q3": {
+     "pages": 3,
+     "exhausted": true,
+     "status": "exhausted",
+     "raw": 2198,
+     "kept": 12
+    },
+    "makeawish|2026-Q4": {
+     "pages": 15,
+     "exhausted": true,
+     "status": "exhausted",
+     "raw": 590,
+     "kept": 4
+    },
+    "unicef|2026-Q3": {
+     "pages": 2,
+     "exhausted": true,
+     "status": "exhausted",
+     "raw": 8,
+     "kept": 7
+    },
+    "unicef|2026-Q4": {
+     "pages": 2,
+     "exhausted": true,
+     "status": "exhausted",
+     "raw": 15,
+     "kept": 8
+    },
+    "timscamps|2026-Q3": {
+     "pages": 12,
+     "exhausted": true,
+     "status": "exhausted",
+     "raw": 23,
+     "kept": 13
+    },
+    "timscamps|2026-Q4": {
+     "pages": 12,
+     "exhausted": true,
+     "status": "exhausted",
+     "raw": 10,
+     "kept": 2
+    },
+    "khp|2026-Q3": {
+     "pages": 4,
+     "exhausted": true,
+     "status": "exhausted",
+     "raw": 108,
+     "kept": 102
+    },
+    "khp|2026-Q4": {
+     "pages": 6,
+     "exhausted": true,
+     "status": "exhausted",
+     "raw": 107,
+     "kept": 98
+    },
+    "cmn|2026-Q3": {
+     "pages": 16,
+     "exhausted": true,
+     "status": "exhausted",
+     "raw": 442,
+     "kept": 19
+    },
+    "cmn|2026-Q4": {
+     "pages": 34,
+     "exhausted": true,
+     "status": "exhausted",
+     "raw": 1026,
+     "kept": 4
+    }
+   },
+   "status_summary": {
+    "exhausted": 14
+   }
+  },
+  "linkedin": {
+   "endpoint": "scrapecreators /linkedin/search-posts (date_posted last-year)",
+   "method": "keyword search",
+   "date_filter": "client",
+   "notes": "Small sample: 2 pages (about 20 posts) per brand on the main English name. Google-indexed results, not chronological.",
+   "per_brand_period": {
+    "rmhc|2026-Q3": {
+     "pages": 2,
+     "exhausted": false,
+     "status": "sampled",
+     "raw": 2,
+     "kept": 2
+    },
+    "rmhc|2026-Q4": {
+     "pages": 2,
+     "exhausted": false,
+     "status": "sampled",
+     "raw": 15,
+     "kept": 13
+    },
+    "sickkids|2026-Q3": {
+     "pages": 2,
+     "exhausted": false,
+     "status": "sampled",
+     "raw": 3,
+     "kept": 3
+    },
+    "sickkids|2026-Q4": {
+     "pages": 2,
+     "exhausted": false,
+     "status": "sampled",
+     "raw": 11,
+     "kept": 11
+    },
+    "makeawish|2026-Q3": {
+     "pages": 2,
+     "exhausted": false,
+     "status": "sampled",
+     "raw": 2,
+     "kept": 2
+    },
+    "makeawish|2026-Q4": {
+     "pages": 2,
+     "exhausted": false,
+     "status": "sampled",
+     "raw": 15,
+     "kept": 12
+    },
+    "unicef|2026-Q3": {
+     "pages": 2,
+     "exhausted": false,
+     "status": "sampled",
+     "raw": 4,
+     "kept": 4
+    },
+    "unicef|2026-Q4": {
+     "pages": 2,
+     "exhausted": false,
+     "status": "sampled",
+     "raw": 12,
+     "kept": 11
+    },
+    "timscamps|2026-Q3": {
+     "pages": 2,
+     "exhausted": false,
+     "status": "sampled",
+     "raw": 5,
+     "kept": 0
+    },
+    "timscamps|2026-Q4": {
+     "pages": 2,
+     "exhausted": false,
+     "status": "sampled",
+     "raw": 11,
+     "kept": 6
+    },
+    "khp|2026-Q3": {
+     "pages": 2,
+     "exhausted": false,
+     "status": "sampled",
+     "raw": 0,
+     "kept": 0
+    },
+    "khp|2026-Q4": {
+     "pages": 2,
+     "exhausted": false,
+     "status": "sampled",
+     "raw": 10,
+     "kept": 7
+    },
+    "cmn|2026-Q3": {
+     "pages": 2,
+     "exhausted": false,
+     "status": "sampled",
+     "raw": 3,
+     "kept": 1
+    },
+    "cmn|2026-Q4": {
+     "pages": 2,
+     "exhausted": false,
+     "status": "sampled",
+     "raw": 6,
+     "kept": 1
+    }
+   },
+   "status_summary": {
+    "sampled": 14
+   }
+  },
+  "facebook": {
+   "endpoint": "anyapi /facebook.search_posts (route fox, $0.0204 per call, startDate/endDate)",
+   "method": "keyword search",
+   "date_filter": "server",
+   "notes": "Sample: Q3 only, one call of max 10 results per brand on the main English name. The anyapi route was used instead of everyinfra /facebook/search ($0.016 per result) because it is a flat $0.0204 per call for the same 10 results; the cheaper dolphin route refused the date filter (not charged). Q4 not collected.",
+   "per_brand_period": {
+    "rmhc|2026-Q3": {
+     "pages": 1,
+     "exhausted": false,
+     "status": "sampled",
+     "raw": 10,
+     "kept": 7
+    },
+    "rmhc|2026-Q4": {
+     "pages": 0,
+     "exhausted": false,
+     "status": "skipped",
+     "raw": 0,
+     "kept": 0
+    },
+    "sickkids|2026-Q3": {
+     "pages": 1,
+     "exhausted": false,
+     "status": "sampled",
+     "raw": 10,
+     "kept": 10
+    },
+    "sickkids|2026-Q4": {
+     "pages": 0,
+     "exhausted": false,
+     "status": "skipped",
+     "raw": 0,
+     "kept": 0
+    },
+    "makeawish|2026-Q3": {
+     "pages": 1,
+     "exhausted": false,
+     "status": "sampled",
+     "raw": 10,
+     "kept": 9
+    },
+    "makeawish|2026-Q4": {
+     "pages": 0,
+     "exhausted": false,
+     "status": "skipped",
+     "raw": 0,
+     "kept": 0
+    },
+    "unicef|2026-Q3": {
+     "pages": 1,
+     "exhausted": false,
+     "status": "sampled",
+     "raw": 10,
+     "kept": 5
+    },
+    "unicef|2026-Q4": {
+     "pages": 0,
+     "exhausted": false,
+     "status": "skipped",
+     "raw": 0,
+     "kept": 0
+    },
+    "timscamps|2026-Q3": {
+     "pages": 1,
+     "exhausted": false,
+     "status": "sampled",
+     "raw": 10,
+     "kept": 9
+    },
+    "timscamps|2026-Q4": {
+     "pages": 0,
+     "exhausted": false,
+     "status": "skipped",
+     "raw": 0,
+     "kept": 0
+    },
+    "khp|2026-Q3": {
+     "pages": 1,
+     "exhausted": false,
+     "status": "sampled",
+     "raw": 10,
+     "kept": 10
+    },
+    "khp|2026-Q4": {
+     "pages": 0,
+     "exhausted": false,
+     "status": "skipped",
+     "raw": 0,
+     "kept": 0
+    },
+    "cmn|2026-Q3": {
+     "pages": 1,
+     "exhausted": false,
+     "status": "sampled",
+     "raw": 11,
+     "kept": 10
+    },
+    "cmn|2026-Q4": {
+     "pages": 0,
+     "exhausted": false,
+     "status": "skipped",
+     "raw": 0,
+     "kept": 0
+    }
+   },
+   "status_summary": {
+    "sampled": 7,
+    "skipped": 7
+   }
+  }
+ },
+ "counts": {
+  "2026-Q3": {
+   "x": {
+    "rmhc": 29,
+    "sickkids": 1393,
+    "makeawish": 79,
+    "unicef": 54,
+    "timscamps": 228,
+    "khp": 316,
+    "cmn": 21
+   },
+   "tiktok": {
+    "rmhc": 12,
+    "sickkids": 8,
+    "makeawish": 3,
+    "unicef": 2,
+    "timscamps": 25,
+    "khp": 1,
+    "cmn": 11
+   },
+   "reddit": {
+    "rmhc": 2,
+    "sickkids": 2,
+    "makeawish": 18,
+    "unicef": 11,
+    "timscamps": 0,
+    "khp": 37,
+    "cmn": 3
+   },
+   "youtube": {
+    "rmhc": 3,
+    "sickkids": 2,
+    "makeawish": 0,
+    "unicef": 0,
+    "timscamps": 1,
+    "khp": 5,
+    "cmn": 3
+   },
+   "threads": {
+    "rmhc": 0,
+    "sickkids": 15,
+    "makeawish": 0,
+    "unicef": 0,
+    "timscamps": 0,
+    "khp": 2,
+    "cmn": 0
+   },
+   "news": {
+    "rmhc": 15,
+    "sickkids": 131,
+    "makeawish": 24,
+    "unicef": 10,
+    "timscamps": 29,
+    "khp": 48,
+    "cmn": 31
+   },
+   "instagram": {
+    "rmhc": 0,
+    "sickkids": 12,
+    "makeawish": 5,
+    "unicef": 8,
+    "timscamps": 23,
+    "khp": 7,
+    "cmn": 3
+   },
+   "bluesky": {
+    "rmhc": 20,
+    "sickkids": 185,
+    "makeawish": 12,
+    "unicef": 7,
+    "timscamps": 13,
+    "khp": 102,
+    "cmn": 19
+   },
+   "linkedin": {
+    "rmhc": 2,
+    "sickkids": 3,
+    "makeawish": 2,
+    "unicef": 4,
+    "timscamps": 0,
+    "khp": 0,
+    "cmn": 1
+   },
+   "facebook": {
+    "rmhc": 7,
+    "sickkids": 10,
+    "makeawish": 9,
+    "unicef": 5,
+    "timscamps": 9,
+    "khp": 10,
+    "cmn": 10
+   }
+  },
+  "2026-Q4": {
+   "x": {
+    "rmhc": 25,
+    "sickkids": 851,
+    "makeawish": 43,
+    "unicef": 205,
+    "timscamps": 20,
+    "khp": 217,
+    "cmn": 7
+   },
+   "tiktok": {
+    "rmhc": 19,
+    "sickkids": 9,
+    "makeawish": 6,
+    "unicef": 2,
+    "timscamps": 5,
+    "khp": 2,
+    "cmn": 16
+   },
+   "reddit": {
+    "rmhc": 6,
+    "sickkids": 56,
+    "makeawish": 22,
+    "unicef": 0,
+    "timscamps": 0,
+    "khp": 30,
+    "cmn": 7
+   },
+   "youtube": {
+    "rmhc": 1,
+    "sickkids": 4,
+    "makeawish": 3,
+    "unicef": 0,
+    "timscamps": 0,
+    "khp": 0,
+    "cmn": 0
+   },
+   "threads": {
+    "rmhc": 2,
+    "sickkids": 8,
+    "makeawish": 1,
+    "unicef": 0,
+    "timscamps": 0,
+    "khp": 4,
+    "cmn": 0
+   },
+   "news": {
+    "rmhc": 22,
+    "sickkids": 108,
+    "makeawish": 16,
+    "unicef": 19,
+    "timscamps": 26,
+    "khp": 38,
+    "cmn": 9
+   },
+   "instagram": {
+    "rmhc": 9,
+    "sickkids": 15,
+    "makeawish": 8,
+    "unicef": 4,
+    "timscamps": 5,
+    "khp": 8,
+    "cmn": 0
+   },
+   "bluesky": {
+    "rmhc": 13,
+    "sickkids": 112,
+    "makeawish": 4,
+    "unicef": 8,
+    "timscamps": 2,
+    "khp": 98,
+    "cmn": 4
+   },
+   "linkedin": {
+    "rmhc": 13,
+    "sickkids": 11,
+    "makeawish": 12,
+    "unicef": 11,
+    "timscamps": 6,
+    "khp": 7,
+    "cmn": 1
+   },
+   "facebook": {
+    "rmhc": 0,
+    "sickkids": 0,
+    "makeawish": 0,
+    "unicef": 0,
+    "timscamps": 0,
+    "khp": 0,
+    "cmn": 0
+   }
+  }
+ },
+ "counts_total_core_platforms": {
+  "platforms": [
+   "x",
+   "bluesky",
+   "news",
+   "reddit"
+  ],
+  "note": "Use this for overall SOV. Reddit SickKids Q3 is a floor (depth cap).",
+  "2026-Q3": {
+   "rmhc": 66,
+   "sickkids": 1711,
+   "makeawish": 133,
+   "unicef": 82,
+   "timscamps": 270,
+   "khp": 503,
+   "cmn": 74
+  },
+  "2026-Q4": {
+   "rmhc": 66,
+   "sickkids": 1127,
+   "makeawish": 85,
+   "unicef": 232,
+   "timscamps": 48,
+   "khp": 383,
+   "cmn": 27
+  }
+ },
+ "counts_total_all_platforms": {
+  "note": "Includes fixed-size samples (TikTok, YouTube, Instagram, LinkedIn, Facebook, Threads); skewed toward brands with more search terms. Do not use for SOV.",
+  "2026-Q3": {
+   "rmhc": 90,
+   "sickkids": 1761,
+   "makeawish": 152,
+   "unicef": 101,
+   "timscamps": 328,
+   "khp": 528,
+   "cmn": 102
+  },
+  "2026-Q4": {
+   "rmhc": 110,
+   "sickkids": 1174,
+   "makeawish": 115,
+   "unicef": 249,
+   "timscamps": 64,
+   "khp": 404,
+   "cmn": 44
+  }
+ },
+ "counts_by_mention_type": {
+  "2026-Q3": {
+   "x": {
+    "rmhc": {
+     "organic": 29
+    },
+    "sickkids": {
+     "organic": 1318,
+     "owned": 75
+    },
+    "makeawish": {
+     "organic": 68,
+     "owned": 11
+    },
+    "unicef": {
+     "organic": 53,
+     "owned": 1
+    },
+    "timscamps": {
+     "organic": 227,
+     "partner": 1
+    },
+    "khp": {
+     "resource_footer": 157,
+     "organic": 156,
+     "owned": 3
+    },
+    "cmn": {
+     "organic": 20,
+     "partner": 1
+    }
+   },
+   "tiktok": {
+    "rmhc": {
+     "organic": 8,
+     "owned": 4
+    },
+    "sickkids": {
+     "organic": 8
+    },
+    "makeawish": {
+     "organic": 3
+    },
+    "unicef": {
+     "owned": 2
+    },
+    "timscamps": {
+     "organic": 24,
+     "partner": 1
+    },
+    "khp": {
+     "owned": 1
+    },
+    "cmn": {
+     "organic": 11
+    }
+   },
+   "reddit": {
+    "rmhc": {
+     "organic": 2
+    },
+    "sickkids": {
+     "organic": 2
+    },
+    "makeawish": {
+     "organic": 18
+    },
+    "unicef": {
+     "organic": 11
+    },
+    "timscamps": {},
+    "khp": {
+     "resource_footer": 10,
+     "organic": 27
+    },
+    "cmn": {
+     "organic": 3
+    }
+   },
+   "youtube": {
+    "rmhc": {
+     "organic": 3
+    },
+    "sickkids": {
+     "organic": 2
+    },
+    "makeawish": {},
+    "unicef": {},
+    "timscamps": {
+     "organic": 1
+    },
+    "khp": {
+     "organic": 5
+    },
+    "cmn": {
+     "organic": 3
+    }
+   },
+   "threads": {
+    "rmhc": {},
+    "sickkids": {
+     "organic": 15
+    },
+    "makeawish": {},
+    "unicef": {},
+    "timscamps": {},
+    "khp": {
+     "organic": 1,
+     "resource_footer": 1
+    },
+    "cmn": {}
+   },
+   "news": {
+    "rmhc": {
+     "news": 15
+    },
+    "sickkids": {
+     "news": 131
+    },
+    "makeawish": {
+     "news": 24
+    },
+    "unicef": {
+     "news": 10
+    },
+    "timscamps": {
+     "news": 29
+    },
+    "khp": {
+     "news": 48
+    },
+    "cmn": {
+     "news": 31
+    }
+   },
+   "instagram": {
+    "rmhc": {},
+    "sickkids": {
+     "owned": 7,
+     "organic": 5
+    },
+    "makeawish": {
+     "owned": 5
+    },
+    "unicef": {
+     "owned": 7,
+     "organic": 1
+    },
+    "timscamps": {
+     "organic": 19,
+     "partner": 4
+    },
+    "khp": {
+     "organic": 2,
+     "resource_footer": 2,
+     "owned": 3
+    },
+    "cmn": {
+     "organic": 2,
+     "partner": 1
+    }
+   },
+   "bluesky": {
+    "rmhc": {
+     "organic": 20
+    },
+    "sickkids": {
+     "organic": 185
+    },
+    "makeawish": {
+     "organic": 12
+    },
+    "unicef": {
+     "organic": 7
+    },
+    "timscamps": {
+     "organic": 13
+    },
+    "khp": {
+     "organic": 28,
+     "resource_footer": 74
+    },
+    "cmn": {
+     "organic": 19
+    }
+   },
+   "linkedin": {
+    "rmhc": {
+     "owned": 1,
+     "organic": 1
+    },
+    "sickkids": {
+     "organic": 3
+    },
+    "makeawish": {
+     "organic": 2
+    },
+    "unicef": {
+     "organic": 4
+    },
+    "timscamps": {},
+    "khp": {},
+    "cmn": {
+     "partner": 1
+    }
+   },
+   "facebook": {
+    "rmhc": {
+     "owned": 3,
+     "organic": 3,
+     "partner": 1
+    },
+    "sickkids": {
+     "organic": 9,
+     "owned": 1
+    },
+    "makeawish": {
+     "organic": 8,
+     "owned": 1
+    },
+    "unicef": {
+     "organic": 5
+    },
+    "timscamps": {
+     "organic": 9
+    },
+    "khp": {
+     "owned": 7,
+     "organic": 1,
+     "resource_footer": 2
+    },
+    "cmn": {
+     "owned": 6,
+     "organic": 4
+    }
+   }
+  },
+  "2026-Q4": {
+   "x": {
+    "rmhc": {
+     "organic": 25
+    },
+    "sickkids": {
+     "organic": 798,
+     "owned": 53
+    },
+    "makeawish": {
+     "organic": 41,
+     "owned": 2
+    },
+    "unicef": {
+     "organic": 197,
+     "owned": 8
+    },
+    "timscamps": {
+     "organic": 19,
+     "partner": 1
+    },
+    "khp": {
+     "organic": 102,
+     "resource_footer": 113,
+     "owned": 2
+    },
+    "cmn": {
+     "organic": 7
+    }
+   },
+   "tiktok": {
+    "rmhc": {
+     "organic": 12,
+     "owned": 7
+    },
+    "sickkids": {
+     "organic": 8,
+     "owned": 1
+    },
+    "makeawish": {
+     "owned": 4,
+     "organic": 2
+    },
+    "unicef": {
+     "owned": 2
+    },
+    "timscamps": {
+     "organic": 5
+    },
+    "khp": {
+     "owned": 2
+    },
+    "cmn": {
+     "partner": 14,
+     "organic": 2
+    }
+   },
+   "reddit": {
+    "rmhc": {
+     "organic": 6
+    },
+    "sickkids": {
+     "organic": 56
+    },
+    "makeawish": {
+     "organic": 22
+    },
+    "unicef": {},
+    "timscamps": {},
+    "khp": {
+     "organic": 21,
+     "resource_footer": 9
+    },
+    "cmn": {
+     "organic": 7
+    }
+   },
+   "youtube": {
+    "rmhc": {
+     "owned": 1
+    },
+    "sickkids": {
+     "owned": 4
+    },
+    "makeawish": {
+     "organic": 1,
+     "owned": 2
+    },
+    "unicef": {},
+    "timscamps": {},
+    "khp": {},
+    "cmn": {}
+   },
+   "threads": {
+    "rmhc": {
+     "owned": 1,
+     "organic": 1
+    },
+    "sickkids": {
+     "organic": 8
+    },
+    "makeawish": {
+     "organic": 1
+    },
+    "unicef": {},
+    "timscamps": {},
+    "khp": {
+     "resource_footer": 2,
+     "organic": 2
+    },
+    "cmn": {}
+   },
+   "news": {
+    "rmhc": {
+     "news": 22
+    },
+    "sickkids": {
+     "news": 108
+    },
+    "makeawish": {
+     "news": 16
+    },
+    "unicef": {
+     "news": 19
+    },
+    "timscamps": {
+     "news": 26
+    },
+    "khp": {
+     "news": 38
+    },
+    "cmn": {
+     "news": 9
+    }
+   },
+   "instagram": {
+    "rmhc": {
+     "organic": 8,
+     "owned": 1
+    },
+    "sickkids": {
+     "owned": 7,
+     "organic": 8
+    },
+    "makeawish": {
+     "owned": 6,
+     "organic": 2
+    },
+    "unicef": {
+     "owned": 3,
+     "organic": 1
+    },
+    "timscamps": {
+     "organic": 5
+    },
+    "khp": {
+     "resource_footer": 4,
+     "organic": 4
+    },
+    "cmn": {}
+   },
+   "bluesky": {
+    "rmhc": {
+     "organic": 13
+    },
+    "sickkids": {
+     "organic": 112
+    },
+    "makeawish": {
+     "organic": 4
+    },
+    "unicef": {
+     "organic": 8
+    },
+    "timscamps": {
+     "organic": 2
+    },
+    "khp": {
+     "organic": 13,
+     "resource_footer": 85
+    },
+    "cmn": {
+     "organic": 4
+    }
+   },
+   "linkedin": {
+    "rmhc": {
+     "organic": 11,
+     "owned": 2
+    },
+    "sickkids": {
+     "organic": 11
+    },
+    "makeawish": {
+     "organic": 12
+    },
+    "unicef": {
+     "organic": 11
+    },
+    "timscamps": {
+     "organic": 6
+    },
+    "khp": {
+     "owned": 2,
+     "organic": 5
+    },
+    "cmn": {
+     "organic": 1
+    }
+   },
+   "facebook": {
+    "rmhc": {},
+    "sickkids": {},
+    "makeawish": {},
+    "unicef": {},
+    "timscamps": {},
+    "khp": {},
+    "cmn": {}
+   }
+  }
+ },
+ "engagement": {
+  "2026-Q3": {
+   "x": {
+    "rmhc": {
+     "likes": 403,
+     "comments": 36,
+     "shares": 68,
+     "views": 52622
+    },
+    "sickkids": {
+     "likes": 95709,
+     "comments": 3467,
+     "shares": 14994,
+     "views": 4929705
+    },
+    "makeawish": {
+     "likes": 7938,
+     "comments": 114,
+     "shares": 952,
+     "views": 477514
+    },
+    "unicef": {
+     "likes": 130,
+     "comments": 8,
+     "shares": 132,
+     "views": 7312
+    },
+    "timscamps": {
+     "likes": 4119,
+     "comments": 2033,
+     "shares": 653,
+     "views": 472678
+    },
+    "khp": {
+     "likes": 1364,
+     "comments": 189,
+     "shares": 770,
+     "views": 303411
+    },
+    "cmn": {
+     "likes": 129,
+     "comments": 17,
+     "shares": 21,
+     "views": 18014
+    }
+   },
+   "tiktok": {
+    "rmhc": {
+     "likes": 2013,
+     "comments": 44,
+     "shares": 141,
+     "views": 30464
+    },
+    "sickkids": {
+     "likes": 7732,
+     "comments": 562,
+     "shares": 844,
+     "views": 308797
+    },
+    "makeawish": {
+     "likes": 455,
+     "comments": 28,
+     "shares": 37,
+     "views": 8705
+    },
+    "unicef": {
+     "likes": 21,
+     "comments": 0,
+     "shares": 4,
+     "views": 578
+    },
+    "timscamps": {
+     "likes": 15804,
+     "comments": 324,
+     "shares": 345,
+     "views": 1357722
+    },
+    "khp": {
+     "likes": 80,
+     "comments": 4,
+     "shares": 1,
+     "views": 2324
+    },
+    "cmn": {
+     "likes": 423,
+     "comments": 37,
+     "shares": 60,
+     "views": 11825
+    }
+   },
+   "reddit": {
+    "rmhc": {
+     "likes": 122,
+     "comments": 16,
+     "shares": 0,
+     "views": 0
+    },
+    "sickkids": {
+     "likes": 28,
+     "comments": 33,
+     "shares": 0,
+     "views": 0
+    },
+    "makeawish": {
+     "likes": 14951,
+     "comments": 621,
+     "shares": 0,
+     "views": 0
+    },
+    "unicef": {
+     "likes": 19,
+     "comments": 57,
+     "shares": 0,
+     "views": 0
+    },
+    "timscamps": {
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "views": 0
+    },
+    "khp": {
+     "likes": 3585,
+     "comments": 1129,
+     "shares": 0,
+     "views": 0
+    },
+    "cmn": {
+     "likes": 135,
+     "comments": 46,
+     "shares": 0,
+     "views": 0
+    }
+   },
+   "youtube": {
+    "rmhc": {
+     "likes": 5,
+     "comments": 0,
+     "shares": 0,
+     "views": 656
+    },
+    "sickkids": {
+     "likes": 0,
+     "comments": 10,
+     "shares": 0,
+     "views": 6036
+    },
+    "makeawish": {
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "views": 0
+    },
+    "unicef": {
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "views": 0
+    },
+    "timscamps": {
+     "likes": 4,
+     "comments": 0,
+     "shares": 0,
+     "views": 663
+    },
+    "khp": {
+     "likes": 533,
+     "comments": 91,
+     "shares": 0,
+     "views": 37761
+    },
+    "cmn": {
+     "likes": 10,
+     "comments": 1,
+     "shares": 0,
+     "views": 1033
+    }
+   },
+   "threads": {
+    "rmhc": {
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "views": 0
+    },
+    "sickkids": {
+     "likes": 7902,
+     "comments": 582,
+     "shares": 564,
+     "views": 0
+    },
+    "makeawish": {
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "views": 0
+    },
+    "unicef": {
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "views": 0
+    },
+    "timscamps": {
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "views": 0
+    },
+    "khp": {
+     "likes": 2,
+     "comments": 9,
+     "shares": 1,
+     "views": 0
+    },
+    "cmn": {
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "views": 0
+    }
+   },
+   "news": {
+    "rmhc": {
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "views": 0
+    },
+    "sickkids": {
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "views": 0
+    },
+    "makeawish": {
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "views": 0
+    },
+    "unicef": {
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "views": 0
+    },
+    "timscamps": {
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "views": 0
+    },
+    "khp": {
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "views": 0
+    },
+    "cmn": {
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "views": 0
+    }
+   },
+   "instagram": {
+    "rmhc": {
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "views": 0
+    },
+    "sickkids": {
+     "likes": 7742,
+     "comments": 229,
+     "shares": 0,
+     "views": 83022
+    },
+    "makeawish": {
+     "likes": 480,
+     "comments": 25,
+     "shares": 0,
+     "views": 0
+    },
+    "unicef": {
+     "likes": 1099,
+     "comments": 105,
+     "shares": 0,
+     "views": 1340
+    },
+    "timscamps": {
+     "likes": 3540,
+     "comments": 210,
+     "shares": 0,
+     "views": 13385
+    },
+    "khp": {
+     "likes": 813,
+     "comments": 23,
+     "shares": 0,
+     "views": 4896
+    },
+    "cmn": {
+     "likes": 129,
+     "comments": 6,
+     "shares": 0,
+     "views": 0
+    }
+   },
+   "bluesky": {
+    "rmhc": {
+     "likes": 50,
+     "comments": 2,
+     "shares": 6,
+     "views": 0
+    },
+    "sickkids": {
+     "likes": 778,
+     "comments": 44,
+     "shares": 279,
+     "views": 0
+    },
+    "makeawish": {
+     "likes": 71,
+     "comments": 5,
+     "shares": 27,
+     "views": 0
+    },
+    "unicef": {
+     "likes": 14,
+     "comments": 1,
+     "shares": 12,
+     "views": 0
+    },
+    "timscamps": {
+     "likes": 7,
+     "comments": 1,
+     "shares": 0,
+     "views": 0
+    },
+    "khp": {
+     "likes": 289,
+     "comments": 6,
+     "shares": 169,
+     "views": 0
+    },
+    "cmn": {
+     "likes": 28,
+     "comments": 2,
+     "shares": 14,
+     "views": 0
+    }
+   },
+   "linkedin": {
+    "rmhc": {
+     "likes": 99,
+     "comments": 2,
+     "shares": 0,
+     "views": 0
+    },
+    "sickkids": {
+     "likes": 14826,
+     "comments": 259,
+     "shares": 0,
+     "views": 0
+    },
+    "makeawish": {
+     "likes": 154,
+     "comments": 14,
+     "shares": 0,
+     "views": 0
+    },
+    "unicef": {
+     "likes": 454,
+     "comments": 156,
+     "shares": 0,
+     "views": 0
+    },
+    "timscamps": {
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "views": 0
+    },
+    "khp": {
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "views": 0
+    },
+    "cmn": {
+     "likes": 865,
+     "comments": 30,
+     "shares": 0,
+     "views": 0
+    }
+   },
+   "facebook": {
+    "rmhc": {
+     "likes": 189,
+     "comments": 11,
+     "shares": 47,
+     "views": 0
+    },
+    "sickkids": {
+     "likes": 3902,
+     "comments": 443,
+     "shares": 2573,
+     "views": 0
+    },
+    "makeawish": {
+     "likes": 1134,
+     "comments": 115,
+     "shares": 144,
+     "views": 0
+    },
+    "unicef": {
+     "likes": 103,
+     "comments": 7,
+     "shares": 27,
+     "views": 0
+    },
+    "timscamps": {
+     "likes": 252,
+     "comments": 103,
+     "shares": 17,
+     "views": 0
+    },
+    "khp": {
+     "likes": 1094,
+     "comments": 30,
+     "shares": 165,
+     "views": 0
+    },
+    "cmn": {
+     "likes": 597,
+     "comments": 55,
+     "shares": 38,
+     "views": 0
+    }
+   }
+  },
+  "2026-Q4": {
+   "x": {
+    "rmhc": {
+     "likes": 2282,
+     "comments": 49,
+     "shares": 217,
+     "views": 79569
+    },
+    "sickkids": {
+     "likes": 6692,
+     "comments": 542,
+     "shares": 1205,
+     "views": 536739
+    },
+    "makeawish": {
+     "likes": 957,
+     "comments": 35,
+     "shares": 145,
+     "views": 37213
+    },
+    "unicef": {
+     "likes": 538,
+     "comments": 31,
+     "shares": 151,
+     "views": 23955
+    },
+    "timscamps": {
+     "likes": 404,
+     "comments": 7,
+     "shares": 56,
+     "views": 46329
+    },
+    "khp": {
+     "likes": 11523,
+     "comments": 1809,
+     "shares": 2910,
+     "views": 191455
+    },
+    "cmn": {
+     "likes": 117,
+     "comments": 3,
+     "shares": 21,
+     "views": 6449
+    }
+   },
+   "tiktok": {
+    "rmhc": {
+     "likes": 1800,
+     "comments": 62,
+     "shares": 58,
+     "views": 66961
+    },
+    "sickkids": {
+     "likes": 2259026,
+     "comments": 12721,
+     "shares": 175981,
+     "views": 39433808
+    },
+    "makeawish": {
+     "likes": 474,
+     "comments": 14,
+     "shares": 9,
+     "views": 7905
+    },
+    "unicef": {
+     "likes": 75,
+     "comments": 4,
+     "shares": 2,
+     "views": 1253
+    },
+    "timscamps": {
+     "likes": 1218,
+     "comments": 9,
+     "shares": 19,
+     "views": 276812
+    },
+    "khp": {
+     "likes": 58,
+     "comments": 4,
+     "shares": 0,
+     "views": 2304
+    },
+    "cmn": {
+     "likes": 135,
+     "comments": 4,
+     "shares": 12,
+     "views": 5136
+    }
+   },
+   "reddit": {
+    "rmhc": {
+     "likes": 2422,
+     "comments": 103,
+     "shares": 0,
+     "views": 0
+    },
+    "sickkids": {
+     "likes": 1739,
+     "comments": 907,
+     "shares": 0,
+     "views": 0
+    },
+    "makeawish": {
+     "likes": 656,
+     "comments": 353,
+     "shares": 0,
+     "views": 0
+    },
+    "unicef": {
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "views": 0
+    },
+    "timscamps": {
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "views": 0
+    },
+    "khp": {
+     "likes": 700,
+     "comments": 276,
+     "shares": 0,
+     "views": 0
+    },
+    "cmn": {
+     "likes": 165,
+     "comments": 17,
+     "shares": 0,
+     "views": 0
+    }
+   },
+   "youtube": {
+    "rmhc": {
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "views": 2737
+    },
+    "sickkids": {
+     "likes": 156,
+     "comments": 16,
+     "shares": 0,
+     "views": 7636
+    },
+    "makeawish": {
+     "likes": 7,
+     "comments": 0,
+     "shares": 0,
+     "views": 84483
+    },
+    "unicef": {
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "views": 0
+    },
+    "timscamps": {
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "views": 0
+    },
+    "khp": {
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "views": 0
+    },
+    "cmn": {
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "views": 0
+    }
+   },
+   "threads": {
+    "rmhc": {
+     "likes": 35,
+     "comments": 2,
+     "shares": 4,
+     "views": 0
+    },
+    "sickkids": {
+     "likes": 54,
+     "comments": 6,
+     "shares": 1,
+     "views": 0
+    },
+    "makeawish": {
+     "likes": 10,
+     "comments": 6,
+     "shares": 3,
+     "views": 0
+    },
+    "unicef": {
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "views": 0
+    },
+    "timscamps": {
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "views": 0
+    },
+    "khp": {
+     "likes": 6,
+     "comments": 3,
+     "shares": 2,
+     "views": 0
+    },
+    "cmn": {
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "views": 0
+    }
+   },
+   "news": {
+    "rmhc": {
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "views": 0
+    },
+    "sickkids": {
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "views": 0
+    },
+    "makeawish": {
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "views": 0
+    },
+    "unicef": {
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "views": 0
+    },
+    "timscamps": {
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "views": 0
+    },
+    "khp": {
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "views": 0
+    },
+    "cmn": {
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "views": 0
+    }
+   },
+   "instagram": {
+    "rmhc": {
+     "likes": 90,
+     "comments": 1,
+     "shares": 0,
+     "views": 697
+    },
+    "sickkids": {
+     "likes": 15643,
+     "comments": 540,
+     "shares": 0,
+     "views": 63429
+    },
+    "makeawish": {
+     "likes": 2018,
+     "comments": 114,
+     "shares": 0,
+     "views": 19282
+    },
+    "unicef": {
+     "likes": 2497,
+     "comments": 34,
+     "shares": 0,
+     "views": 42005
+    },
+    "timscamps": {
+     "likes": 16,
+     "comments": 0,
+     "shares": 0,
+     "views": 150
+    },
+    "khp": {
+     "likes": 226,
+     "comments": 1,
+     "shares": 0,
+     "views": 122
+    },
+    "cmn": {
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "views": 0
+    }
+   },
+   "bluesky": {
+    "rmhc": {
+     "likes": 41,
+     "comments": 2,
+     "shares": 4,
+     "views": 0
+    },
+    "sickkids": {
+     "likes": 312,
+     "comments": 34,
+     "shares": 69,
+     "views": 0
+    },
+    "makeawish": {
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "views": 0
+    },
+    "unicef": {
+     "likes": 26,
+     "comments": 1,
+     "shares": 8,
+     "views": 0
+    },
+    "timscamps": {
+     "likes": 1,
+     "comments": 0,
+     "shares": 0,
+     "views": 0
+    },
+    "khp": {
+     "likes": 198,
+     "comments": 7,
+     "shares": 144,
+     "views": 0
+    },
+    "cmn": {
+     "likes": 103,
+     "comments": 3,
+     "shares": 27,
+     "views": 0
+    }
+   },
+   "linkedin": {
+    "rmhc": {
+     "likes": 1103,
+     "comments": 22,
+     "shares": 0,
+     "views": 0
+    },
+    "sickkids": {
+     "likes": 1641,
+     "comments": 61,
+     "shares": 0,
+     "views": 0
+    },
+    "makeawish": {
+     "likes": 539,
+     "comments": 18,
+     "shares": 0,
+     "views": 0
+    },
+    "unicef": {
+     "likes": 765,
+     "comments": 42,
+     "shares": 0,
+     "views": 0
+    },
+    "timscamps": {
+     "likes": 74,
+     "comments": 1,
+     "shares": 0,
+     "views": 0
+    },
+    "khp": {
+     "likes": 538,
+     "comments": 26,
+     "shares": 0,
+     "views": 0
+    },
+    "cmn": {
+     "likes": 105,
+     "comments": 5,
+     "shares": 0,
+     "views": 0
+    }
+   },
+   "facebook": {
+    "rmhc": {
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "views": 0
+    },
+    "sickkids": {
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "views": 0
+    },
+    "makeawish": {
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "views": 0
+    },
+    "unicef": {
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "views": 0
+    },
+    "timscamps": {
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "views": 0
+    },
+    "khp": {
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "views": 0
+    },
+    "cmn": {
+     "likes": 0,
+     "comments": 0,
+     "shares": 0,
+     "views": 0
+    }
+   }
+  }
+ },
+ "google_trends": {
+  "endpoint": "everyinfra /google_trends/interest_over_time",
+  "country": "CA",
+  "time_window": "year (weekly points)",
+  "period_avg": {
+   "2026-Q3": {
+    "rmhc": 12.38,
+    "sickkids": 60.15,
+    "makeawish": 0.0,
+    "unicef": 26.15,
+    "khp": 14.92,
+    "timscamps": 0.0,
+    "cmn": 0.24
+   },
+   "2026-Q4": {
+    "rmhc": 13.89,
+    "sickkids": 62.11,
+    "makeawish": 0.22,
+    "unicef": 28.44,
+    "khp": 18.22,
+    "timscamps": 0.0,
+    "cmn": 0.03
+   }
+  },
+  "makeawish_alt_no_hyphens": {
+   "term": "Make A Wish",
+   "rescale_factor": 0.3711,
+   "note": "Test call (anchor + 'Make A Wish' without hyphens) because 'Make-A-Wish' was 0 in 49 of 53 weeks. Without hyphens Google also counts the everyday phrase 'make a wish', so this overstates interest in the charity. Reported for context only; period_avg keeps the spec spelling.",
+   "2026-Q3": 22.52,
+   "2026-Q4": 26.06
+  },
+  "calls": {
+   "A": [
+    "Ronald McDonald House",
+    "SickKids",
+    "Make-A-Wish",
+    "UNICEF",
+    "Kids Help Phone"
+   ],
+   "B": [
+    "Ronald McDonald House",
+    "Tims Camps",
+    "Children's Miracle Network"
+   ]
+  },
+  "rescale": {
+   "anchor": "Ronald McDonald House",
+   "method": "B values x (sum of anchor in A / sum of anchor in B) over all 53 weeks",
+   "factor": 0.2814,
+   "anchor_sum_A": 717,
+   "anchor_sum_B": 2548
+  },
+  "period_averages": {
+   "2026-Q3": {
+    "weeks": 13,
+    "first_week": "2026-07-05",
+    "Ronald McDonald House": 12.38,
+    "SickKids": 60.15,
+    "Make-A-Wish": 0.0,
+    "UNICEF": 26.15,
+    "Kids Help Phone": 14.92,
+    "Tims Camps": 0.0,
+    "Children's Miracle Network": 0.24
+   },
+   "2026-Q4": {
+    "weeks": 9,
+    "first_week": "2026-10-04",
+    "Ronald McDonald House": 13.89,
+    "SickKids": 62.11,
+    "Make-A-Wish": 0.22,
+    "UNICEF": 28.44,
+    "Kids Help Phone": 18.22,
+    "Tims Camps": 0.0,
+    "Children's Miracle Network": 0.03
+   }
+  },
+  "weekly_rescaled": [
+   {
+    "week_start": "2026-06-28",
+    "week_end": "2026-07-04",
+    "partial": false,
+    "Ronald McDonald House": 10,
+    "SickKids": 53,
+    "Make-A-Wish": 0,
+    "UNICEF": 45,
+    "Kids Help Phone": 13,
+    "Tims Camps": 0.0,
+    "Children's Miracle Network": 0.0
+   },
+   {
+    "week_start": "2026-07-05",
+    "week_end": "2026-07-11",
+    "partial": false,
+    "Ronald McDonald House": 10,
+    "SickKids": 55,
+    "Make-A-Wish": 0,
+    "UNICEF": 39,
+    "Kids Help Phone": 20,
+    "Tims Camps": 0.0,
+    "Children's Miracle Network": 0.0
+   },
+   {
+    "week_start": "2026-07-12",
+    "week_end": "2026-07-18",
+    "partial": false,
+    "Ronald McDonald House": 10,
+    "SickKids": 52,
+    "Make-A-Wish": 0,
+    "UNICEF": 38,
+    "Kids Help Phone": 12,
+    "Tims Camps": 0.0,
+    "Children's Miracle Network": 0.0
+   },
+   {
+    "week_start": "2026-07-19",
+    "week_end": "2026-07-25",
+    "partial": false,
+    "Ronald McDonald House": 17,
+    "SickKids": 100,
+    "Make-A-Wish": 0,
+    "UNICEF": 30,
+    "Kids Help Phone": 8,
+    "Tims Camps": 0.0,
+    "Children's Miracle Network": 0.0
+   },
+   {
+    "week_start": "2026-07-26",
+    "week_end": "2026-08-01",
+    "partial": false,
+    "Ronald McDonald House": 12,
+    "SickKids": 53,
+    "Make-A-Wish": 0,
+    "UNICEF": 25,
+    "Kids Help Phone": 11,
+    "Tims Camps": 0.0,
+    "Children's Miracle Network": 0.0
+   },
+   {
+    "week_start": "2026-08-02",
+    "week_end": "2026-08-08",
+    "partial": false,
+    "Ronald McDonald House": 11,
+    "SickKids": 65,
+    "Make-A-Wish": 0,
+    "UNICEF": 23,
+    "Kids Help Phone": 15,
+    "Tims Camps": 0.0,
+    "Children's Miracle Network": 0.0
+   },
+   {
+    "week_start": "2026-08-09",
+    "week_end": "2026-08-15",
+    "partial": false,
+    "Ronald McDonald House": 11,
+    "SickKids": 56,
+    "Make-A-Wish": 0,
+    "UNICEF": 22,
+    "Kids Help Phone": 17,
+    "Tims Camps": 0.0,
+    "Children's Miracle Network": 3.1
+   },
+   {
+    "week_start": "2026-08-16",
+    "week_end": "2026-08-22",
+    "partial": false,
+    "Ronald McDonald House": 13,
+    "SickKids": 59,
+    "Make-A-Wish": 0,
+    "UNICEF": 20,
+    "Kids Help Phone": 14,
+    "Tims Camps": 0.0,
+    "Children's Miracle Network": 0.0
+   },
+   {
+    "week_start": "2026-08-23",
+    "week_end": "2026-08-29",
+    "partial": false,
+    "Ronald McDonald House": 14,
+    "SickKids": 50,
+    "Make-A-Wish": 0,
+    "UNICEF": 19,
+    "Kids Help Phone": 14,
+    "Tims Camps": 0.0,
+    "Children's Miracle Network": 0.0
+   },
+   {
+    "week_start": "2026-08-30",
+    "week_end": "2026-09-05",
+    "partial": false,
+    "Ronald McDonald House": 11,
+    "SickKids": 48,
+    "Make-A-Wish": 0,
+    "UNICEF": 22,
+    "Kids Help Phone": 14,
+    "Tims Camps": 0.0,
+    "Children's Miracle Network": 0.0
+   },
+   {
+    "week_start": "2026-09-06",
+    "week_end": "2026-09-12",
+    "partial": false,
+    "Ronald McDonald House": 14,
+    "SickKids": 53,
+    "Make-A-Wish": 0,
+    "UNICEF": 23,
+    "Kids Help Phone": 15,
+    "Tims Camps": 0.0,
+    "Children's Miracle Network": 0.0
+   },
+   {
+    "week_start": "2026-09-13",
+    "week_end": "2026-09-19",
+    "partial": false,
+    "Ronald McDonald House": 13,
+    "SickKids": 69,
+    "Make-A-Wish": 0,
+    "UNICEF": 27,
+    "Kids Help Phone": 16,
+    "Tims Camps": 0.0,
+    "Children's Miracle Network": 0.0
+   },
+   {
+    "week_start": "2026-09-20",
+    "week_end": "2026-09-26",
+    "partial": false,
+    "Ronald McDonald House": 13,
+    "SickKids": 62,
+    "Make-A-Wish": 0,
+    "UNICEF": 29,
+    "Kids Help Phone": 24,
+    "Tims Camps": 0.0,
+    "Children's Miracle Network": 0.0
+   },
+   {
+    "week_start": "2026-09-27",
+    "week_end": "2026-10-03",
+    "partial": false,
+    "Ronald McDonald House": 12,
+    "SickKids": 60,
+    "Make-A-Wish": 0,
+    "UNICEF": 23,
+    "Kids Help Phone": 14,
+    "Tims Camps": 0.0,
+    "Children's Miracle Network": 0.0
+   },
+   {
+    "week_start": "2026-10-04",
+    "week_end": "2026-10-10",
+    "partial": false,
+    "Ronald McDonald House": 13,
+    "SickKids": 68,
+    "Make-A-Wish": 0,
+    "UNICEF": 28,
+    "Kids Help Phone": 16,
+    "Tims Camps": 0.0,
+    "Children's Miracle Network": 0.0
+   },
+   {
+    "week_start": "2026-10-11",
+    "week_end": "2026-10-17",
+    "partial": false,
+    "Ronald McDonald House": 11,
+    "SickKids": 62,
+    "Make-A-Wish": 0,
+    "UNICEF": 23,
+    "Kids Help Phone": 15,
+    "Tims Camps": 0.0,
+    "Children's Miracle Network": 0.0
+   },
+   {
+    "week_start": "2026-10-18",
+    "week_end": "2026-10-24",
+    "partial": false,
+    "Ronald McDonald House": 16,
+    "SickKids": 58,
+    "Make-A-Wish": 0,
+    "UNICEF": 30,
+    "Kids Help Phone": 19,
+    "Tims Camps": 0.0,
+    "Children's Miracle Network": 0.0
+   },
+   {
+    "week_start": "2026-10-25",
+    "week_end": "2026-10-31",
+    "partial": false,
+    "Ronald McDonald House": 13,
+    "SickKids": 68,
+    "Make-A-Wish": 0,
+    "UNICEF": 34,
+    "Kids Help Phone": 14,
+    "Tims Camps": 0.0,
+    "Children's Miracle Network": 0.0
+   },
+   {
+    "week_start": "2026-11-01",
+    "week_end": "2026-11-07",
+    "partial": false,
+    "Ronald McDonald House": 13,
+    "SickKids": 60,
+    "Make-A-Wish": 0,
+    "UNICEF": 30,
+    "Kids Help Phone": 20,
+    "Tims Camps": 0.0,
+    "Children's Miracle Network": 0.0
+   },
+   {
+    "week_start": "2026-11-08",
+    "week_end": "2026-11-14",
+    "partial": false,
+    "Ronald McDonald House": 12,
+    "SickKids": 65,
+    "Make-A-Wish": 0,
+    "UNICEF": 25,
+    "Kids Help Phone": 20,
+    "Tims Camps": 0.0,
+    "Children's Miracle Network": 0.0
+   },
+   {
+    "week_start": "2026-11-15",
+    "week_end": "2026-11-21",
+    "partial": false,
+    "Ronald McDonald House": 14,
+    "SickKids": 61,
+    "Make-A-Wish": 0,
+    "UNICEF": 26,
+    "Kids Help Phone": 19,
+    "Tims Camps": 0.0,
+    "Children's Miracle Network": 0.0
+   },
+   {
+    "week_start": "2026-11-22",
+    "week_end": "2026-11-28",
+    "partial": false,
+    "Ronald McDonald House": 15,
+    "SickKids": 55,
+    "Make-A-Wish": 1,
+    "UNICEF": 28,
+    "Kids Help Phone": 20,
+    "Tims Camps": 0.0,
+    "Children's Miracle Network": 0.28
+   },
+   {
+    "week_start": "2026-11-29",
+    "week_end": "2026-12-05",
+    "partial": true,
+    "Ronald McDonald House": 18,
+    "SickKids": 62,
+    "Make-A-Wish": 1,
+    "UNICEF": 32,
+    "Kids Help Phone": 21,
+    "Tims Camps": 0.0,
+    "Children's Miracle Network": 0.0
+   }
+  ],
+  "notes": "Relative search interest (0 to 100 on call A's scale), not counts. Weeks are assigned to a period by their start date (Sunday), so the first Q3 week starts 2026-07-05 and the 2026-06-28 week is excluded. 'UNICEF' is the global term (not 'UNICEF Canada'). Tims Camps and Children's Miracle Network are below Google Trends' resolution on this scale (values near 0), which means low interest, not zero searches. Make-A-Wish (hyphenated, the spec short name) is 0 in 49 of 53 weeks; see makeawish_alt_no_hyphens."
+ },
+ "caveats": [
+  "X: 0 weekly/gap slices hit the 25-page cap: none. The anyapi X search often ends a query with an empty page before the window is covered; weekly slices plus a gap-fill pass were used to recover these. Counts are what the search returned, not X's full firehose.",
+  "X geo rule: posts for RMHC, Make-A-Wish and CMN are kept only when the text, display name or handle names a Canadian place (queries.json canada_geo_terms), a Canada-specific name/handle, or (CMN only) a Canadian member hospital or partner. Author profile location is not available, so Canadian posts that name no place are dropped. 'Canada' in 'U.S. and Canada' counts as a Canadian signal under this literal rule.",
+  "Make-A-Wish: queries.json has no generic phrase, so the plain brand name 'Make-A-Wish' was added as a generic term (with the geo rule) on X, Reddit, Threads, News and Bluesky. Without this, Canadian posts that say 'Make-A-Wish' plus a Canadian city would be missed.",
+  "Reddit: search stops after about 500 posts (anyapi) or 250 (scrapecreators). SickKids reached back only to 2026-09-29, so SickKids Q3 Reddit is a floor, not a count.",
+  "News: CMN Q3 is marked capped because its first-pass OR query returned the 100 maximum and the month-split re-run returned 0 (Google News inconsistency). Its per-phrase queries were not capped.",
+  "TikTok, YouTube, Instagram, LinkedIn and Facebook are samples, not counts: their search endpoints return a ranked subset (TikTok often 1 to 3 pages; YouTube 50 per term with loose date order; Instagram and LinkedIn 2 pages; Facebook 10 per brand for Q3 only). Do not compare their absolute numbers to X, Bluesky or News.",
+  "Threads search returned 0 posts for UNICEF Canada, both Tims Camps names, both CMN names and every French name. Threads results exist only for RMHC, SickKids, Make-A-Wish and Kids Help Phone, so Threads SOV is not comparable.",
+  "News: Google News returns a ranked subset and only the headline. Single-phrase queries returned different sets from a long OR query, so both passes are unioned. Articles matched only in the body are tagged matched_phrase 'query:...'.",
+  "Bluesky: cursor paging is blocked without auth (HTTP 403), so windows were split in half until each returned fewer than 100 posts; hitsTotal slightly overstates returned rows.",
+  "Q4 2026 is partial (2026-10-01 to 2026-12-01, 62 days) versus Q3 (92 days). Compare shares, not raw volumes.",
+  "Kids Help Phone counts include crisis-resource footers (mention_type=resource_footer); owned posts (mention_type=owned) are included in counts. Use counts_by_mention_type to exclude them.",
+  "SickKids counts include hospital mentions (client tracks SickKids as one brand), which makes SickKids far larger than the other brands on X and News.",
+  "Google Trends uses global search terms in Canada ('UNICEF', not 'UNICEF Canada'; 'Make-A-Wish', not 'Make-A-Wish Canada'), so it measures search interest in the names, not in the Canadian charities only.",
+  "Spend includes a few runs that were paid but whose polling failed (rate limited); they were recovered with 'monid runs get' or 'monid runs list' and logged (recovered/reconciled=true). Some pages were fetched twice as a result.",
+  "French names follow queries.json v1.1: Make-A-Wish 'Rêves d'enfants' (Fais-un-Vœu retired ~2018), Tims Camps 'Les Camps de la fondation Tim Hortons' / 'Camps Tim' / 'Jour des camps', CMN 'Réseau Miracle pour les Enfants'. These were added after the main pass as supplemental queries (X weekly slices, TikTok, Threads, Reddit, News, Bluesky). Fais-un-Vœu results fetched under v1 are kept in raw/ but no longer match, so they count only if they name the brand another way. 'Rêves d'enfants' and 'Jour des camps' are ordinary French words: they count only with a capitalised 'Rêves d'enfants' plus a Canadian signal, or with Tim Hortons context, respectively.",
+  "Open question from queries.json v1.1: Tim Hortons Foundation Camps appears renamed 'Tim Hortons Youth Foundation' in Nov 2026 releases; that name was NOT searched, so Q4 Tims Camps may be undercounted.",
+  "X gap-fill check: 135 re-queries of [slice start, earliest post] across all brands added only 3 new post IDs, so the weekly X slices are treated as exhausted."
+ ]
+}

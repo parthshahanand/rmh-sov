@@ -1,0 +1,65 @@
+{
+ "rmhc|Ronald McDonald House Canada|2026-Q3": {
+  "pages": 1,
+  "raw": 10,
+  "exhausted": false,
+  "cost": {
+   "value": 0.0204,
+   "currency": "USD"
+  }
+ },
+ "sickkids|SickKids|2026-Q3": {
+  "pages": 1,
+  "raw": 10,
+  "exhausted": false,
+  "cost": {
+   "value": 0.0204,
+   "currency": "USD"
+  }
+ },
+ "makeawish|Make-A-Wish Canada|2026-Q3": {
+  "pages": 1,
+  "raw": 10,
+  "exhausted": false,
+  "cost": {
+   "value": 0.0204,
+   "currency": "USD"
+  }
+ },
+ "unicef|UNICEF Canada|2026-Q3": {
+  "pages": 1,
+  "raw": 10,
+  "exhausted": false,
+  "cost": {
+   "value": 0.0204,
+   "currency": "USD"
+  }
+ },
+ "timscamps|Tims Camps|2026-Q3": {
+  "pages": 1,
+  "raw": 10,
+  "exhausted": false,
+  "cost": {
+   "value": 0.0204,
+   "currency": "USD"
+  }
+ },
+ "khp|Kids Help Phone|2026-Q3": {
+  "pages": 1,
+  "raw": 10,
+  "exhausted": false,
+  "cost": {
+   "value": 0.0204,
+   "currency": "USD"
+  }
+ },
+ "cmn|Children's Miracle Network Canada|2026-Q3": {
+  "pages": 1,
+  "raw": 10,
+  "exhausted": false,
+  "cost": {
+   "value": 0.0204,
+   "currency": "USD"
+  }
+ }
+}
