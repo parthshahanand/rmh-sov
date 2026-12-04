@@ -7,7 +7,7 @@ Written 02 December 2026. Read this first, then the files it points to.
 A Next.js dashboard that shows share of voice for Ronald McDonald House Canada (RMHC) against six Canadian charities, every quarter, in one place. It replaces two separate AI-generated Netlify dashboards. The client asked for Q3 2026 and Q4 2026 to date. The email thread with the client is in `previous correspondence.md`.
 
 - Live: https://rmh-sov.vercel.app (domain set by the user on 03 December 2026; rmhc-share-of-voice-chi.vercel.app is the project's default alias) (public, unlisted, `robots.txt` disallows all, pages set `noindex`).
-- Vercel project: `rmhc-share-of-voice` in the `parth-shahanands-projects` team, linked in `dashboard/.vercel/`. Moved there on 03 December 2026; the old address (rmhc-share-of-voice.vercel.app) belongs to a team this login cannot reach and still shows the 02 December version. Deploy with `vercel deploy --prod --yes` from `dashboard/`.
+- Vercel project: `rmhc-share-of-voice` in the `parth-shahanands-projects` team, linked in `dashboard/.vercel/`. Moved there on 03 December 2026; the old address (rmhc-share-of-voice.vercel.app) belongs to a team this login cannot reach and still shows the 02 December version. Deploy with `vercel deploy --prod --yes` from `dashboard/`. Sign in to the CLI as `parthshahanand`. A `VERCEL_TOKEN` environment variable overrides that sign-in and belongs to another account, so unset it for the deploy (`env -u VERCEL_TOKEN` in Git Bash). If the link points at the wrong team, relink with `vercel link --yes --project rmhc-share-of-voice --scope parth-shahanands-projects`.
 - GitHub: https://github.com/parthshahanand/rmh-sov (branch `main`).
 
 ## Where things are
